@@ -1,0 +1,13 @@
+{
+  "items": [
+    {
+      "id": "launch-welcome",
+      "enabled": true,
+      "badge": "New",
+      "text": "Welcome to VicharMint — Fresh Ideas, Minted Clearly.",
+      "linkLabel": "Read our launch edition",
+      "href": "/article.html?id=1",
+      "expiresAt": null
+    }
+  ]
+}
