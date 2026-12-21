@@ -1,0 +1,164 @@
+{
+  "id": 2,
+  "schemaVersion": "1.0.0",
+  "slug": "smart-personal-finance-playbook-2026",
+  "status": "published",
+  "contentType": "tutorial",
+  "title": "The 5-Step Personal Finance Playbook: From Emergency Fund to Compounding",
+  "subtitle": "A practical, jargon-free blueprint to structure your income, protect against financial shocks, and build steady long-term wealth.",
+  "excerpt": "Learn how to organize your monthly cash flow, size an emergency fund properly, avoid high-interest traps, and automate long-term investing.",
+  "language": "en",
+  "featured": false,
+  "pinned": false,
+  "categoryId": "finance",
+  "tags": ["personal-finance", "investing", "budgeting", "emergency-fund", "money"],
+  "authorId": "editorial",
+  "publishedAt": "2026-12-21T23:20:00+05:30",
+  "updatedAt": "2026-12-21T23:20:00+05:30",
+  "readingTimeMinutes": 6,
+  "featuredImage": {
+    "src": "/assets/images/placeholders/default-cover.svg",
+    "alt": "Personal Finance Playbook on VicharMint",
+    "caption": "Building wealth starts with a clear cash-flow order of operations."
+  },
+  "seo": {
+    "metaTitle": "The 5-Step Personal Finance Playbook | VicharMint",
+    "metaDescription": "A clear five-step framework covering budgeting, emergency funds, debt elimination, insurance, and automated compounding."
+  },
+  "blocks": [
+    {
+      "type": "lead_paragraph",
+      "data": {
+        "content": "Most financial stress does not come from earning too little—it comes from lacking a simple system that decides where every rupee goes before you spend it."
+      }
+    },
+    {
+      "type": "heading",
+      "data": {
+        "level": 2,
+        "content": "The 50 / 30 / 20 Baseline Split"
+      }
+    },
+    {
+      "type": "basic_table",
+      "data": {
+        "caption": "Simple Monthly Take-Home Income Allocation",
+        "headers": ["Bucket", "Target Share", "What Belongs Here"],
+        "rows": [
+          ["Essentials (Needs)", "50%", "Rent, groceries, utilities, transport, basic bills"],
+          ["Lifestyle (Wants)", "30%", "Dining out, travel, hobbies, upgrades"],
+          ["Future You (Savings & Debt)", "20%+", "Emergency fund, SIPs, index funds, extra loan payoff"]
+        ]
+      }
+    },
+    {
+      "type": "heading",
+      "data": {
+        "level": 2,
+        "content": "Five Steps in Exact Priority Order"
+      }
+    },
+    {
+      "type": "numbered_steps",
+      "data": {
+        "items": [
+          {
+            "title": "Build a 6-Month Emergency Buffer",
+            "detail": "Keep 3 to 6 months of essential living expenses in a liquid savings account or liquid fund before taking market risk."
+          },
+          {
+            "title": "Eliminate High-Interest Debt First",
+            "detail": "Credit card balances and personal loans above 12% interest silently erase investment returns. Pay them down aggressively."
+          },
+          {
+            "title": "Lock In Core Protection",
+            "detail": "Secure adequate health insurance and pure term life cover (if you have dependents) so one medical emergency never drains your investments."
+          },
+          {
+            "title": "Automate Monthly Investing",
+            "detail": "Set up automatic transfers on salary day into low-cost diversified index funds or goal-based SIPs so discipline does not depend on willpower."
+          },
+          {
+            "title": "Review Twice a Year",
+            "detail": "Rebalance once every 6 to 12 months instead of reacting to daily headlines."
+          }
+        ]
+      }
+    },
+    {
+      "type": "callout_warning",
+      "data": {
+        "title": "Watch Out for Lifestyle Inflation",
+        "body": "When income rises, automatically route at least half of every raise into savings and investments before upgrading recurring expenses."
+      }
+    },
+    {
+      "type": "heading",
+      "data": {
+        "level": 2,
+        "content": "Key Terms Worth Knowing"
+      }
+    },
+    {
+      "type": "definition_list",
+      "data": {
+        "items": [
+          {
+            "term": "Compounding",
+            "definition": "Earning returns not just on your original principal, but also on the accumulated returns from previous periods."
+          },
+          {
+            "term": "Liquidity",
+            "definition": "How quickly and safely an asset can be converted into cash without losing significant value."
+          },
+          {
+            "term": "Real Return",
+            "definition": "Your actual investment return after subtracting inflation and taxes."
+          }
+        ]
+      }
+    },
+    {
+      "type": "pull_quote",
+      "data": {
+        "quote": "A boring, automated money system beats a brilliant plan you only follow for two months."
+      }
+    },
+    {
+      "type": "heading",
+      "data": {
+        "level": 2,
+        "content": "Quick Knowledge Check"
+      }
+    },
+    {
+      "type": "mcq",
+      "data": {
+        "question": "Which step should come BEFORE putting money into volatile equity markets?",
+        "options": [
+          "Picking individual trending stocks",
+          "Building a liquid emergency fund for essential expenses",
+          "Taking a personal loan to invest more"
+        ],
+        "answerIndex": 1,
+        "explanation": "An emergency fund prevents you from selling long-term investments at a loss during unexpected expenses."
+      }
+    },
+    {
+      "type": "faq_accordion",
+      "data": {
+        "items": [
+          {
+            "question": "Should my emergency fund be invested in stocks?",
+            "answer": "No. Emergency money must prioritize safety and instant access, not high returns. Keep it in a high-liquidity savings account, sweep FD, or liquid fund.",
+            "open": true
+          },
+          {
+            "question": "Is 20% savings mandatory from day one?",
+            "answer": "Start with whatever percentage is realistic—even 10%—and step it up by 2% to 5% every time your income grows."
+          }
+        ]
+      }
+    }
+  ]
+}
