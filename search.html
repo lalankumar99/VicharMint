@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>Search | VicharMint</title>
+  <meta name="description" content="Search articles, guides, explainers, tags, and authors across VicharMint." />
+  <meta name="robots" content="noindex, follow" />
+  <meta name="theme-color" content="#0B192C" />
+  <link rel="canonical" href="https://vicharmint.com/search.html" />
+
+  <!-- Icons & PWA -->
+  <link rel="icon" href="/assets/icons/favicon.ico" />
+  <link rel="apple-touch-icon" href="/assets/icons/apple-touch-icon.png" />
+  <link rel="manifest" href="/manifest.webmanifest" />
+
+  <!-- Editorial Typography -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Newsreader:ital,opsz,wght@0,6..72,500;0,6..72,600;0,6..72,700;1,6..72,500&display=swap" rel="stylesheet" />
+
+  <!-- Core 4 Stylesheets -->
+  <link rel="stylesheet" href="/css/style.css" />
+  <link rel="stylesheet" href="/css/components.css" />
+  <link rel="stylesheet" href="/css/pages.css" />
+  <link rel="stylesheet" href="/css/responsive.css" />
+</head>
+<body data-page="search">
+  <a class="skip-link" href="#main-content">Skip to search</a>
+
+  <!-- Editorial Masthead Header -->
+  <header class="site-header" id="site-header" role="banner">
+    <div class="container header-inner">
+      <div class="header-left">
+        <button
+          type="button"
+          class="icon-btn menu-toggle-btn"
+          id="menu-toggle-btn"
+          aria-label="Open navigation menu"
+          aria-expanded="false"
+          aria-controls="mobile-drawer"
+        >
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <line x1="3" y1="6" x2="21" y2="6" />
+            <line x1="3" y1="12" x2="21" y2="12" />
+            <line x1="3" y1="18" x2="21" y2="18" />
+          </svg>
+        </button>
+
+        <a class="brand-logo" href="/index.html" aria-label="VicharMint Home">
+          <img
+            src="/assets/images/brand/logo.png"
+            alt=""
+            class="brand-emblem"
+            width="34"
+            height="34"
+            onerror="this.hidden=true"
+          />
+          <span class="brand-wordmark">
+            <span class="brand-vichar">Vichar</span><span class="brand-mint">Mint</span>
+          </span>
+        </a>
+      </div>
+
+      <nav class="primary-nav" id="primary-nav" aria-label="Primary Navigation"></nav>
+
+      <div class="header-actions">
+        <button type="button" class="icon-btn theme-toggle-btn" id="theme-toggle-btn" aria-label="Toggle color theme" title="Toggle Theme">
+          <svg class="icon-sun" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="5" />
+            <line x1="12" y1="1" x2="12" y2="3" />
+            <line x1="12" y1="21" x2="12" y2="23" />
+            <line x1="4.22" y1="4.22" x2="5.64" y2="5.64" />
+            <line x1="18.36" y1="18.36" x2="19.78" y2="19.78" />
+            <line x1="1" y1="12" x2="3" y2="12" />
+            <line x1="21" y1="12" x2="23" y2="12" />
+            <line x1="4.22" y1="19.78" x2="5.64" y2="18.36" />
+            <line x1="18.36" y1="5.64" x2="19.78" y2="4.22" />
+          </svg>
+          <svg class="icon-moon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z" />
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Slide-Over Mobile Drawer -->
+  <aside class="mobile-drawer" id="mobile-drawer" aria-label="Mobile Navigation" hidden>
+    <div class="drawer-backdrop" data-close-drawer></div>
+    <div class="drawer-panel">
+      <div class="drawer-header">
+        <span class="brand-wordmark">
+          <span class="brand-vichar">Vichar</span><span class="brand-mint">Mint</span>
+        </span>
+        <button type="button" class="icon-btn" data-close-drawer aria-label="Close navigation menu">&times;</button>
+      </div>
+      <div class="drawer-body" id="mobile-drawer-body"></div>
+    </div>
+  </aside>
+
+  <!-- Main Search Portal -->
+  <main id="main-content" class="search-main" role="main">
+    <section class="search-hero-band">
+      <div class="container">
+        <p class="eyebrow">Discover</p>
+        <h1 class="search-hero-title">Search VicharMint</h1>
+
+        <form id="search-form" class="search-bar-large" role="search">
+          <label class="sr-only" for="search-input">Search articles, topics, tags, or authors</label>
+          <svg class="search-bar-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <circle cx="11" cy="11" r="8" />
+            <line x1="21" y1="21" x2="16.65" y2="16.65" />
+          </svg>
+          <input
+            id="search-input"
+            name="q"
+            type="search"
+            class="search-input-large"
+            placeholder="Type keywords, topics, formulas, or author names..."
+            autocomplete="off"
+            autofocus
+          />
+          <button type="button" id="search-clear-btn" class="search-clear-btn" aria-label="Clear search" hidden>&times;</button>
+          <button type="submit" class="btn btn-primary">Search</button>
+        </form>
+
+        <!-- Multi-Facet Filters -->
+        <div class="search-filters-bar" aria-label="Search Filters">
+          <div class="filter-group">
+            <label for="search-category-filter" class="sort-label">Category</label>
+            <select id="search-category-filter" class="select-input">
+              <option value="">All Categories</option>
+            </select>
+          </div>
+          <div class="filter-group">
+            <label for="search-type-filter" class="sort-label">Format</label>
+            <select id="search-type-filter" class="select-input">
+              <option value="">All Formats</option>
+              <option value="standard">Article</option>
+              <option value="tutorial">Tutorial &amp; Guide</option>
+              <option value="news">News</option>
+              <option value="review">Review</option>
+              <option value="course-lesson">Study Lesson</option>
+            </select>
+          </div>
+          <div class="filter-group">
+            <label for="search-sort-filter" class="sort-label">Sort</label>
+            <select id="search-sort-filter" class="select-input">
+              <option value="relevance">Relevance</option>
+              <option value="newest">Newest First</option>
+              <option value="shortest">Quick Reads</option>
+            </select>
+          </div>
+        </div>
+
+        <!-- Quick Topic Tags -->
+        <div id="search-popular-tags" class="filter-pills-row" aria-label="Popular Tags"></div>
+      </div>
+    </section>
+
+    <section class="container search-results-section">
+      <p id="search-status" class="archive-count" aria-live="polite">Loading search index...</p>
+      <div id="search-results-grid" class="articles-grid" aria-live="polite"></div>
+      <div id="search-empty" class="empty-state-card" hidden>
+        <h2>No matching articles found</h2>
+        <p>Try broader keywords, remove a category filter, or explore the latest stories on the homepage.</p>
+        <a href="/index.html" class="btn btn-primary">Browse Latest Stories</a>
+      </div>
+      <nav id="search-pagination" class="pagination-bar" aria-label="Search Pagination"></nav>
+    </section>
+  </main>
+
+  <!-- Editorial Footer -->
+  <footer class="site-footer" id="site-footer" role="contentinfo">
+    <div class="container footer-grid" id="footer-grid"></div>
+    <div class="container footer-bottom" id="footer-bottom">
+      <p>&copy; VicharMint. Fresh Ideas, Minted Clearly.</p>
+    </div>
+  </footer>
+
+  <!-- App-Like Mobile Bottom Navigation -->
+  <nav class="mobile-bottom-nav" id="mobile-bottom-nav" aria-label="Quick Mobile Navigation">
+    <a href="/index.html" class="bottom-nav-item">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+        <path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z" />
+      </svg>
+      <span>Home</span>
+    </a>
+    <a href="/category.html" class="bottom-nav-item">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+        <rect x="3" y="3" width="7" height="7" />
+        <rect x="14" y="3" width="7" height="7" />
+        <rect x="14" y="14" width="7" height="7" />
+        <rect x="3" y="14" width="7" height="7" />
+      </svg>
+      <span>Topics</span>
+    </a>
+    <a href="/search.html" class="bottom-nav-item active" aria-current="page">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+        <circle cx="11" cy="11" r="8" />
+        <line x1="21" y1="21" x2="16.65" y2="16.65" />
+      </svg>
+      <span>Search</span>
+    </a>
+    <button type="button" class="bottom-nav-item" id="bottom-theme-btn">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+        <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z" />
+      </svg>
+      <span>Theme</span>
+    </button>
+  </nav>
+
+  <div id="toast-region" class="toast-region" role="status" aria-live="polite"></div>
+
+  <noscript>
+    <div class="container noscript-banner">
+      VicharMint requires JavaScript to run client-side search. Please enable JavaScript.
+    </div>
+  </noscript>
+
+  <!-- Core 2 JavaScript Engines -->
+  <script src="/js/data-loader.js" defer></script>
+  <script src="/js/app.js" defer></script>
+</body>
+</html>
