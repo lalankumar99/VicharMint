@@ -1,0 +1,31 @@
+{
+  "about": "VicharMint is a modern JSON-driven digital magazine delivering sharp journalism, technology explainers, personal finance, and interactive knowledge.",
+  "columns": [
+    {
+      "title": "Sections",
+      "links": [
+        { "label": "Technology", "href": "/category.html?cat=technology" },
+        { "label": "Finance & Economy", "href": "/category.html?cat=finance" },
+        { "label": "Science & Engineering", "href": "/category.html?cat=science" },
+        { "label": "Education & Careers", "href": "/category.html?cat=education" }
+      ]
+    },
+    {
+      "title": "Explore",
+      "links": [
+        { "label": "Latest Stories", "href": "/index.html" },
+        { "label": "All Topics", "href": "/category.html" },
+        { "label": "Search Archive", "href": "/search.html" },
+        { "label": "Reviews & Guides", "href": "/category.html?cat=guides" }
+      ]
+    },
+    {
+      "title": "Platform",
+      "links": [
+        { "label": "Perspectives", "href": "/category.html?cat=perspectives" },
+        { "label": "Sitemap", "href": "/sitemap.xml" }
+      ]
+    }
+  ],
+  "copyright": "VicharMint. Fresh Ideas, Minted Clearly."
+}
