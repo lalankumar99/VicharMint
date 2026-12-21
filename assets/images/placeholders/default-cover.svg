@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" role="img" aria-label="VicharMint Editorial Cover">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0B192C"/>
+      <stop offset="60%" stop-color="#13294B"/>
+      <stop offset="100%" stop-color="#1E3A8A"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="78%" cy="24%" r="48%">
+      <stop offset="0%" stop-color="#3B82F6" stop-opacity="0.38"/>
+      <stop offset="100%" stop-color="#0B192C" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="675" fill="url(#bg)"/>
+  <rect width="1200" height="675" fill="url(#glow)"/>
+  <g opacity="0.12" stroke="#93C5FD" stroke-width="1">
+    <line x1="0" y1="135" x2="1200" y2="135"/>
+    <line x1="0" y1="270" x2="1200" y2="270"/>
+    <line x1="0" y1="405" x2="1200" y2="405"/>
+    <line x1="0" y1="540" x2="1200" y2="540"/>
+    <line x1="240" y1="0" x2="240" y2="675"/>
+    <line x1="480" y1="0" x2="480" y2="675"/>
+    <line x1="720" y1="0" x2="720" y2="675"/>
+    <line x1="960" y1="0" x2="960" y2="675"/>
+  </g>
+  <g transform="translate(600, 275)">
+    <path d="M-56,-76 L0,64 L56,-76 L28,-76 L0,-4 L-28,-76 Z" fill="#FAF9F6"/>
+    <circle cx="0" cy="84" r="6" fill="#60A5FA"/>
+  </g>
+  <text x="600" y="425" text-anchor="middle" font-family="Georgia, serif" font-size="56" font-weight="700" fill="#FAF9F6" letter-spacing="-1">Vichar<tspan fill="#60A5FA">Mint</tspan></text>
+  <text x="600" y="468" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="18" font-weight="600" fill="#94A3B8" letter-spacing="4">FRESH IDEAS · MINTED CLEARLY</text>
+</svg>
