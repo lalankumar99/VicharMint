@@ -1,0 +1,167 @@
+{
+  "id": 4,
+  "schemaVersion": "1.0.0",
+  "slug": "active-recall-study-system-guide",
+  "status": "published",
+  "contentType": "tutorial",
+  "title": "The Active Recall Study System: Remember More in Half the Time",
+  "subtitle": "Why passive rereading creates an illusion of mastery—and how spaced retrieval, Feynman summaries, and timed micro-quizzes lock concepts into long-term memory.",
+  "excerpt": "Upgrade your exam preparation with a proven four-stage active recall routine, interactive daily checklist, spaced repetition schedule, and quick self-test.",
+  "language": "en",
+  "featured": false,
+  "pinned": false,
+  "categoryId": "education",
+  "tags": ["study-tips", "active-recall", "exams", "productivity", "learning"],
+  "authorId": "editorial",
+  "publishedAt": "2026-12-21T23:50:00+05:30",
+  "updatedAt": "2026-12-21T23:50:00+05:30",
+  "readingTimeMinutes": 5,
+  "featuredImage": {
+    "src": "/assets/images/placeholders/default-cover.svg",
+    "alt": "Active Recall Study System on VicharMint",
+    "caption": "Structured retrieval beats hours of passive highlighting."
+  },
+  "seo": {
+    "metaTitle": "The Active Recall Study System | VicharMint",
+    "metaDescription": "A practical guide to active recall, spaced repetition timelines, and daily study checklists for students and competitive exam learners."
+  },
+  "blocks": [
+    {
+      "type": "lead_paragraph",
+      "data": {
+        "content": "Highlighting a textbook feels productive, yet most students forget over half of what they passively reread within 48 hours. Testing yourself from memory reverses that curve."
+      }
+    },
+    {
+      "type": "statistics_cards",
+      "data": {
+        "items": [
+          { "value": "25 min", "label": "Focused Study Sprint" },
+          { "value": "5 min", "label": "Closed-Book Recall" },
+          { "value": "1-3-7-21", "label": "Spaced Review Days" }
+        ]
+      }
+    },
+    {
+      "type": "heading",
+      "data": {
+        "level": 2,
+        "content": "The 1–3–7–21 Spaced Repetition Timeline"
+      }
+    },
+    {
+      "type": "timeline_list",
+      "data": {
+        "items": [
+          {
+            "date": "Day 1 — First Recall",
+            "title": "Close the Book and Write Key Ideas",
+            "text": "Immediately after studying a chapter, summarize the core formulas and concepts on a blank sheet without peeking."
+          },
+          {
+            "date": "Day 3 — Gap Check",
+            "title": "Fix Only What You Forgot",
+            "text": "Review your missed points and solve 3 to 5 targeted practice questions or numericals."
+          },
+          {
+            "date": "Day 7 — Mixed Practice",
+            "title": "Interleave Topics Together",
+            "text": "Combine questions from two different chapters so your brain learns to pick the right method automatically."
+          },
+          {
+            "date": "Day 21 — Exam Simulation",
+            "title": "Timed 10-Minute Mini Test",
+            "text": "Answer exam-style questions under a strict timer to build speed and calm under pressure."
+          }
+        ]
+      }
+    },
+    {
+      "type": "heading",
+      "data": {
+        "level": 2,
+        "content": "Choose Your Study Mode"
+      }
+    },
+    {
+      "type": "tabs",
+      "data": {
+        "tabs": [
+          {
+            "label": "Theory Subjects",
+            "content": "Turn every subheading into a question before reading. After finishing the section, answer the question aloud in simple language as if teaching a friend."
+          },
+          {
+            "label": "Numerical & Engineering",
+            "content": "Write down the given data and formula from memory first. Never copy a solved example line by line—cover the solution and attempt the next step yourself."
+          },
+          {
+            "label": "Last-Week Revision",
+            "content": "Spend 70% of your time on previous-year questions and your mistake notebook, and only 30% re-reading crisp one-page formula sheets."
+          }
+        ]
+      }
+    },
+    {
+      "type": "callout_pro_tip",
+      "data": {
+        "title": "Keep a 1-Page Mistake Notebook",
+        "body": "Every time you miss an MCQ or slip on a calculation step, log the exact reason in one line. Reviewing your mistake log before exams yields the highest score jump per minute."
+      }
+    },
+    {
+      "type": "heading",
+      "data": {
+        "level": 2,
+        "content": "Daily Study Session Checklist"
+      }
+    },
+    {
+      "type": "checklist",
+      "data": {
+        "items": [
+          { "text": "Phone on Do Not Disturb during the 25-minute sprint", "checked": false },
+          { "text": "Write 3 recall questions before opening notes", "checked": false },
+          { "text": "Complete 5 closed-book practice questions", "checked": false },
+          { "text": "Log any weak formula or concept in the mistake notebook", "checked": false }
+        ]
+      }
+    },
+    {
+      "type": "heading",
+      "data": {
+        "level": 2,
+        "content": "Quick Self-Check"
+      }
+    },
+    {
+      "type": "mcq",
+      "data": {
+        "question": "Why does closed-book recall build stronger memory than rereading highlighted notes?",
+        "options": [
+          "Rereading takes less paper",
+          "Actively retrieving information strengthens neural pathways and exposes hidden gaps",
+          "Highlighting only works for math subjects"
+        ],
+        "answerIndex": 1,
+        "explanation": "Retrieval practice forces your brain to reconstruct answers, immediately revealing what you truly know versus what only looks familiar."
+      }
+    },
+    {
+      "type": "faq_accordion",
+      "data": {
+        "items": [
+          {
+            "question": "How long should one active recall session last?",
+            "answer": "Aim for 25 to 40 minutes of deep focus followed by a 5-minute recall summary and a short screen-free break.",
+            "open": true
+          },
+          {
+            "question": "What if I forget almost everything during my first recall attempt?",
+            "answer": "That is completely normal and actually beneficial. Struggling briefly before checking the answer makes the correction stick far better than passive reading."
+          }
+        ]
+      }
+    }
+  ]
+}
