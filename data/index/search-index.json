@@ -1,7 +1,32 @@
 {
-  "generatedAt": "2026-12-21T18:02:08.890Z",
-  "total": 3,
+  "generatedAt": "2026-12-21T18:24:23.918Z",
+  "total": 4,
   "items": [
+    {
+      "id": 4,
+      "slug": "active-recall-study-system-guide",
+      "title": "The Active Recall Study System: Remember More in Half the Time",
+      "excerpt": "Upgrade your exam preparation with a proven four-stage active recall routine, interactive daily checklist, spaced repetition schedule, and quick self-test.",
+      "contentType": "tutorial",
+      "categoryId": "education",
+      "categoryName": "Education & Careers",
+      "tags": [
+        "study-tips",
+        "active-recall",
+        "exams",
+        "productivity",
+        "learning"
+      ],
+      "authorId": "editorial",
+      "authorName": "VicharMint Editorial Desk",
+      "publishedAt": "2026-12-21T23:50:00+05:30",
+      "readingTimeMinutes": 5,
+      "featuredImage": {
+        "src": "/assets/images/placeholders/default-cover.svg",
+        "alt": "Active Recall Study System on VicharMint",
+        "caption": "Structured retrieval beats hours of passive highlighting."
+      }
+    },
     {
       "id": 3,
       "slug": "how-power-transformers-run-the-modern-grid",
