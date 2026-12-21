@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>VicharMint — Fresh Ideas, Minted Clearly</title>
+  <meta name="description" content="VicharMint is a modern digital magazine delivering sharp editorial stories, deep explainers, technology, finance, education, and fresh perspectives." />
+  <meta name="robots" content="index, follow" />
+  <meta name="theme-color" content="#0B192C" />
+  <link rel="canonical" href="https://vicharmint.com/" />
+
+  <!-- Open Graph & Social -->
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="VicharMint" />
+  <meta property="og:title" content="VicharMint — Fresh Ideas, Minted Clearly" />
+  <meta property="og:description" content="Sharp editorial stories, deep explainers, and interactive knowledge on VicharMint." />
+  <meta property="og:url" content="https://vicharmint.com/" />
+  <meta property="og:image" content="https://vicharmint.com/assets/images/brand/og-default.png" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="VicharMint — Fresh Ideas, Minted Clearly" />
+  <meta name="twitter:description" content="Sharp editorial stories, deep explainers, and interactive knowledge on VicharMint." />
+  <meta name="twitter:image" content="https://vicharmint.com/assets/images/brand/og-default.png" />
+
+  <!-- Icons & PWA -->
+  <link rel="icon" href="/assets/icons/favicon.ico" />
+  <link rel="apple-touch-icon" href="/assets/icons/apple-touch-icon.png" />
+  <link rel="manifest" href="/manifest.webmanifest" />
+
+  <!-- Editorial Typography -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Newsreader:ital,opsz,wght@0,6..72,500;0,6..72,600;0,6..72,700;1,6..72,500&display=swap" rel="stylesheet" />
+
+  <!-- Core 4 Stylesheets -->
+  <link rel="stylesheet" href="/css/style.css" />
+  <link rel="stylesheet" href="/css/components.css" />
+  <link rel="stylesheet" href="/css/pages.css" />
+  <link rel="stylesheet" href="/css/responsive.css" />
+</head>
+<body data-page="home">
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <!-- Dynamic Announcement / Breaking Ribbon -->
+  <div id="breaking-ribbon" class="breaking-ribbon" role="region" aria-label="Breaking announcement" hidden></div>
+
+  <!-- Editorial Masthead Header -->
+  <header class="site-header" id="site-header" role="banner">
+    <div class="container header-inner">
+      <div class="header-left">
+        <button
+          type="button"
+          class="icon-btn menu-toggle-btn"
+          id="menu-toggle-btn"
+          aria-label="Open navigation menu"
+          aria-expanded="false"
+          aria-controls="mobile-drawer"
+        >
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <line x1="3" y1="6" x2="21" y2="6" />
+            <line x1="3" y1="12" x2="21" y2="12" />
+            <line x1="3" y1="18" x2="21" y2="18" />
+          </svg>
+        </button>
+
+        <a class="brand-logo" href="/index.html" aria-label="VicharMint Home">
+          <img
+            src="/assets/images/brand/logo.png"
+            alt=""
+            class="brand-emblem"
+            width="34"
+            height="34"
+            onerror="this.hidden=true"
+          />
+          <span class="brand-wordmark">
+            <span class="brand-vichar">Vichar</span><span class="brand-mint">Mint</span>
+          </span>
+        </a>
+      </div>
+
+      <nav class="primary-nav" id="primary-nav" aria-label="Primary Navigation"></nav>
+
+      <div class="header-actions">
+        <a href="/search.html" class="icon-btn" aria-label="Search VicharMint" title="Search">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="11" cy="11" r="8" />
+            <line x1="21" y1="21" x2="16.65" y2="16.65" />
+          </svg>
+        </a>
+        <button type="button" class="icon-btn theme-toggle-btn" id="theme-toggle-btn" aria-label="Toggle color theme" title="Toggle Theme">
+          <svg class="icon-sun" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="5" />
+            <line x1="12" y1="1" x2="12" y2="3" />
+            <line x1="12" y1="21" x2="12" y2="23" />
+            <line x1="4.22" y1="4.22" x2="5.64" y2="5.64" />
+            <line x1="18.36" y1="18.36" x2="19.78" y2="19.78" />
+            <line x1="1" y1="12" x2="3" y2="12" />
+            <line x1="21" y1="12" x2="23" y2="12" />
+            <line x1="4.22" y1="19.78" x2="5.64" y2="18.36" />
+            <line x1="18.36" y1="5.64" x2="19.78" y2="4.22" />
+          </svg>
+          <svg class="icon-moon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z" />
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Category Quick-Filter Strip -->
+    <div class="category-strip-wrap">
+      <div class="container category-strip" id="category-strip" role="navigation" aria-label="Categories"></div>
+    </div>
+  </header>
+
+  <!-- Slide-Over Mobile Navigation Drawer -->
+  <aside class="mobile-drawer" id="mobile-drawer" aria-label="Mobile Navigation" hidden>
+    <div class="drawer-backdrop" data-close-drawer></div>
+    <div class="drawer-panel">
+      <div class="drawer-header">
+        <span class="brand-wordmark">
+          <span class="brand-vichar">Vichar</span><span class="brand-mint">Mint</span>
+        </span>
+        <button type="button" class="icon-btn" data-close-drawer aria-label="Close navigation menu">&times;</button>
+      </div>
+      <div class="drawer-body" id="mobile-drawer-body"></div>
+    </div>
+  </aside>
+
+  <!-- Main Editorial Canvas -->
+  <main id="main-content" class="home-main" role="main">
+    <!-- Hero Magazine Spotlight -->
+    <section class="home-hero-band" aria-label="Featured Story">
+      <div class="container" id="hero-section">
+        <div class="skeleton-hero" aria-hidden="true">
+          <div class="skeleton-box skeleton-hero-media"></div>
+          <div class="skeleton-hero-copy">
+            <div class="skeleton-line short"></div>
+            <div class="skeleton-line title"></div>
+            <div class="skeleton-line"></div>
+            <div class="skeleton-line medium"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Editors' Picks / Featured Rail -->
+    <section class="home-section container" id="featured-section" aria-label="Editors Picks" hidden></section>
+
+    <!-- Latest Stories + Sticky Sidebar -->
+    <section class="home-section container home-editorial-grid" aria-label="Latest Stories">
+      <div class="home-feed-column">
+        <div class="section-heading-row">
+          <div>
+            <p class="eyebrow">Fresh Off The Press</p>
+            <h2 class="section-title">Latest Stories</h2>
+          </div>
+          <a href="/search.html" class="section-action-link">View All &rarr;</a>
+        </div>
+
+        <div id="latest-articles-grid" class="articles-grid" aria-live="polite">
+          <div class="skeleton-card" aria-hidden="true"></div>
+          <div class="skeleton-card" aria-hidden="true"></div>
+          <div class="skeleton-card" aria-hidden="true"></div>
+        </div>
+
+        <nav id="home-pagination" class="pagination-bar" aria-label="Articles Pagination"></nav>
+      </div>
+
+      <aside id="home-sidebar" class="editorial-sidebar" aria-label="Editorial Sidebar"></aside>
+    </section>
+
+    <!-- Dynamic Category & Curated Sections (from homepage.json) -->
+    <div id="homepage-sections" class="homepage-dynamic-sections"></div>
+  </main>
+
+  <!-- Editorial Footer -->
+  <footer class="site-footer" id="site-footer" role="contentinfo">
+    <div class="container footer-grid" id="footer-grid"></div>
+    <div class="container footer-bottom" id="footer-bottom">
+      <p>&copy; VicharMint. Fresh Ideas, Minted Clearly.</p>
+    </div>
+  </footer>
+
+  <!-- App-Like Mobile Bottom Navigation -->
+  <nav class="mobile-bottom-nav" id="mobile-bottom-nav" aria-label="Quick Mobile Navigation">
+    <a href="/index.html" class="bottom-nav-item active" aria-current="page">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+        <path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z" />
+      </svg>
+      <span>Home</span>
+    </a>
+    <a href="/category.html" class="bottom-nav-item">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+        <rect x="3" y="3" width="7" height="7" />
+        <rect x="14" y="3" width="7" height="7" />
+        <rect x="14" y="14" width="7" height="7" />
+        <rect x="3" y="14" width="7" height="7" />
+      </svg>
+      <span>Topics</span>
+    </a>
+    <a href="/search.html" class="bottom-nav-item">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+        <circle cx="11" cy="11" r="8" />
+        <line x1="21" y1="21" x2="16.65" y2="16.65" />
+      </svg>
+      <span>Search</span>
+    </a>
+    <button type="button" class="bottom-nav-item" id="bottom-theme-btn">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+        <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z" />
+      </svg>
+      <span>Theme</span>
+    </button>
+  </nav>
+
+  <!-- Toast & PWA Update Region -->
+  <div id="toast-region" class="toast-region" role="status" aria-live="polite"></div>
+
+  <noscript>
+    <div class="container noscript-banner">
+      VicharMint requires JavaScript to load and render JSON articles. Please enable JavaScript in your browser.
+    </div>
+  </noscript>
+
+  <!-- Core 2 JavaScript Engines -->
+  <script src="/js/data-loader.js" defer></script>
+  <script src="/js/app.js" defer></script>
+</body>
+</html>
