@@ -1,7 +1,32 @@
 {
-  "generatedAt": "2026-12-21T17:57:08.622Z",
-  "total": 2,
+  "generatedAt": "2026-12-21T18:02:08.890Z",
+  "total": 3,
   "items": [
+    {
+      "id": 3,
+      "slug": "how-power-transformers-run-the-modern-grid",
+      "title": "How Power Transformers Run the Modern Electrical Grid",
+      "excerpt": "Watch an interactive visual breakdown of how power transformers step voltage up and down across modern power grids, complete with photos, formulas, and a solved numerical.",
+      "contentType": "course-lesson",
+      "categoryId": "science",
+      "categoryName": "Science & Engineering",
+      "tags": [
+        "electrical-engineering",
+        "transformers",
+        "power-grid",
+        "physics",
+        "video-guide"
+      ],
+      "authorId": "editorial",
+      "authorName": "VicharMint Editorial Desk",
+      "publishedAt": "2026-12-21T23:30:00+05:30",
+      "readingTimeMinutes": 6,
+      "featuredImage": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Vavilala_substation.jpg?width=1200",
+        "alt": "High-voltage electrical substation with power transformers and busbars",
+        "caption": "An electrical substation stepping voltage for regional distribution. Photo: Wikimedia Commons."
+      }
+    },
     {
       "id": 2,
       "slug": "smart-personal-finance-playbook-2026",
