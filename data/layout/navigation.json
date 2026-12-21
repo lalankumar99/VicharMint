@@ -1,0 +1,10 @@
+{
+  "primary": [
+    { "label": "Home", "href": "/index.html" },
+    { "label": "Technology", "href": "/category.html?cat=technology" },
+    { "label": "Finance", "href": "/category.html?cat=finance" },
+    { "label": "Science", "href": "/category.html?cat=science" },
+    { "label": "Education", "href": "/category.html?cat=education" },
+    { "label": "Topics", "href": "/category.html" }
+  ]
+}
