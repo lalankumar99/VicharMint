@@ -1,0 +1,16 @@
+{
+  "presets": {
+    "key_summary": {
+      "title": "Key Takeaways"
+    },
+    "exam_tip": {
+      "title": "Exam Pro Tip"
+    },
+    "editorial_disclaimer": {
+      "title": "Editorial Note"
+    },
+    "quick_check": {
+      "question": "Quick Concept Check"
+    }
+  }
+}
