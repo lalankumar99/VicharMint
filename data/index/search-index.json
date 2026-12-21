@@ -1,5 +1,31 @@
 {
-  "generatedAt": "2026-12-21T17:37:04.309Z",
-  "total": 0,
-  "items": []
+  "generatedAt": "2026-12-21T17:42:16.216Z",
+  "total": 1,
+  "items": [
+    {
+      "id": 1,
+      "slug": "welcome-to-vicharmint-json-publishing",
+      "title": "Inside VicharMint: How JSON-Driven Publishing Replaces Heavy CMS Platforms",
+      "excerpt": "Discover how VicharMint turns individual JSON files into a fast, interactive, SEO-ready digital publication with zero backend overhead.",
+      "contentType": "standard",
+      "categoryId": "technology",
+      "categoryName": "Technology",
+      "tags": [
+        "vicharmint",
+        "web-architecture",
+        "json",
+        "performance",
+        "vercel"
+      ],
+      "authorId": "founder",
+      "authorName": "Editor-in-Chief",
+      "publishedAt": "2026-12-21T17:00:00+05:30",
+      "readingTimeMinutes": 5,
+      "featuredImage": {
+        "src": "/assets/images/placeholders/default-cover.svg",
+        "alt": "VicharMint Digital Magazine Launch Cover",
+        "caption": "VicharMint combines international editorial typography with a lightweight JSON engine."
+      }
+    }
+  ]
 }
