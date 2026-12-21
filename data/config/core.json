@@ -1,0 +1,10 @@
+{
+  "siteName": "VicharMint",
+  "tagline": "Fresh Ideas, Minted Clearly",
+  "description": "VicharMint is a premium JSON-driven digital magazine delivering sharp journalism, technology explainers, personal finance, and interactive educational guides.",
+  "siteUrl": "https://vicharmint.com",
+  "buildVersion": "1.0.0",
+  "schemaVersion": "1.0.0",
+  "defaultLanguage": "en",
+  "contactEmail": "editorial@vicharmint.com"
+}
