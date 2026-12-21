@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>Article | VicharMint</title>
+  <meta name="description" content="Read in-depth stories, explainers, and interactive guides on VicharMint." />
+  <meta name="robots" content="index, follow" />
+  <meta name="theme-color" content="#0B192C" />
+  <link rel="canonical" href="https://vicharmint.com/article.html" />
+
+  <!-- Open Graph & Social (Updated dynamically per article) -->
+  <meta property="og:type" content="article" />
+  <meta property="og:site_name" content="VicharMint" />
+  <meta property="og:title" content="VicharMint Article" />
+  <meta property="og:description" content="Fresh ideas, sharp editorial journalism, and interactive knowledge on VicharMint." />
+  <meta property="og:image" content="https://vicharmint.com/assets/images/brand/og-default.png" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="VicharMint Article" />
+  <meta name="twitter:description" content="Fresh ideas, sharp editorial journalism, and interactive knowledge on VicharMint." />
+  <meta name="twitter:image" content="https://vicharmint.com/assets/images/brand/og-default.png" />
+
+  <!-- Icons & PWA -->
+  <link rel="icon" href="/assets/icons/favicon.ico" />
+  <link rel="apple-touch-icon" href="/assets/icons/apple-touch-icon.png" />
+  <link rel="manifest" href="/manifest.webmanifest" />
+
+  <!-- Editorial Typography -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Newsreader:ital,opsz,wght@0,6..72,500;0,6..72,600;0,6..72,700;1,6..72,500&display=swap" rel="stylesheet" />
+
+  <!-- Core 4 Stylesheets -->
+  <link rel="stylesheet" href="/css/style.css" />
+  <link rel="stylesheet" href="/css/components.css" />
+  <link rel="stylesheet" href="/css/pages.css" />
+  <link rel="stylesheet" href="/css/responsive.css" />
+</head>
+<body data-page="article">
+  <a class="skip-link" href="#main-content">Skip to article content</a>
+
+  <!-- Reading Progress Bar -->
+  <div class="reading-progress-track" aria-hidden="true">
+    <div id="reading-progress-bar" class="reading-progress-bar"></div>
+  </div>
+
+  <!-- Editorial Masthead Header -->
+  <header class="site-header" id="site-header" role="banner">
+    <div class="container header-inner">
+      <div class="header-left">
+        <button
+          type="button"
+          class="icon-btn menu-toggle-btn"
+          id="menu-toggle-btn"
+          aria-label="Open navigation menu"
+          aria-expanded="false"
+          aria-controls="mobile-drawer"
+        >
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <line x1="3" y1="6" x2="21" y2="6" />
+            <line x1="3" y1="12" x2="21" y2="12" />
+            <line x1="3" y1="18" x2="21" y2="18" />
+          </svg>
+        </button>
+
+        <a class="brand-logo" href="/index.html" aria-label="VicharMint Home">
+          <img
+            src="/assets/images/brand/logo.png"
+            alt=""
+            class="brand-emblem"
+            width="34"
+            height="34"
+            onerror="this.hidden=true"
+          />
+          <span class="brand-wordmark">
+            <span class="brand-vichar">Vichar</span><span class="brand-mint">Mint</span>
+          </span>
+        </a>
+      </div>
+
+      <nav class="primary-nav" id="primary-nav" aria-label="Primary Navigation"></nav>
+
+      <div class="header-actions">
+        <a href="/search.html" class="icon-btn" aria-label="Search VicharMint" title="Search">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="11" cy="11" r="8" />
+            <line x1="21" y1="21" x2="16.65" y2="16.65" />
+          </svg>
+        </a>
+        <button type="button" class="icon-btn theme-toggle-btn" id="theme-toggle-btn" aria-label="Toggle color theme" title="Toggle Theme">
+          <svg class="icon-sun" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="5" />
+            <line x1="12" y1="1" x2="12" y2="3" />
+            <line x1="12" y1="21" x2="12" y2="23" />
+            <line x1="4.22" y1="4.22" x2="5.64" y2="5.64" />
+            <line x1="18.36" y1="18.36" x2="19.78" y2="19.78" />
+            <line x1="1" y1="12" x2="3" y2="12" />
+            <line x1="21" y1="12" x2="23" y2="12" />
+            <line x1="4.22" y1="19.78" x2="5.64" y2="18.36" />
+            <line x1="18.36" y1="5.64" x2="19.78" y2="4.22" />
+          </svg>
+          <svg class="icon-moon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z" />
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Slide-Over Mobile Drawer -->
+  <aside class="mobile-drawer" id="mobile-drawer" aria-label="Mobile Navigation" hidden>
+    <div class="drawer-backdrop" data-close-drawer></div>
+    <div class="drawer-panel">
+      <div class="drawer-header">
+        <span class="brand-wordmark">
+          <span class="brand-vichar">Vichar</span><span class="brand-mint">Mint</span>
+        </span>
+        <button type="button" class="icon-btn" data-close-drawer aria-label="Close navigation menu">&times;</button>
+      </div>
+      <div class="drawer-body" id="mobile-drawer-body"></div>
+    </div>
+  </aside>
+
+  <!-- Main Article Reader -->
+  <main id="main-content" class="article-main" role="main">
+    <div class="container">
+      <!-- Breadcrumbs -->
+      <nav id="article-breadcrumbs" class="breadcrumbs" aria-label="Breadcrumb"></nav>
+
+      <!-- Article Header & Meta -->
+      <header id="article-header" class="article-header">
+        <div class="skeleton-article-header" aria-hidden="true">
+          <div class="skeleton-line short"></div>
+          <div class="skeleton-line title"></div>
+          <div class="skeleton-line medium"></div>
+        </div>
+      </header>
+
+      <!-- Optional Series / Update / Sponsored Notices -->
+      <div id="article-notices" class="article-notices" hidden></div>
+
+      <!-- Featured Cover Image -->
+      <figure id="article-featured-media" class="article-featured-media" hidden></figure>
+
+      <!-- Editorial Reading Grid (Content + Sticky Sidebar) -->
+      <div class="article-layout-grid" id="article-layout-grid">
+        <article class="article-body-column" id="article-container">
+          <!-- Mobile Collapsible TOC -->
+          <details id="mobile-toc-wrap" class="mobile-toc-wrap" hidden>
+            <summary class="mobile-toc-summary">Table of Contents</summary>
+            <nav id="mobile-toc-nav" class="toc-nav" aria-label="Article Table of Contents"></nav>
+          </details>
+
+          <!-- Universal Content Blocks Container -->
+          <div id="article-blocks" class="article-blocks" aria-live="polite"></div>
+
+          <!-- Footnotes, Bibliography & Downloadable Resources -->
+          <section id="article-footnotes" class="article-appendix" aria-label="Footnotes" hidden></section>
+          <section id="article-bibliography" class="article-appendix" aria-label="References and Bibliography" hidden></section>
+          <section id="article-resources" class="article-appendix" aria-label="Downloadable Resources" hidden></section>
+
+          <!-- Tags & Share Footer -->
+          <div id="article-tags" class="article-tags-bar" hidden></div>
+          <div id="article-share-bar" class="article-share-bar" hidden></div>
+
+          <!-- Author Bio Card -->
+          <section id="article-author-bio" class="author-bio-card" aria-label="About the Author" hidden></section>
+
+          <!-- Previous / Next & Series Navigation -->
+          <nav id="article-prev-next" class="prev-next-nav" aria-label="Adjacent Articles" hidden></nav>
+        </article>
+
+        <!-- Sticky Desktop Sidebar -->
+        <aside id="article-sidebar" class="article-sidebar" aria-label="Article Navigation and Sidebar">
+          <div id="article-toc-card" class="sidebar-card toc-card" hidden>
+            <h2 class="sidebar-card-title">On This Page</h2>
+            <nav id="article-toc" class="toc-nav" aria-label="Table of Contents"></nav>
+          </div>
+          <div id="article-sidebar-widgets" class="sidebar-widgets-stack"></div>
+        </aside>
+      </div>
+
+      <!-- Related Articles -->
+      <section id="article-related" class="related-articles-section" aria-label="Related Articles" hidden></section>
+    </div>
+  </main>
+
+  <!-- Editorial Footer -->
+  <footer class="site-footer" id="site-footer" role="contentinfo">
+    <div class="container footer-grid" id="footer-grid"></div>
+    <div class="container footer-bottom" id="footer-bottom">
+      <p>&copy; VicharMint. Fresh Ideas, Minted Clearly.</p>
+    </div>
+  </footer>
+
+  <!-- Accessible Image Lightbox Modal -->
+  <div id="media-lightbox" class="lightbox-modal" role="dialog" aria-modal="true" aria-label="Image Preview" hidden>
+    <div class="lightbox-backdrop" data-close-lightbox></div>
+    <div class="lightbox-content">
+      <button type="button" class="lightbox-close" data-close-lightbox aria-label="Close image preview">&times;</button>
+      <img id="lightbox-img" src="" alt="" />
+      <p id="lightbox-caption" class="lightbox-caption"></p>
+    </div>
+  </div>
+
+  <!-- App-Like Mobile Bottom Navigation -->
+  <nav class="mobile-bottom-nav" id="mobile-bottom-nav" aria-label="Quick Mobile Navigation">
+    <a href="/index.html" class="bottom-nav-item">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+        <path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z" />
+      </svg>
+      <span>Home</span>
+    </a>
+    <a href="/category.html" class="bottom-nav-item">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+        <rect x="3" y="3" width="7" height="7" />
+        <rect x="14" y="3" width="7" height="7" />
+        <rect x="14" y="14" width="7" height="7" />
+        <rect x="3" y="14" width="7" height="7" />
+      </svg>
+      <span>Topics</span>
+    </a>
+    <a href="/search.html" class="bottom-nav-item">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+        <circle cx="11" cy="11" r="8" />
+        <line x1="21" y1="21" x2="16.65" y2="16.65" />
+      </svg>
+      <span>Search</span>
+    </a>
+    <button type="button" class="bottom-nav-item" id="bottom-save-btn" aria-label="Save article offline">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+        <path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z" />
+      </svg>
+      <span>Save</span>
+    </button>
+  </nav>
+
+  <!-- Toast & PWA Update Region -->
+  <div id="toast-region" class="toast-region" role="status" aria-live="polite"></div>
+
+  <noscript>
+    <div class="container noscript-banner">
+      VicharMint requires JavaScript to render JSON articles. Please enable JavaScript in your browser.
+    </div>
+  </noscript>
+
+  <!-- Core 2 JavaScript Engines -->
+  <script src="/js/data-loader.js" defer></script>
+  <script src="/js/app.js" defer></script>
+</body>
+</html>
