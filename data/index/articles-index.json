@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T18:24:23.918Z",
+  "generatedAt": "2026-12-21T18:27:25.420Z",
   "total": 4,
   "articles": [
     {
@@ -8,8 +8,8 @@
       "status": "published",
       "contentType": "tutorial",
       "title": "The Active Recall Study System: Remember More in Half the Time",
-      "subtitle": "Why passive rereading creates an illusion of mastery—and how spaced retrieval, Feynman summaries, and timed micro-quizzes lock concepts into long-term memory.",
-      "excerpt": "Upgrade your exam preparation with a proven four-stage active recall routine, interactive daily checklist, spaced repetition schedule, and quick self-test.",
+      "subtitle": "Why passive rereading creates an illusion of mastery—and how spaced retrieval, mistake notebooks, and timed micro-quizzes lock concepts into long-term memory.",
+      "excerpt": "Upgrade your exam preparation with a visual, science-backed active recall routine, spaced repetition timeline, interactive checklist, and self-test.",
       "categoryId": "education",
       "categoryName": "Education & Careers",
       "subcategoryId": "",
@@ -22,15 +22,15 @@
       ],
       "authorId": "editorial",
       "authorName": "VicharMint Editorial Desk",
-      "featured": false,
+      "featured": true,
       "pinned": false,
-      "publishedAt": "2026-12-21T23:50:00+05:30",
-      "updatedAt": "2026-12-21T23:50:00+05:30",
-      "readingTimeMinutes": 5,
+      "publishedAt": "2026-12-21T23:55:00+05:30",
+      "updatedAt": "2026-12-21T23:55:00+05:30",
+      "readingTimeMinutes": 6,
       "featuredImage": {
-        "src": "/assets/images/placeholders/default-cover.svg",
-        "alt": "Active Recall Study System on VicharMint",
-        "caption": "Structured retrieval beats hours of passive highlighting."
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Laptop_on_desk_book_stacks_(Unsplash).jpg?width=1200",
+        "alt": "Clean study desk with laptop, warm lamp, and stacked reference books",
+        "caption": "A distraction-free study desk designed for focused retrieval sprints. Photo: Wikimedia Commons (CC0)."
       }
     },
     {
