@@ -1,0 +1,195 @@
+{
+  "id": 1,
+  "schemaVersion": "1.0.0",
+  "slug": "welcome-to-vicharmint-json-publishing",
+  "status": "published",
+  "contentType": "standard",
+  "title": "Inside VicharMint: How JSON-Driven Publishing Replaces Heavy CMS Platforms",
+  "subtitle": "Why a 10-file static architecture powered by modular JSON, GitHub Actions, and Vercel delivers magazine-grade speed without a database.",
+  "excerpt": "Discover how VicharMint turns individual JSON files into a fast, interactive, SEO-ready digital publication with zero backend overhead.",
+  "language": "en",
+  "featured": true,
+  "pinned": true,
+  "categoryId": "technology",
+  "tags": ["vicharmint", "web-architecture", "json", "performance", "vercel"],
+  "authorId": "founder",
+  "publishedAt": "2026-12-21T17:00:00+05:30",
+  "updatedAt": "2026-12-21T17:00:00+05:30",
+  "readingTimeMinutes": 5,
+  "featuredImage": {
+    "src": "/assets/images/placeholders/default-cover.svg",
+    "alt": "VicharMint Digital Magazine Launch Cover",
+    "caption": "VicharMint combines international editorial typography with a lightweight JSON engine."
+  },
+  "seo": {
+    "metaTitle": "Inside VicharMint: JSON-Driven Digital Publishing",
+    "metaDescription": "Learn how VicharMint renders rich editorial articles, interactive quizzes, tables, and formulas from clean standalone JSON files."
+  },
+  "blocks": [
+    {
+      "type": "lead_paragraph",
+      "data": {
+        "content": "Modern digital publishing does not need bloated servers, fragile plugins, or slow database queries to look and feel like an international magazine."
+      }
+    },
+    {
+      "type": "drop_cap_paragraph",
+      "data": {
+        "content": [
+          { "text": "Every article on " },
+          { "text": "VicharMint", "marks": ["bold"] },
+          { "text": " lives inside its own independent JSON file. When a new file is committed to GitHub, the automated discovery pipeline validates it, rebuilds the search index and XML sitemap, and deploys globally in seconds." }
+        ]
+      }
+    },
+    {
+      "type": "statistics_cards",
+      "data": {
+        "items": [
+          { "value": "10", "label": "Fixed Core Files" },
+          { "value": "18", "label": "Block Categories (A–R)" },
+          { "value": "0", "label": "Databases Required" }
+        ]
+      }
+    },
+    {
+      "type": "heading",
+      "data": {
+        "level": 2,
+        "content": "Why Individual Article JSON Files Matter"
+      }
+    },
+    {
+      "type": "paragraph",
+      "data": {
+        "content": "Instead of cramming hundreds of posts into one giant file that slows down every visitor, VicharMint loads a compact index for feeds and fetches only the exact article JSON you open."
+      }
+    },
+    {
+      "type": "comparison_table",
+      "data": {
+        "caption": "Traditional CMS vs. VicharMint Architecture",
+        "headers": ["Dimension", "Traditional CMS", "VicharMint"],
+        "rows": [
+          ["Hosting Cost", "Server + DB billing", "Free static Edge CDN"],
+          ["Security Surface", "Admin login & plugins", "Zero backend, XSS-safe DOM"],
+          ["Routine Publishing", "Dashboard editor", "Add data/posts/{id}.json"],
+          ["Offline Support", "Rarely built-in", "Native PWA + Save Offline"]
+        ]
+      }
+    },
+    {
+      "type": "heading",
+      "data": {
+        "level": 2,
+        "content": "Built for Developers, Educators, and Readers"
+      }
+    },
+    {
+      "type": "callout_tip",
+      "data": {
+        "title": "Fault-Isolated Rendering",
+        "body": "Each content block runs inside its own safety boundary. Even if a future block type is unknown or partially configured, the rest of the article renders cleanly."
+      }
+    },
+    {
+      "type": "code_block",
+      "data": {
+        "filename": "data/posts/2.json",
+        "language": "json",
+        "code": "{\n  \"id\": 2,\n  \"status\": \"published\",\n  \"title\": \"My Next Story\",\n  \"blocks\": [\n    { \"type\": \"paragraph\", \"data\": { \"content\": \"Hello VicharMint!\" } }\n  ]\n}"
+      }
+    },
+    {
+      "type": "math_formula",
+      "data": {
+        "title": "Lazy-Loaded Math Support",
+        "expression": "E = mc^2 \\quad \\text{and} \\quad P = V \\cdot I \\cdot \\cos(\\phi)",
+        "description": "KaTeX loads automatically only on articles that include mathematical or engineering formulas."
+      }
+    },
+    {
+      "type": "pros_cons_list",
+      "data": {
+        "prosTitle": "Strengths",
+        "consTitle": "Honest Trade-Offs",
+        "pros": [
+          "Instant global speed on Vercel Edge CDN",
+          "Complete Git version history for every article",
+          "Zero database maintenance or server downtime"
+        ],
+        "cons": [
+          "Community polls require an external form endpoint for global votes",
+          "Social preview bots without JS see default Open Graph tags"
+        ]
+      }
+    },
+    {
+      "type": "heading",
+      "data": {
+        "level": 2,
+        "content": "Interactive Reader Check"
+      }
+    },
+    {
+      "type": "mcq",
+      "data": {
+        "question": "What triggers automatic article discovery and sitemap updates in VicharMint?",
+        "options": [
+          "Manually editing index.html after every post",
+          "Committing a numbered JSON file in data/posts/ to GitHub",
+          "Logging into a WordPress admin dashboard"
+        ],
+        "answerIndex": 1,
+        "explanation": "GitHub Actions scans data/posts/*.json automatically and regenerates the index and sitemap."
+      }
+    },
+    {
+      "type": "blockquote",
+      "data": {
+        "quote": "Clarity is the ultimate form of editorial luxury. When the technology gets out of the way, great ideas shine.",
+        "author": "VicharMint Editorial Desk",
+        "role": "Launch Edition"
+      }
+    },
+    {
+      "type": "heading",
+      "data": {
+        "level": 2,
+        "content": "Frequently Asked Questions"
+      }
+    },
+    {
+      "type": "faq_accordion",
+      "data": {
+        "items": [
+          {
+            "question": "Do I need to edit HTML or JavaScript to publish a new article?",
+            "answer": "No. Simply add data/posts/2.json, 3.json, and commit to GitHub. The workflow updates everything automatically.",
+            "open": true
+          },
+          {
+            "question": "How do I keep an article as a draft before publishing?",
+            "answer": "Set \"status\": \"draft\" inside the article JSON. It will be excluded from the homepage, search index, and sitemap until you change it to \"published\"."
+          }
+        ]
+      }
+    }
+  ],
+  "structuredData": [
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Do I need to edit HTML or JavaScript to publish a new article?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Simply add data/posts/2.json, 3.json, and commit to GitHub. The workflow updates everything automatically."
+          }
+        }
+      ]
+    }
+  ]
+}
