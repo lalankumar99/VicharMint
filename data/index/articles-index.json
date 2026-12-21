@@ -1,7 +1,38 @@
 {
-  "generatedAt": "2026-12-21T17:42:16.216Z",
-  "total": 1,
+  "generatedAt": "2026-12-21T17:57:08.622Z",
+  "total": 2,
   "articles": [
+    {
+      "id": 2,
+      "slug": "smart-personal-finance-playbook-2026",
+      "status": "published",
+      "contentType": "tutorial",
+      "title": "The 5-Step Personal Finance Playbook: From Emergency Fund to Compounding",
+      "subtitle": "A practical, jargon-free blueprint to structure your income, protect against financial shocks, and build steady long-term wealth.",
+      "excerpt": "Learn how to organize your monthly cash flow, size an emergency fund properly, avoid high-interest traps, and automate long-term investing.",
+      "categoryId": "finance",
+      "categoryName": "Finance & Economy",
+      "subcategoryId": "",
+      "tags": [
+        "personal-finance",
+        "investing",
+        "budgeting",
+        "emergency-fund",
+        "money"
+      ],
+      "authorId": "editorial",
+      "authorName": "VicharMint Editorial Desk",
+      "featured": false,
+      "pinned": false,
+      "publishedAt": "2026-12-21T23:20:00+05:30",
+      "updatedAt": "2026-12-21T23:20:00+05:30",
+      "readingTimeMinutes": 6,
+      "featuredImage": {
+        "src": "/assets/images/placeholders/default-cover.svg",
+        "alt": "Personal Finance Playbook on VicharMint",
+        "caption": "Building wealth starts with a clear cash-flow order of operations."
+      }
+    },
     {
       "id": 1,
       "slug": "welcome-to-vicharmint-json-publishing",
