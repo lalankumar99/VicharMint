@@ -1,0 +1,13 @@
+{
+  "darkMode": true,
+  "pwa": true,
+  "readingProgress": true,
+  "bottomMobileNav": true,
+  "offlineSave": true,
+  "tableOfContents": true,
+  "lightbox": true,
+  "codeCopyButton": true,
+  "socialShare": true,
+  "breakingBanner": true,
+  "diagnosticsMode": false
+}
