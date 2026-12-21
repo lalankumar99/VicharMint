@@ -1,0 +1,10 @@
+{
+  "postsPerPage": 8,
+  "featuredCount": 4,
+  "relatedCount": 3,
+  "readingSpeedWpm": 220,
+  "defaultTheme": "light",
+  "dateLocale": "en-IN",
+  "timezone": "Asia/Kolkata",
+  "excerptMaxLength": 180
+}
