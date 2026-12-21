@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Page Not Found | VicharMint</title>
+  <meta name="description" content="The page or article you are looking for could not be found on VicharMint." />
+  <meta name="robots" content="noindex, follow" />
+  <meta name="theme-color" content="#0B192C" />
+  <link rel="icon" href="/assets/icons/favicon.ico" />
+  <link rel="apple-touch-icon" href="/assets/icons/apple-touch-icon.png" />
+  <link rel="manifest" href="/manifest.webmanifest" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Newsreader:ital,opsz,wght@0,6..72,500;0,6..72,700;1,6..72,500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/css/style.css" />
+  <link rel="stylesheet" href="/css/components.css" />
+  <link rel="stylesheet" href="/css/pages.css" />
+  <link rel="stylesheet" href="/css/responsive.css" />
+</head>
+<body data-page="not-found">
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header" id="site-header" role="banner">
+    <div class="container header-inner">
+      <a class="brand-logo" href="/index.html" aria-label="VicharMint Home">
+        <span class="brand-vichar">Vichar</span><span class="brand-mint">Mint</span>
+      </a>
+      <nav class="primary-nav" aria-label="Primary Navigation">
+        <a href="/index.html" class="nav-link">Home</a>
+        <a href="/search.html" class="nav-link">Search</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content" class="container error-page" role="main">
+    <section class="error-card" aria-labelledby="error-heading">
+      <p class="eyebrow">Error 404</p>
+      <h1 id="error-heading" class="error-title">This page could not be found</h1>
+      <p class="error-message">
+        The article may have been moved, unpublished, or the link might be mistyped.
+        Try searching VicharMint or return to the front page.
+      </p>
+
+      <form class="inline-search-form" action="/search.html" method="get" role="search">
+        <label class="sr-only" for="not-found-search">Search VicharMint</label>
+        <input
+          id="not-found-search"
+          name="q"
+          type="search"
+          class="search-input"
+          placeholder="Search articles, topics, or tags..."
+          required
+        />
+        <button type="submit" class="btn btn-primary">Search</button>
+      </form>
+
+      <div class="error-actions">
+        <a href="/index.html" class="btn btn-primary">Back to Home</a>
+        <a href="/search.html" class="btn btn-secondary">Explore Archive</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer" id="site-footer" role="contentinfo">
+    <div class="container footer-bottom">
+      <p>&copy; VicharMint. Fresh Ideas, Minted Clearly.</p>
+    </div>
+  </footer>
+</body>
+</html>
