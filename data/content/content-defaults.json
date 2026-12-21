@@ -1,0 +1,32 @@
+{
+  "global": {
+    "enabled": true,
+    "version": "1.0"
+  },
+  "blocks": {
+    "heading": {
+      "level": 2
+    },
+    "code_block": {
+      "language": "javascript",
+      "copyable": true
+    },
+    "pros_cons_list": {
+      "prosTitle": "Pros",
+      "consTitle": "Cons"
+    },
+    "product_review": {
+      "maxRating": 5,
+      "ctaLabel": "Learn More"
+    },
+    "callout_info": {
+      "title": "Note"
+    },
+    "callout_tip": {
+      "title": "Pro Tip"
+    },
+    "callout_warning": {
+      "title": "Important"
+    }
+  }
+}
