@@ -1,0 +1,43 @@
+name: VicharMint Auto-Discovery Indexer
+
+on:
+  push:
+    branches:
+      - main
+    paths:
+      - 'data/posts/**'
+      - 'data/taxonomy/**'
+      - 'data/seo/**'
+  schedule:
+    - cron: '30 2 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build-manifest:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: Generate article index and sitemap
+        run: node scripts/generate-index.mjs
+
+      - name: Commit updated manifest files
+        run: |
+          git config user.name "vicharmint-bot"
+          git config user.email "bot@vicharmint.com"
+          git add data/index/articles-index.json data/index/search-index.json sitemap.xml data/config/core.json sw.js
+          if git diff --cached --quiet; then
+            echo "No manifest changes to commit."
+          else
+            git commit -m "chore: update article index and sitemap [skip ci]"
+            git push
+          fi
