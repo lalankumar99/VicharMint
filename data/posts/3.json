@@ -1,0 +1,192 @@
+{
+  "id": 3,
+  "schemaVersion": "1.0.0",
+  "slug": "how-power-transformers-run-the-modern-grid",
+  "status": "published",
+  "contentType": "course-lesson",
+  "title": "How Power Transformers Run the Modern Electrical Grid",
+  "subtitle": "From high-voltage transmission towers to the 230V socket in your room—understand mutual induction, step-up vs. step-down design, and real solved numericals.",
+  "excerpt": "Watch an interactive visual breakdown of how power transformers step voltage up and down across modern power grids, complete with photos, formulas, and a solved numerical.",
+  "language": "en",
+  "featured": true,
+  "pinned": false,
+  "categoryId": "science",
+  "tags": ["electrical-engineering", "transformers", "power-grid", "physics", "video-guide"],
+  "authorId": "editorial",
+  "publishedAt": "2026-12-21T23:30:00+05:30",
+  "updatedAt": "2026-12-21T23:30:00+05:30",
+  "readingTimeMinutes": 6,
+  "featuredImage": {
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Vavilala_substation.jpg?width=1200",
+    "alt": "High-voltage electrical substation with power transformers and busbars",
+    "caption": "An electrical substation stepping voltage for regional distribution. Photo: Wikimedia Commons."
+  },
+  "seo": {
+    "metaTitle": "How Power Transformers Work — Video, Formulas & Numerical | VicharMint",
+    "metaDescription": "Visual engineering guide to power transformers with an embedded explainer video, real substation photos, turns-ratio formula, and solved numerical."
+  },
+  "blocks": [
+    {
+      "type": "lead_paragraph",
+      "data": {
+        "content": "Every time you plug in a phone charger or switch on a fan, electricity has already traveled hundreds of kilometers—and changed voltage levels at least four times through silent machines called transformers."
+      }
+    },
+    {
+      "type": "drop_cap_paragraph",
+      "data": {
+        "content": [
+          { "text": "A " },
+          { "text": "transformer", "marks": ["bold"] },
+          { "text": " has zero moving parts. Instead of gears or shafts, it transfers alternating-current (AC) energy between two copper windings through a changing magnetic field inside a laminated silicon-steel core." }
+        ]
+      }
+    },
+    {
+      "type": "statistics_cards",
+      "data": {
+        "items": [
+          { "value": "98–99%", "label": "Large Power Transformer Efficiency" },
+          { "value": "50 Hz", "label": "Standard AC Grid Frequency (India)" },
+          { "value": "0", "label": "Moving Mechanical Parts" }
+        ]
+      }
+    },
+    {
+      "type": "heading",
+      "data": {
+        "level": 2,
+        "content": "Watch: Visual Breakdown of Transformer Operation"
+      }
+    },
+    {
+      "type": "youtube_embed",
+      "data": {
+        "title": "Transformers Explained — How Transformers Work",
+        "embedUrl": "https://www.youtube-nocookie.com/embed/jcY4QN7awEc"
+      }
+    },
+    {
+      "type": "callout_did_you_know",
+      "data": {
+        "title": "Why Transformers Never Work on Pure DC",
+        "body": "Direct current (DC) creates a steady, unchanging magnetic flux. Without a changing magnetic field, Faraday's law produces zero induced voltage in the secondary coil—and the primary winding can overheat rapidly."
+      }
+    },
+    {
+      "type": "heading",
+      "data": {
+        "level": 2,
+        "content": "From Generation Plants to Substations"
+      }
+    },
+    {
+      "type": "image_gallery",
+      "data": {
+        "images": [
+          {
+            "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Vavilala_substation.jpg?width=1000",
+            "alt": "Electrical substation yard with transformers",
+            "caption": "Grid substation switching and voltage transformation yard."
+          },
+          {
+            "src": "https://commons.wikimedia.org/wiki/Special:FilePath/PS10_solar_power_tower.jpg?width=1000",
+            "alt": "Solar power tower generating electricity",
+            "caption": "Renewable generation stepped up before long-distance transmission."
+          },
+          {
+            "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Solar_Power_Plant.jpg?width=1000",
+            "alt": "Solar power station in India",
+            "caption": "Utility-scale solar generation feeding into grid transformers."
+          }
+        ]
+      }
+    },
+    {
+      "type": "heading",
+      "data": {
+        "level": 2,
+        "content": "Core Electrical Equations"
+      }
+    },
+    {
+      "type": "electrical_formula",
+      "data": {
+        "title": "Ideal Transformer Turns Ratio & EMF Equation",
+        "expression": "\\frac{V_2}{V_1} = \\frac{N_2}{N_1} = \\frac{I_1}{I_2} \\qquad E = 4.44 \\, f \\, N \\, \\Phi_m",
+        "description": "Where V is voltage, N is number of turns, I is current, f is supply frequency (Hz), and Phi_m is maximum core flux (Wb)."
+      }
+    },
+    {
+      "type": "comparison_table",
+      "data": {
+        "caption": "Step-Up vs. Step-Down Transformer",
+        "headers": ["Parameter", "Step-Up Transformer", "Step-Down Transformer"],
+        "rows": [
+          ["Turns Relation", "N2 > N1", "N2 < N1"],
+          ["Output Voltage", "Higher than input", "Lower than input"],
+          ["Output Current", "Lower than input", "Higher than input"],
+          ["Typical Location", "Power generating stations", "Neighborhood poles & chargers"]
+        ]
+      }
+    },
+    {
+      "type": "heading",
+      "data": {
+        "level": 2,
+        "content": "Solved Numerical Example"
+      }
+    },
+    {
+      "type": "solved_numerical",
+      "data": {
+        "title": "Finding Secondary Voltage and Current",
+        "given": "Primary voltage V1 = 2200 V, primary turns N1 = 1000, secondary turns N2 = 100, and primary current I1 = 5 A (ideal transformer).",
+        "formula": "V2 = V1 * (N2 / N1)  and  I2 = I1 * (N1 / N2)",
+        "steps": [
+          "Calculate turns ratio: N2 / N1 = 100 / 1000 = 0.1.",
+          "Find secondary voltage: V2 = 2200 × 0.1 = 220 V.",
+          "Find secondary current: I2 = 5 × (1000 / 100) = 50 A.",
+          "Verify power conservation: P1 = 2200 × 5 = 11,000 VA and P2 = 220 × 50 = 11,000 VA."
+        ],
+        "answer": "V2 = 220 V and I2 = 50 A (Step-Down Transformer)"
+      }
+    },
+    {
+      "type": "heading",
+      "data": {
+        "level": 2,
+        "content": "Test Your Understanding"
+      }
+    },
+    {
+      "type": "mcq",
+      "data": {
+        "question": "Why is electrical power stepped UP to very high voltage before long-distance transmission?",
+        "options": [
+          "To increase the AC frequency above 50 Hz",
+          "To reduce current and minimize I²R heat losses in transmission lines",
+          "To convert alternating current into direct current"
+        ],
+        "answerIndex": 1,
+        "explanation": "Raising voltage lowers current for the same power (P = V × I), dramatically cutting I²R copper losses in long cables."
+      }
+    },
+    {
+      "type": "faq_accordion",
+      "data": {
+        "items": [
+          {
+            "question": "Why is the transformer core laminated into thin sheets?",
+            "answer": "Laminations insulated with thin varnish increase electrical resistance to circulating eddy currents, sharply reducing core heat loss.",
+            "open": true
+          },
+          {
+            "question": "What does transformer oil do inside large distribution transformers?",
+            "answer": "Mineral transformer oil serves two roles: it provides high dielectric insulation and carries heat away from the windings to the cooling fins."
+          }
+        ]
+      }
+    }
+  ]
+}
