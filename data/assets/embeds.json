@@ -1,0 +1,11 @@
+{
+  "allowedHosts": [
+    "www.youtube.com",
+    "youtube.com",
+    "www.youtube-nocookie.com",
+    "player.vimeo.com",
+    "www.google.com",
+    "docs.google.com"
+  ],
+  "defaultAspectRatio": "16/9"
+}
