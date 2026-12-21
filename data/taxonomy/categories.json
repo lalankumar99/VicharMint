@@ -1,0 +1,46 @@
+{
+  "items": [
+    {
+      "id": "technology",
+      "slug": "technology",
+      "name": "Technology",
+      "description": "AI, web engineering, software architecture, and emerging digital tools explained clearly.",
+      "accent": "#2563EB"
+    },
+    {
+      "id": "finance",
+      "slug": "finance",
+      "name": "Finance & Economy",
+      "description": "Personal finance, banking, markets, and practical money decisions.",
+      "accent": "#059669"
+    },
+    {
+      "id": "science",
+      "slug": "science",
+      "name": "Science & Engineering",
+      "description": "Deep explainers, solved numericals, electrical systems, and scientific breakthroughs.",
+      "accent": "#6D28D9"
+    },
+    {
+      "id": "education",
+      "slug": "education",
+      "name": "Education & Careers",
+      "description": "Study playbooks, exam preparation strategies, and career growth guides.",
+      "accent": "#D97706"
+    },
+    {
+      "id": "perspectives",
+      "slug": "perspectives",
+      "name": "Perspectives",
+      "description": "Long-form essays, opinion columns, and fresh cultural insights.",
+      "accent": "#0B192C"
+    },
+    {
+      "id": "guides",
+      "slug": "guides",
+      "name": "Reviews & Guides",
+      "description": "Unbiased product comparisons, tool breakdowns, and step-by-step tutorials.",
+      "accent": "#DC2626"
+    }
+  ]
+}
