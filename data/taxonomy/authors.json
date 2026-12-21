@@ -1,0 +1,22 @@
+{
+  "items": [
+    {
+      "id": "editorial",
+      "name": "VicharMint Editorial Desk",
+      "role": "Editorial Team",
+      "bio": "Research-driven writers and editors crafting clear explainers, guides, and deep dives across technology, finance, science, and culture.",
+      "avatar": "/assets/images/brand/logo.png",
+      "socials": {
+        "website": "https://vicharmint.com"
+      }
+    },
+    {
+      "id": "founder",
+      "name": "Editor-in-Chief",
+      "role": "Founder & Chief Editor",
+      "bio": "Building VicharMint to make complex ideas readable, structured, and genuinely useful.",
+      "avatar": "/assets/images/brand/logo.png",
+      "socials": {}
+    }
+  ]
+}
