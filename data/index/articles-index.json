@@ -1,7 +1,40 @@
 {
-  "generatedAt": "2026-12-22T04:04:35.596Z",
-  "total": 8,
+  "generatedAt": "2026-12-22T06:20:44.639Z",
+  "total": 9,
   "articles": [
+    {
+      "id": 9,
+      "slug": "31-december-2026-deadlines-india-belated-itr-gst-sim-binding-guide",
+      "status": "published",
+      "contentType": "standard",
+      "title": "31 दिसंबर 2026 अलर्ट: नए साल से पहले निपटा लें ये 5 बड़े काम — ITR, GST और WhatsApp SIM-Binding का नया नियम",
+      "subtitle": "साल खत्म होने में सिर्फ कुछ दिन बाकी हैं — Belated ITR, फ्री Revised ITR, GST सालाना रिटर्न और टेलीकॉम SIM-Binding की डेडलाइन चूके तो लगेगा ₹5,000 तक जुर्माना",
+      "excerpt": "31 दिसंबर 2026 सिर्फ साल का आखिरी दिन नहीं है, बल्कि आम नागरिकों, टैक्सपेयर्स और छोटे कारोबारियों के लिए 5 बड़े नियमों की आखिरी तारीख है। जानिए Belated ITR, नई Section 234I फीस, GSTR-9 और DoT के SIM-Binding नियम की पूरी स्टेप-बाय-स्टेप गाइड।",
+      "categoryId": "general",
+      "categoryName": "General",
+      "subcategoryId": "",
+      "tags": [
+        "31 December 2026",
+        "Belated ITR",
+        "Revised ITR",
+        "WhatsApp SIM Binding",
+        "GSTR-9",
+        "Income Tax India",
+        "Personal Finance Guide"
+      ],
+      "authorId": "editorial",
+      "authorName": "VicharMint Desk",
+      "featured": true,
+      "pinned": false,
+      "publishedAt": "2026-12-22T11:00:00+05:30",
+      "updatedAt": "2026-12-22T11:00:00+05:30",
+      "readingTimeMinutes": 6,
+      "featuredImage": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Desktop_with_laptop_and_calculator_(Unsplash).jpg?width=1200",
+        "alt": "डेस्क पर रखा लैपटॉप और कैलकुलेटर — टैक्स और फाइनेंशियल प्लानिंग का प्रतीक",
+        "caption": "31 दिसंबर 2026 की डेडलाइन से पहले टैक्स और डिजिटल कंप्लायंस पूरा करना बेहद जरूरी है (फोटो: Wikimedia Commons)"
+      }
+    },
     {
       "id": 8,
       "slug": "isro-2026-historic-records-lvm3-6100kg-navic-goddard-award",
