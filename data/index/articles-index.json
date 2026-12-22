@@ -1,7 +1,38 @@
 {
-  "generatedAt": "2026-12-22T02:41:44.223Z",
-  "total": 6,
+  "generatedAt": "2026-12-22T03:52:42.196Z",
+  "total": 7,
   "articles": [
+    {
+      "id": 7,
+      "slug": "upi-fraud-19-45-lakh-cases-scammer-tricks-safety-guide-hindi",
+      "status": "published",
+      "contentType": "news",
+      "title": "UPI फ्रॉड 19.45 लाख के पार: स्कैमर्स के 5 नए खतरनाक जाल और खुद को बचाने का पक्का तरीका",
+      "subtitle": "ताज़ा आँकड़ों के अनुसार भारत में UPI से जुड़े फ्रॉड रिकॉर्ड स्तर पर पहुँच गए हैं। जानिए ठग कैसे सेकंडों में खाता खाली करते हैं और पैसे कट जाने पर पहले 30 मिनट में क्या करना चाहिए।",
+      "excerpt": "दिसंबर 2026 की बड़ी चेतावनी: 19.45 लाख UPI फ्रॉड मामलों के बीच जानिए फेक QR कोड, स्क्रीन-शेयरिंग, गलत ट्रांज़ैक्शन और AI वॉइस स्कैम से बचने के 100% प्रैक्टिकल नियम।",
+      "categoryId": "finance",
+      "categoryName": "Finance & Economy",
+      "subcategoryId": "",
+      "tags": [
+        "upi-fraud",
+        "cyber-safety",
+        "digital-payments",
+        "india-news",
+        "personal-finance"
+      ],
+      "authorId": "editorial",
+      "authorName": "VicharMint Editorial Desk",
+      "featured": true,
+      "pinned": true,
+      "publishedAt": "2026-12-22T09:20:00+05:30",
+      "updatedAt": "2026-12-22T09:20:00+05:30",
+      "readingTimeMinutes": 6,
+      "featuredImage": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Mobile_Payment.jpg?width=1200",
+        "alt": "स्मार्टफोन से डिजिटल UPI पेमेंट करते हुए यूज़र",
+        "caption": "भारत में रोज़ाना करोड़ों डिजिटल पेमेंट के साथ साइबर ठगी के तरीके भी पहले से ज़्यादा चालाक हो गए हैं। फोटो: विकिमीडिया कॉमन्स।"
+      }
+    },
     {
       "id": 6,
       "slug": "todays-news-briefing-22-december-2026",
