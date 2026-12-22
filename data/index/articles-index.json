@@ -1,7 +1,40 @@
 {
-  "generatedAt": "2026-12-22T06:28:25.604Z",
-  "total": 11,
+  "generatedAt": "2026-12-22T06:30:38.348Z",
+  "total": 12,
   "articles": [
+    {
+      "id": 12,
+      "slug": "india-ev-boom-2026-2027-buying-guide-how-electric-motor-works",
+      "status": "published",
+      "contentType": "standard",
+      "title": "भारत में पहली बार EV बिक्री 10% के पार (32 लाख+ गाड़ियां): 2027 में इलेक्ट्रिक कार या स्कूटर खरीदने की पूरी गाइड, 3D एनिमेशन और वीडियो के साथ",
+      "subtitle": "FADA के दिसंबर 2026 डेटा ने तोड़े सारे रिकॉर्ड — जानिए इलेक्ट्रिक मोटर कैसे काम करती है (लाइव GIF एनिमेशन), पेट्रोल बनाम EV का असली खर्च और खरीदने से पहले क्या चेक करें",
+      "excerpt": "साल 2026 में भारत में बिकने वाली हर 10 में से 1 से ज्यादा गाड़ी इलेक्ट्रिक रही। नवंबर 2026 में 3.45 लाख EVs की रिकॉर्ड बिक्री के बाद अगर आप 2027 में EV खरीदने की सोच रहे हैं, तो यह कम्प्लीट गाइड, 3D मोटर GIF और एक्सप्लेनर वीडियो जरूर देखें।",
+      "categoryId": "general",
+      "categoryName": "General",
+      "subcategoryId": "",
+      "tags": [
+        "Electric Vehicle India",
+        "EV Buying Guide 2027",
+        "FADA 2026 Report",
+        "Electric Car",
+        "Induction Motor GIF",
+        "EV vs Petrol",
+        "Auto Tech"
+      ],
+      "authorId": "editorial",
+      "authorName": "VicharMint Desk",
+      "featured": true,
+      "pinned": false,
+      "publishedAt": "2026-12-22T12:15:00+05:30",
+      "updatedAt": "2026-12-22T12:15:00+05:30",
+      "readingTimeMinutes": 5,
+      "featuredImage": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Electric_car_charging_(9213).jpg?width=1200",
+        "alt": "रात के समय फास्ट चार्जर से चार्ज होती इलेक्ट्रिक कार",
+        "caption": "2026 में भारत में इलेक्ट्रिक कारों की बिक्री में भारी उछाल आया और पहली बार कुल EV हिस्सेदारी 10.4% के पार पहुंची (फोटो: Wikimedia Commons)"
+      }
+    },
     {
       "id": 11,
       "slug": "ai-jobs-india-2026-2027-20-lakh-risk-40-lakh-new-roles-reality",
