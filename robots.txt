@@ -3,4 +3,4 @@ Allow: /
 Disallow: /scripts/
 Disallow: /.github/
 
-Sitemap: https://vicharmint.com/sitemap.xml
+Sitemap: https://vicharmint.vercel.app/sitemap.xml
