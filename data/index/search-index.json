@@ -1,7 +1,35 @@
 {
-  "generatedAt": "2026-12-22T03:52:42.196Z",
-  "total": 7,
+  "generatedAt": "2026-12-22T04:00:09.525Z",
+  "total": 8,
   "items": [
+    {
+      "id": 8,
+      "slug": "isro-2026-historic-records-lvm3-6100kg-navic-goddard-award",
+      "title": "ISRO का ऐतिहासिक 2026: भारत की धरती से 6,100 kg का सबसे भारी सैटेलाइट, NavIC की वापसी और Chandrayaan-3 को बड़ा ग्लोबल अवॉर्ड",
+      "excerpt": "साल 2026 भारतीय अंतरिक्ष विज्ञान के इतिहास में सुनहरे अक्षरों में दर्ज हो गया है। LVM3-M6 से 6,100 kg के BlueBird Block-2 सैटेलाइट का रिकॉर्ड लॉन्च, GSLV-F18/NVS-03 से NavIC की पूर्ण बहाली और Chandrayaan-3 को 2026 Goddard Astronautics Award — जानिए ISRO की साल भर की सबसे बड़ी उपलब्धियां।",
+      "contentType": "standard",
+      "categoryId": "general",
+      "categoryName": "General",
+      "tags": [
+        "ISRO",
+        "LVM3-M6",
+        "BlueBird Block-2",
+        "Chandrayaan-3",
+        "NavIC",
+        "Space India 2026",
+        "Semi-Cryogenic Engine",
+        "NGLV"
+      ],
+      "authorId": "editorial",
+      "authorName": "VicharMint Desk",
+      "publishedAt": "2026-12-22T10:30:00+05:30",
+      "readingTimeMinutes": 7,
+      "featuredImage": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/LVM3_M4,_Chandrayaan-3_-_Launch_vehicle_lifting_off_from_the_Second_Launch_Pad_(SLP)_of_SDSC-SHAR,_Sriharikota_(edit).jpg?width=1200",
+        "alt": "सतीश धवन अंतरिक्ष केंद्र श्रीहरिकोटा से उड़ान भरता ISRO का हैवी-लिफ्ट LVM3 रॉकेट",
+        "caption": "श्रीहरिकोटा के सेकंड लॉन्च पैड से उड़ान भरता ISRO का LVM3 रॉकेट (फोटो: ISRO / Wikimedia Commons)"
+      }
+    },
     {
       "id": 7,
       "slug": "upi-fraud-19-45-lakh-cases-scammer-tricks-safety-guide-hindi",
