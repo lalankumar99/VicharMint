@@ -1,7 +1,38 @@
 {
-  "generatedAt": "2026-12-22T02:33:40.138Z",
-  "total": 5,
+  "generatedAt": "2026-12-22T02:41:44.223Z",
+  "total": 6,
   "articles": [
+    {
+      "id": 6,
+      "slug": "todays-news-briefing-22-december-2026",
+      "status": "published",
+      "contentType": "news",
+      "title": "आज की बड़ी खबरें (22 दिसंबर 2026): संसद का शीतकालीन सत्र, UPI फ्रॉड अलर्ट, क्वांटम चिप और भारत-श्रीलंका टी20",
+      "subtitle": "मंगलवार, 22 दिसंबर 2026 की प्रमुख राष्ट्रीय, तकनीक, शिक्षा, बिज़नेस और खेल खबरों का संक्षिप्त और सटीक मॉर्निंग ब्रीफिंग।",
+      "excerpt": "22 दिसंबर 2026 की ताज़ा सुर्खियाँ: लोकसभा में 3 नए GST बिल, रिकॉर्ड 19.45 लाख UPI फ्रॉड केस, गुरुग्राम में UK यूनिवर्सिटी कैंपस और आज राजकोट में भारत बनाम श्रीलंका पहला टी20।",
+      "categoryId": "perspectives",
+      "categoryName": "Perspectives",
+      "subcategoryId": "",
+      "tags": [
+        "todays-news",
+        "december-22-2026",
+        "india-news",
+        "current-affairs",
+        "sports"
+      ],
+      "authorId": "editorial",
+      "authorName": "VicharMint Editorial Desk",
+      "featured": true,
+      "pinned": false,
+      "publishedAt": "2026-12-22T08:10:00+05:30",
+      "updatedAt": "2026-12-22T08:10:00+05:30",
+      "readingTimeMinutes": 4,
+      "featuredImage": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Quantum-computer-Chalmers_2017.jpg?width=1200",
+        "alt": "आधुनिक क्वांटम कंप्यूटिंग सिस्टम — टेक्नोलॉजी अपडेट",
+        "caption": "भारत के क्वांटम और टेक सेक्टर में बड़े कदमों के बीच 22 दिसंबर 2026 की प्रमुख सुर्खियाँ। फोटो: विकिमीडिया कॉमन्स (CC BY-SA 4.0)।"
+      }
+    },
     {
       "id": 5,
       "slug": "vande-bharat-sleeper-december-2026-update-hindi",
