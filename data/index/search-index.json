@@ -1,7 +1,32 @@
 {
-  "generatedAt": "2026-12-21T18:27:25.420Z",
-  "total": 4,
+  "generatedAt": "2026-12-22T02:33:40.138Z",
+  "total": 5,
   "items": [
+    {
+      "id": 5,
+      "slug": "vande-bharat-sleeper-december-2026-update-hindi",
+      "title": "वंदे भारत स्लीपर का बड़ा रिकॉर्ड: 112% ऑक्यूपेंसी के साथ 6.31 लाख से ज़्यादा यात्रियों ने किया सफर",
+      "excerpt": "दिसंबर 2026 के ताज़ा रेलवे अपडेट में जानिए कैसे छह वंदे भारत स्लीपर ट्रेनों ने 112% ऑक्यूपेंसी पार की, इसमें कौन-सी आधुनिक सुविधाएँ हैं और कवच तकनीक यात्रा को कैसे सुरक्षित बनाती है।",
+      "contentType": "news",
+      "categoryId": "technology",
+      "categoryName": "Technology",
+      "tags": [
+        "vande-bharat-sleeper",
+        "indian-railways",
+        "hindi-news",
+        "december-2026",
+        "kavach"
+      ],
+      "authorId": "editorial",
+      "authorName": "VicharMint Editorial Desk",
+      "publishedAt": "2026-12-22T08:00:00+05:30",
+      "readingTimeMinutes": 5,
+      "featuredImage": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Vande_Bharat_Sleeper_Express.jpg?width=1200",
+        "alt": "वंदे भारत स्लीपर एक्सप्रेस ट्रेनसेट — वास्तविक तस्वीर",
+        "caption": "एसएमवीटी बेंगलुरु रेलवे यार्ड में खड़ी नई वंदे भारत स्लीपर एक्सप्रेस। फोटो: विकिमीडिया कॉमन्स (CC BY-SA 4.0)।"
+      }
+    },
     {
       "id": 4,
       "slug": "active-recall-study-system-guide",
