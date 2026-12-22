@@ -1,0 +1,323 @@
+{
+  "id": 9,
+  "slug": "31-december-2026-deadlines-india-belated-itr-gst-sim-binding-guide",
+  "title": "31 दिसंबर 2026 अलर्ट: नए साल से पहले निपटा लें ये 5 बड़े काम — ITR, GST और WhatsApp SIM-Binding का नया नियम",
+  "subtitle": "साल खत्म होने में सिर्फ कुछ दिन बाकी हैं — Belated ITR, फ्री Revised ITR, GST सालाना रिटर्न और टेलीकॉम SIM-Binding की डेडलाइन चूके तो लगेगा ₹5,000 तक जुर्माना",
+  "excerpt": "31 दिसंबर 2026 सिर्फ साल का आखिरी दिन नहीं है, बल्कि आम नागरिकों, टैक्सपेयर्स और छोटे कारोबारियों के लिए 5 बड़े नियमों की आखिरी तारीख है। जानिए Belated ITR, नई Section 234I फीस, GSTR-9 और DoT के SIM-Binding नियम की पूरी स्टेप-बाय-स्टेप गाइड।",
+  "category": "guides",
+  "tags": [
+    "31 December 2026",
+    "Belated ITR",
+    "Revised ITR",
+    "WhatsApp SIM Binding",
+    "GSTR-9",
+    "Income Tax India",
+    "Personal Finance Guide"
+  ],
+  "author": "editorial",
+  "publishedAt": "2026-12-22T11:00:00+05:30",
+  "updatedAt": "2026-12-22T11:00:00+05:30",
+  "readTime": "6 min read",
+  "featured": true,
+  "trending": true,
+  "language": "hi",
+  "featuredImage": {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Desktop_with_laptop_and_calculator_(Unsplash).jpg?width=1200",
+    "alt": "डेस्क पर रखा लैपटॉप और कैलकुलेटर — टैक्स और फाइनेंशियल प्लानिंग का प्रतीक",
+    "caption": "31 दिसंबर 2026 की डेडलाइन से पहले टैक्स और डिजिटल कंप्लायंस पूरा करना बेहद जरूरी है (फोटो: Wikimedia Commons)"
+  },
+  "seo": {
+    "metaTitle": "31 December 2026 Deadlines India: Belated ITR, GST और SIM-Binding गाइड | VicharMint",
+    "metaDescription": "31 दिसंबर 2026 से पहले निपटाएं 5 जरूरी काम: AY 2026-27 Belated ITR, फ्री Revised ITR, GSTR-9/9C, FAST-DS 2026 और DoT SIM-Binding नियम की पूरी जानकारी।",
+    "keywords": "31 December 2026 deadline India, Belated ITR AY 2026-27 last date, Section 234I revised ITR fee, WhatsApp SIM binding 31 December 2026, GSTR-9 FY 2025-26"
+  },
+  "blocks": [
+    {
+      "type": "breaking_news_banner",
+      "data": {
+        "label": "DEADLINE ALERT • 9 DAYS LEFT",
+        "title": "DEADLINE ALERT • 9 DAYS LEFT",
+        "text": "FY 2025-26 (AY 2026-27) का Belated ITR, बिना फीस Revised ITR और टेलीकॉम SIM-Binding कंप्लायंस की आखिरी तारीख 31 दिसंबर 2026 है।"
+      }
+    },
+    {
+      "type": "lead_paragraph",
+      "data": {
+        "text": "नए साल 2027 के जश्न से पहले अगर आपने अपने जरूरी सरकारी और टैक्स से जुड़े काम नहीं निपटाए, तो 1 जनवरी से आपकी जेब पर सीधा असर पड़ सकता है। इनकम टैक्स विभाग, GST और दूरसंचार विभाग (DoT) के कई अहम नियमों की समयसीमा 31 दिसंबर 2026 को समाप्त हो रही है। इस प्रैक्टिकल गाइड में समझिए कि किन 5 कामों को आपको अगले 9 दिनों में हर हाल में पूरा कर लेना चाहिए।"
+      }
+    },
+    {
+      "type": "statistics_cards",
+      "data": {
+        "title": "31 दिसंबर 2026: जरूरी आंकड़े और जुर्माना",
+        "items": [
+          {
+            "value": "₹1,000 – ₹5,000",
+            "label": "Belated ITR लेट फीस (Section 234F)",
+            "trend": "आय के अनुसार"
+          },
+          {
+            "value": "₹0 फीस",
+            "label": "31 दिसंबर तक Revised ITR में सुधार",
+            "trend": "1 जनवरी से फीस लागू"
+          },
+          {
+            "value": "30 दिन",
+            "label": "ITR फाइल करने के बाद e-Verify की सीमा",
+            "trend": "Aadhaar OTP से"
+          },
+          {
+            "value": "25% – 70%",
+            "label": "31 दिसंबर चूके तो ITR-U पर अतिरिक्त टैक्स",
+            "trend": "अपडेटेड रिटर्न"
+          }
+        ]
+      }
+    },
+    {
+      "type": "heading",
+      "data": {
+        "level": 2,
+        "text": "दिसंबर 2026 की 5 सबसे बड़ी डेडलाइंस: एक नज़र में"
+      }
+    },
+    {
+      "type": "basic_table",
+      "data": {
+        "headers": [
+          "जरूरी काम",
+          "किसके लिए लागू",
+          "आखिरी तारीख",
+          "चूकने पर नुकसान"
+        ],
+        "rows": [
+          [
+            "Belated ITR (AY 2026-27)",
+            "जो सैलरीड या छोटे कारोबारी जुलाई/अगस्त में ITR नहीं भर पाए",
+            "31 दिसंबर 2026",
+            "सामान्य रास्ता बंद; केवल 25%-70% अतिरिक्त टैक्स वाला ITR-U बचेगा"
+          ],
+          [
+            "फ्री Revised ITR (AY 2026-27)",
+            "जिनके भरे हुए ITR में कोई गलती या छूट रह गई हो",
+            "31 दिसंबर 2026",
+            "1 जनवरी से 31 मार्च 2027 तक Section 234I के तहत ₹1,000/₹5,000 फीस"
+          ],
+          [
+            "Telecom Active SIM-Binding",
+            "WhatsApp और कॉलिंग/मैसेजिंग ऐप यूज़र्स",
+            "31 दिसंबर 2026",
+            "बिना रजिस्टर्ड SIM वाले सेकेंडरी या Wi-Fi डिवाइस पर एक्सेस प्रभावित हो सकता है"
+          ],
+          [
+            "GSTR-9 और GSTR-9C (FY 2025-26)",
+            "पात्र GST-रजिस्टर्ड कारोबारी व कंपनियां",
+            "31 दिसंबर 2026",
+            "दैनिक लेट फीस और कंप्लायंस नोटिस का जोखिम"
+          ],
+          [
+            "FAST-DS 2026 (Form 1)",
+            "विदेशी संपत्ति या आय की घोषणा करने वाले पात्र टैक्सपेयर",
+            "31 दिसंबर 2026",
+            "वन-टाइम डिस्क्लोजर स्कीम का मौका समाप्त"
+          ]
+        ]
+      }
+    },
+    {
+      "type": "heading",
+      "data": {
+        "level": 2,
+        "text": "1. Belated ITR (AY 2026-27): 31 दिसंबर आखिरी सामान्य मौका"
+      }
+    },
+    {
+      "type": "paragraph",
+      "data": {
+        "text": "अगर आप वित्त वर्ष 2025-26 (AY 2026-27) के लिए 31 जुलाई 2026 (ITR-1/ITR-2) या 31 अगस्त 2026 (नॉन-ऑडिट ITR-3/ITR-4) की ओरिजिनल डेडलाइन चूक गए थे, तो Section 139(4) के तहत 31 दिसंबर 2026 तक Belated ITR फाइल कर सकते हैं। अगर आपकी कुल आय ₹5 लाख तक है तो ₹1,000 और ₹5 लाख से अधिक होने पर ₹5,000 की लेट फीस (Section 234F) देनी होगी, साथ ही बकाया टैक्स पर 1% प्रति माह ब्याज भी लगेगा।"
+      }
+    },
+    {
+      "type": "single_image",
+      "data": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Man_at_a_laptop_in_an_office_(Unsplash).jpg?width=1200",
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Man_at_a_laptop_in_an_office_(Unsplash).jpg?width=1200",
+        "alt": "लैपटॉप पर ऑनलाइन इनकम टैक्स रिटर्न फाइल करता व्यक्ति",
+        "caption": "Form 26AS और AIS का मिलान करके आप घर बैठे incometax.gov.in पर Belated ITR भर सकते हैं (फोटो: Wikimedia Commons)"
+      }
+    },
+    {
+      "type": "numbered_steps",
+      "data": {
+        "title": "ऑनलाइन Belated ITR कैसे फाइल करें? (5 आसान स्टेप्स)",
+        "steps": [
+          {
+            "title": "ई-फाइलिंग पोर्टल पर लॉगिन करें",
+            "description": "आधिकारिक वेबसाइट incometax.gov.in पर अपने PAN और पासवर्ड से लॉगिन करें।"
+          },
+          {
+            "title": "Form 26AS और AIS डाउनलोड कर मिलान करें",
+            "description": "अपनी सैलरी (Form 16), बैंक ब्याज, कैपिटल गेन्स और कटे हुए TDS का AIS और Form 26AS से पूरा मिलान करें।"
+          },
+          {
+            "title": "AY 2026-27 और Section 139(4) चुनें",
+            "description": "e-File > Income Tax Returns > File Income Tax Return में जाकर Assessment Year 2026-27 और फाइलिंग सेक्शन में '139(4) Belated Return' चुनें।"
+          },
+          {
+            "title": "बकाया टैक्स और लेट फीस चुकाएं",
+            "description": "e-Pay Tax के जरिए लेट फीस (₹1,000 या ₹5,000) और किसी भी बकाया टैक्स/ब्याज का चालान भरकर डिटेल जोड़ें।"
+          },
+          {
+            "title": "सबमिट करें और 30 दिन में e-Verify करें",
+            "description": "रिटर्न सबमिट करने के तुरंत बाद Aadhaar OTP से e-Verify जरूर करें। बिना e-Verification के रिटर्न मान्य नहीं होता।"
+          }
+        ]
+      }
+    },
+    {
+      "type": "callout_warning",
+      "data": {
+        "title": "Revised ITR वालों के लिए बड़ा अपडेट (Section 234I)",
+        "text": "अगर आपने पहले ITR भर दिया था लेकिन उसमें बैंक अकाउंट, TDS या किसी आय में गलती रह गई है, तो 31 दिसंबर 2026 तक उसे बिना किसी एक्स्ट्रा फीस के रिवाइज कर सकते हैं। 1 जनवरी से 31 मार्च 2027 के बीच रिवाइज करने पर नए Section 234I के तहत ₹1,000 (₹5 लाख तक आय) या ₹5,000 (₹5 लाख से ऊपर) की फीस लगेगी।"
+      }
+    },
+    {
+      "type": "heading",
+      "data": {
+        "level": 2,
+        "text": "2. WhatsApp और मैसेजिंग ऐप्स पर Active SIM-Binding नियम"
+      }
+    },
+    {
+      "type": "paragraph",
+      "data": {
+        "text": "दूरसंचार विभाग (DoT) ने मैसेजिंग और कॉलिंग प्लेटफॉर्म के लिए 31 दिसंबर 2026 तक Active SIM-Binding लागू करने की समयसीमा तय की है। इसका सीधा मतलब यह है कि जिस नंबर से आपका WhatsApp या मैसेजिंग अकाउंट रजिस्टर्ड है, वह सक्रिय SIM उसी डिवाइस में मौजूद होना चाहिए। अगर आप बिना SIM वाले सेकेंडरी फोन या सिर्फ Wi-Fi पर चलने वाले डिवाइस में अकाउंट इस्तेमाल कर रहे हैं, तो 1 जनवरी से लॉगिन या एक्सेस में दिक्कत आ सकती है।"
+      }
+    },
+    {
+      "type": "single_image",
+      "data": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Smartphone-mobile-hand-technology-internet-finger.jpg?width=1200",
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Smartphone-mobile-hand-technology-internet-finger.jpg?width=1200",
+        "alt": "हाथ में स्मार्टफोन इस्तेमाल करता यूज़र",
+        "caption": "नए साल से पहले सुनिश्चित करें कि आपके मुख्य मैसेजिंग ऐप वाला रजिस्टर्ड SIM उसी फोन में सक्रिय हो (फोटो: Wikimedia Commons)"
+      }
+    },
+    {
+      "type": "heading",
+      "data": {
+        "level": 2,
+        "text": "3. छोटे व्यापारियों के लिए GSTR-9, GSTR-9C और Form 141"
+      }
+    },
+    {
+      "type": "paragraph",
+      "data": {
+        "text": "कारोबारियों के लिए भी दिसंबर का आखिरी हफ्ता बेहद अहम है। वित्त वर्ष 2025-26 के लिए सालाना GST रिटर्न (GSTR-9) और सेल्फ-सर्टिफाइड रिकंसिलिएशन स्टेटमेंट (GSTR-9C) जमा करने की अंतिम तिथि 31 दिसंबर 2026 है। इसके अलावा, Income-tax Rules, 2026 के तहत नवंबर 2026 में हुई निर्दिष्ट TDS कटौतियों के लिए नया कंसोलिडेटेड चालान-कम-स्टेटमेंट 'Form 141' भरने की तारीख 30 दिसंबर 2026 है।"
+      }
+    },
+    {
+      "type": "heading",
+      "data": {
+        "level": 2,
+        "text": "4. विदेशी संपत्ति की घोषणा: FAST-DS 2026 (Form 1)"
+      }
+    },
+    {
+      "type": "paragraph",
+      "data": {
+        "text": "जिन पात्र छोटे टैक्सपेयर्स के पास विदेश में कोई बैंक अकाउंट, शेयर या संपत्ति है जो पिछले रिटर्न में छूट गई थी, उनके लिए Foreign Assets Disclosure Scheme (FAST-DS 2026) के तहत Form 1 जमा करने की अंतिम तारीख भी 31 दिसंबर 2026 रखी गई है।"
+      }
+    },
+    {
+      "type": "checklist",
+      "data": {
+        "title": "31 दिसंबर से पहले आपकी 2-मिनट क्विक चेकलिस्ट",
+        "items": [
+          "incometax.gov.in पर लॉगिन करके चेक करें कि AY 2026-27 का ITR 'Verified' दिख रहा है या नहीं",
+          "अगर ITR में कोई गलती है, तो 31 दिसंबर से पहले फ्री में Revised ITR सबमिट कर दें",
+          "अपना AIS और Form 26AS डाउनलोड करके भविष्य के रिकॉर्ड के लिए सेव कर लें",
+          "चेक करें कि आपके WhatsApp का रजिस्टर्ड SIM उसी प्राइमरी फोन में एक्टिव है",
+          "अगर आपका GST रजिस्ट्रेशन है, तो अपने CA से GSTR-9 / GSTR-9C का स्टेटस कन्फर्म करें"
+        ]
+      }
+    },
+    {
+      "type": "mcq",
+      "data": {
+        "question": "क्विक टेस्ट: अगर किसी व्यक्ति की कुल आय ₹4.5 लाख है और वह AY 2026-27 का Belated ITR 28 दिसंबर 2026 को भरता है, तो उसे कितनी लेट फीस देनी होगी?",
+        "options": [
+          "₹0 (कोई फीस नहीं)",
+          "₹1,000",
+          "₹5,000",
+          "₹10,000"
+        ],
+        "correctIndex": 1,
+        "answer": 1,
+        "explanation": "Section 234F के अनुसार, यदि कुल आय ₹5 लाख तक है तो Belated ITR पर ₹1,000 की लेट फीस लगती है। ₹5 लाख से अधिक आय होने पर यह फीस ₹5,000 होती है।"
+      }
+    },
+    {
+      "type": "faq_accordion",
+      "data": {
+        "title": "अक्सर पूछे जाने वाले सवाल (FAQs)",
+        "items": [
+          {
+            "question": "अगर 31 दिसंबर 2026 तक Belated ITR नहीं भर पाए तो क्या होगा?",
+            "answer": "31 दिसंबर 2026 के बाद AY 2026-27 का सामान्य Belated ITR भरने का विकल्प बंद हो जाएगा। इसके बाद केवल Updated Return (ITR-U) का रास्ता बचेगा, जिसमें 25% से 70% तक अतिरिक्त टैक्स चुकाना पड़ सकता है।"
+          },
+          {
+            "question": "क्या Belated ITR में टैक्स रिफंड क्लेम किया जा सकता है?",
+            "answer": "हां, आप Belated ITR भरकर अपना TDS रिफंड क्लेम कर सकते हैं, लेकिन बिजनेस या कैपिटल लॉस को अगले साल कैरी-फॉरवर्ड करने का लाभ नहीं मिलता (हाउस प्रॉपर्टी लॉस को छोड़कर)।"
+          },
+          {
+            "question": "क्या 31 दिसंबर 2026 के बाद ITR रिवाइज नहीं कर सकते?",
+            "answer": "AY 2026-27 के लिए आप 31 मार्च 2027 तक ITR रिवाइज कर सकते हैं, लेकिन 31 दिसंबर 2026 तक यह फ्री है। 1 जनवरी से 31 मार्च 2027 के बीच रिवाइज करने पर नए Section 234I के तहत ₹1,000 या ₹5,000 की फीस लगेगी।"
+          },
+          {
+            "question": "DoT का SIM-Binding नियम किन यूज़र्स को प्रभावित करेगा?",
+            "answer": "जो यूज़र्स अपने रजिस्टर्ड SIM के बिना किसी दूसरे फोन या केवल Wi-Fi डिवाइस पर WhatsApp जैसे मैसेजिंग/कॉलिंग ऐप चला रहे हैं, उन्हें 31 दिसंबर 2026 के बाद वेरिफिकेशन या एक्सेस में बाधा आ सकती है।"
+          }
+        ]
+      }
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "अगर 31 दिसंबर 2026 तक Belated ITR नहीं भर पाए तो क्या होगा?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "31 दिसंबर 2026 के बाद AY 2026-27 का सामान्य Belated ITR भरने का विकल्प बंद हो जाएगा। इसके बाद केवल Updated Return (ITR-U) का रास्ता बचेगा, जिसमें 25% से 70% तक अतिरिक्त टैक्स चुकाना पड़ सकता है।"
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "क्या Belated ITR में टैक्स रिफंड क्लेम किया जा सकता है?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "हां, आप Belated ITR भरकर अपना TDS रिफंड क्लेम कर सकते हैं, लेकिन बिजनेस या कैपिटल लॉस को अगले साल कैरी-फॉरवर्ड करने का लाभ नहीं मिलता (हाउस प्रॉपर्टी लॉस को छोड़कर)।"
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "क्या 31 दिसंबर 2026 के बाद ITR रिवाइज नहीं कर सकते?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "AY 2026-27 के लिए आप 31 मार्च 2027 तक ITR रिवाइज कर सकते हैं, लेकिन 31 दिसंबर 2026 तक यह फ्री है। 1 जनवरी से 31 मार्च 2027 के बीच रिवाइज करने पर नए Section 234I के तहत ₹1,000 या ₹5,000 की फीस लगेगी।"
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "DoT का SIM-Binding नियम किन यूज़र्स को प्रभावित करेगा?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "जो यूज़र्स अपने रजिस्टर्ड SIM के बिना किसी दूसरे फोन या केवल Wi-Fi डिवाइस पर WhatsApp जैसे मैसेजिंग/कॉलिंग ऐप चला रहे हैं, उन्हें 31 दिसंबर 2026 के बाद वेरिफिकेशन या एक्सेस में बाधा आ सकती है।"
+        }
+      }
+    ]
+  }
+}
