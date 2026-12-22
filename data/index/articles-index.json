@@ -1,7 +1,40 @@
 {
-  "generatedAt": "2026-12-22T06:22:18.471Z",
-  "total": 10,
+  "generatedAt": "2026-12-22T06:28:25.604Z",
+  "total": 11,
   "articles": [
+    {
+      "id": 11,
+      "slug": "ai-jobs-india-2026-2027-20-lakh-risk-40-lakh-new-roles-reality",
+      "status": "published",
+      "contentType": "standard",
+      "title": "AI से भारत में 20 लाख नौकरियों पर खतरा, पर 40 लाख नए अवसर भी: 2026 की Naukri और संसदीय रिपोर्ट का पूरा सच",
+      "subtitle": "2026 में जहां सामान्य IT हायरिंग थमी रही, वहीं AI/ML नौकरियों में 29% उछाल आया — जानिए कौन से जॉब्स खतरे में हैं, किन स्किल्स पर ₹18–60 लाख पैकेज मिल रहा है और फ्रेशर्स क्या करें",
+      "excerpt": "क्या आर्टिफिशियल इंटेलिजेंस आपकी नौकरी छीन लेगा या आपकी सैलरी दोगुनी कर देगा? दिसंबर 2026 की संसदीय समिति, NITI Aayog और Naukri JobSpeak ईयर-एंड रिपोर्ट के आंकड़ों के साथ समझिए 2027 के भारतीय जॉब मार्केट की असली तस्वीर।",
+      "categoryId": "general",
+      "categoryName": "General",
+      "subcategoryId": "",
+      "tags": [
+        "AI Jobs India",
+        "Career 2027",
+        "Naukri JobSpeak 2026",
+        "NITI Aayog",
+        "IT Sector India",
+        "AI Salary",
+        "Future of Work"
+      ],
+      "authorId": "editorial",
+      "authorName": "VicharMint Desk",
+      "featured": true,
+      "pinned": false,
+      "publishedAt": "2026-12-22T12:00:00+05:30",
+      "updatedAt": "2026-12-22T12:00:00+05:30",
+      "readingTimeMinutes": 5,
+      "featuredImage": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Macro_laptop_coding_(Unsplash).jpg?width=1200",
+        "alt": "लैपटॉप स्क्रीन पर चमकती कोडिंग की पंक्तियां — AI और आधुनिक सॉफ्टवेयर करियर का प्रतीक",
+        "caption": "2026 में भारतीय IT सेक्टर में सामान्य भर्ती स्थिर रही, लेकिन AI और डेटा स्किल्स वाली नौकरियों में 29% की तेजी दर्ज हुई (फोटो: Wikimedia Commons)"
+      }
+    },
     {
       "id": 10,
       "slug": "bihar-board-12th-timetable-2027-jee-main-2027-dates-30-days-plan",

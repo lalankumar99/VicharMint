@@ -1,5 +1,5 @@
 /* VicharMint Service Worker — Versioned Caching & Offline Reader */
-const CACHE_VERSION = 'v2026.12.22.0622';
+const CACHE_VERSION = 'v2026.12.22.0628';
 const SHELL_CACHE = `vicharmint-shell-${CACHE_VERSION}`;
 const DATA_CACHE = `vicharmint-data-${CACHE_VERSION}`;
 const MEDIA_CACHE = `vicharmint-media-${CACHE_VERSION}`;
