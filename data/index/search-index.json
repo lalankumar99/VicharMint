@@ -1,7 +1,33 @@
 {
-  "generatedAt": "2026-12-23T01:04:56.620Z",
-  "total": 16,
+  "generatedAt": "2026-12-23T01:08:36.344Z",
+  "total": 17,
   "items": [
+    {
+      "id": 17,
+      "slug": "student-coding-laptop-buying-guide-2027-india-specs-review",
+      "title": "Student & Coding Laptop Buying Guide 2027: ₹35,000 से ₹70,000 में सही लैपटॉप चुनने का 100% ईमानदार तरीका",
+      "excerpt": "कॉलेज, कोडिंग, पॉलिटेक्निक या वर्क-फ्रॉम-होम के लिए नया लैपटॉप खरीदने से पहले यह रिव्यू और बाइंग गाइड जरूर पढ़ें — YouTube वीडियो, 3 बजट टियर तुलना, बैटरी बैकअप फॉर्मूला और चेकलिस्ट के साथ।",
+      "contentType": "guide",
+      "categoryId": "guides",
+      "categoryName": "Reviews & Guides",
+      "tags": [
+        "laptop-buying-guide",
+        "student-laptop",
+        "coding-laptop",
+        "tech-review",
+        "india-2027",
+        "video-guide"
+      ],
+      "authorId": "editorial",
+      "authorName": "VicharMint Editorial Desk",
+      "publishedAt": "2026-12-23T06:50:00+05:30",
+      "readingTimeMinutes": 6,
+      "featuredImage": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Laptop_on_a_desk_(Unsplash).jpg?width=1200",
+        "alt": "डेस्क पर रखा लैपटॉप, स्मार्टफोन और नोटबुक — छात्र का स्टडी वर्कस्पेस",
+        "caption": "2027 में कोडिंग और कॉलेज प्रोजेक्ट्स के लिए सही हार्डवेयर चुनना अगले 4–5 साल का सबसे स्मार्ट निवेश है। फोटो: Wikimedia Commons."
+      }
+    },
     {
       "id": 16,
       "slug": "how-optical-fiber-and-5g-internet-work-mbps-vs-mbs-guide",
