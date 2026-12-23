@@ -1,7 +1,39 @@
 {
-  "generatedAt": "2026-12-22T09:20:40.490Z",
-  "total": 12,
+  "generatedAt": "2026-12-23T01:01:17.620Z",
+  "total": 13,
   "articles": [
+    {
+      "id": 13,
+      "slug": "how-rooftop-solar-panels-and-inverters-work-india-guide",
+      "status": "published",
+      "contentType": "course-lesson",
+      "title": "छत पर लगे Solar Panels बिजली कैसे बनाते हैं? Video, Live GIF, Formula और Monthly Bill Calculation",
+      "subtitle": "धूप से सीधे 230V AC बिजली बनने की पूरी इंजीनियरिंग समझें — Photovoltaic Effect, On-Grid बनाम Off-Grid सिस्टम और 3 kW सोलर से बिजली बिल बचत का Solved Numerical।",
+      "excerpt": "जानिए एक सिलिकॉन सोलर सेल धूप को बिजली में कैसे बदलता है — लाइव GIF एनिमेशन, 3D एक्सप्लेनर वीडियो, सोलर पैनल गैलरी, पावर फॉर्मूला और 3 kW होम सोलर प्लांट के असली बिल कैलकुलेशन के साथ।",
+      "categoryId": "science",
+      "categoryName": "Science & Engineering",
+      "subcategoryId": "",
+      "tags": [
+        "solar-energy",
+        "rooftop-solar",
+        "electrical-engineering",
+        "inverter",
+        "video-guide",
+        "gif"
+      ],
+      "authorId": "editorial",
+      "authorName": "VicharMint Editorial Desk",
+      "featured": true,
+      "pinned": false,
+      "publishedAt": "2026-12-23T06:30:00+05:30",
+      "updatedAt": "2026-12-23T06:30:00+05:30",
+      "readingTimeMinutes": 6,
+      "featuredImage": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Solar_Panels_on_Rooftop.jpg?width=1200",
+        "alt": "घर की छत पर लगे आधुनिक सोलर पैनल",
+        "caption": "छत पर स्थापित सोलर फोटोवोल्टिक पैनल जो धूप को सीधे बिजली में बदलते हैं। फोटो: Wikimedia Commons."
+      }
+    },
     {
       "id": 12,
       "slug": "india-ev-boom-2026-2027-buying-guide-how-electric-motor-works",
