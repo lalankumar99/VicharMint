@@ -1368,3 +1368,54 @@
   opacity: 0.82;
   line-height: 1.4;
 }
+
+.vm-push-prompt {
+  position: fixed;
+  left: 12px;
+  right: 12px;
+  bottom: 76px;
+  max-width: 440px;
+  margin: 0 auto;
+  padding: 12px 14px;
+  border-radius: 14px;
+  background: #0b192c;
+  color: #f8fafc;
+  border: 1px solid rgba(59, 130, 246, 0.45);
+  box-shadow: 0 14px 36px rgba(2, 6, 23, 0.55);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  z-index: 9998;
+}
+.vm-push-prompt[hidden] {
+  display: none;
+}
+.vm-push-prompt-text {
+  font-size: 13px;
+  line-height: 1.35;
+}
+.vm-push-prompt-actions {
+  display: flex;
+  gap: 6px;
+  flex-shrink: 0;
+}
+.vm-push-later {
+  padding: 6px 10px;
+  border-radius: 999px;
+  border: 1px solid rgba(148, 163, 184, 0.35);
+  background: transparent;
+  color: #cbd5e1;
+  font-size: 12px;
+  cursor: pointer;
+}
+.vm-push-allow {
+  padding: 6px 14px;
+  border-radius: 999px;
+  border: none;
+  background: #2563eb;
+  color: #ffffff;
+  font-size: 12px;
+  font-weight: 700;
+  cursor: pointer;
+}
