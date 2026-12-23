@@ -1,7 +1,40 @@
 {
-  "generatedAt": "2026-12-23T01:03:41.523Z",
-  "total": 15,
+  "generatedAt": "2026-12-23T01:04:56.620Z",
+  "total": 16,
   "articles": [
+    {
+      "id": 16,
+      "slug": "how-optical-fiber-and-5g-internet-work-mbps-vs-mbs-guide",
+      "status": "published",
+      "contentType": "course-lesson",
+      "title": "Optical Fiber और 5G Internet कैसे काम करते हैं? Live Wave GIF, Video और 100 Mbps बनाम 12.5 MB/s का असली सच",
+      "subtitle": "समुद्र के नीचे बिछे कांच के बाल जितने पतले तारों में रोशनी से डेटा कैसे दौड़ता है — Total Internal Reflection का लाइव GIF, 4G बनाम 5G बनाम Fiber तुलना और 4K मूवी डाउनलोड टाइम का Solved Numerical।",
+      "excerpt": "क्या आपने कभी सोचा है कि 100 Mbps का इंटरनेट प्लान लेने पर भी डाउनलोड स्पीड 12.5 MB/s क्यों दिखती है? लाइव GIF एनिमेशन, 7.1M व्यूज़ वाले वीडियो, फिजिक्स फॉर्मूला और Solved Numerical से पूरा विज्ञान समझिए।",
+      "categoryId": "technology",
+      "categoryName": "Technology",
+      "subcategoryId": "",
+      "tags": [
+        "optical-fiber",
+        "5g",
+        "internet-speed",
+        "mbps-vs-mbs",
+        "physics",
+        "video-guide",
+        "gif"
+      ],
+      "authorId": "editorial",
+      "authorName": "VicharMint Editorial Desk",
+      "featured": true,
+      "pinned": false,
+      "publishedAt": "2026-12-23T06:45:00+05:30",
+      "updatedAt": "2026-12-23T06:45:00+05:30",
+      "readingTimeMinutes": 6,
+      "featuredImage": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Optic_fiber.jpg?width=1200",
+        "alt": "चमकती हुई ऑप्टिकल फाइबर केबल की बारीक कांच की तारें",
+        "caption": "इंसान के बाल जितनी पतली कांच की ऑप्टिकल फाइबर तारों में रोशनी के पल्स के रूप में हाई-स्पीड इंटरनेट डेटा सफर करता है। फोटो: Wikimedia Commons."
+      }
+    },
     {
       "id": 15,
       "slug": "power-of-compounding-sip-5000-to-1-crore-formula-guide",
