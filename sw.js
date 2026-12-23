@@ -1,5 +1,4 @@
-/* VicharMint Service Worker — Versioned Caching & Offline Reader */
-const CACHE_VERSION = 'v2026.12.23.0108';
+const CACHE_VERSION = 'v2026.12.23.0710';
 const SHELL_CACHE = `vicharmint-shell-${CACHE_VERSION}`;
 const DATA_CACHE = `vicharmint-data-${CACHE_VERSION}`;
 const MEDIA_CACHE = `vicharmint-media-${CACHE_VERSION}`;
@@ -24,7 +23,9 @@ const CORE_SHELL_ASSETS = [
 
 self.addEventListener('install', (event) => {
   event.waitUntil(
-    caches.open(SHELL_CACHE).then((cache) => cache.addAll(CORE_SHELL_ASSETS))
+    caches.open(SHELL_CACHE)
+      .then((cache) => cache.addAll(CORE_SHELL_ASSETS))
+      .then(() => self.skipWaiting())
   );
 });
 
@@ -113,13 +114,18 @@ self.addEventListener('fetch', (event) => {
   const url = new URL(request.url);
   if (url.origin !== self.location.origin) return;
 
-  // JSON data: Network-First so new deployments refresh immediately
+  if (
+    url.pathname === '/OneSignalSDKWorker.js' ||
+    url.pathname === '/OneSignalSDKUpdaterWorker.js'
+  ) {
+    return;
+  }
+
   if (url.pathname.startsWith('/data/') && url.pathname.endsWith('.json')) {
     event.respondWith(networkFirstData(request));
     return;
   }
 
-  // Media assets: Cache-First with LRU cap
   if (
     url.pathname.startsWith('/assets/images/') ||
     url.pathname.startsWith('/assets/icons/')
@@ -128,7 +134,6 @@ self.addEventListener('fetch', (event) => {
     return;
   }
 
-  // HTML navigations & core CSS/JS shell
   if (
     request.mode === 'navigate' ||
     url.pathname.startsWith('/css/') ||
@@ -168,4 +173,23 @@ self.addEventListener('message', (event) => {
       )
     );
   }
+});
+
+self.addEventListener('notificationclick', (event) => {
+  event.notification.close();
+  const targetUrl = (event.notification.data && event.notification.data.url) || '/';
+  event.waitUntil(
+    self.clients.matchAll({ type: 'window', includeUncontrolled: true }).then((windowClients) => {
+      for (const client of windowClients) {
+        if (client.url.includes(self.location.origin) && 'focus' in client) {
+          client.navigate(targetUrl);
+          return client.focus();
+        }
+      }
+      if (self.clients.openWindow) {
+        return self.clients.openWindow(targetUrl);
+      }
+      return null;
+    })
+  );
 });
