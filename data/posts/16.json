@@ -1,0 +1,207 @@
+{
+  "id": 16,
+  "schemaVersion": "1.0.0",
+  "slug": "how-optical-fiber-and-5g-internet-work-mbps-vs-mbs-guide",
+  "status": "published",
+  "contentType": "course-lesson",
+  "title": "Optical Fiber और 5G Internet कैसे काम करते हैं? Live Wave GIF, Video और 100 Mbps बनाम 12.5 MB/s का असली सच",
+  "subtitle": "समुद्र के नीचे बिछे कांच के बाल जितने पतले तारों में रोशनी से डेटा कैसे दौड़ता है — Total Internal Reflection का लाइव GIF, 4G बनाम 5G बनाम Fiber तुलना और 4K मूवी डाउनलोड टाइम का Solved Numerical।",
+  "excerpt": "क्या आपने कभी सोचा है कि 100 Mbps का इंटरनेट प्लान लेने पर भी डाउनलोड स्पीड 12.5 MB/s क्यों दिखती है? लाइव GIF एनिमेशन, 7.1M व्यूज़ वाले वीडियो, फिजिक्स फॉर्मूला और Solved Numerical से पूरा विज्ञान समझिए।",
+  "language": "hi",
+  "featured": true,
+  "pinned": false,
+  "categoryId": "technology",
+  "tags": ["optical-fiber", "5g", "internet-speed", "mbps-vs-mbs", "physics", "video-guide", "gif"],
+  "authorId": "editorial",
+  "publishedAt": "2026-12-23T06:45:00+05:30",
+  "updatedAt": "2026-12-23T06:45:00+05:30",
+  "readingTimeMinutes": 6,
+  "featuredImage": {
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Optic_fiber.jpg?width=1200",
+    "alt": "चमकती हुई ऑप्टिकल फाइबर केबल की बारीक कांच की तारें",
+    "caption": "इंसान के बाल जितनी पतली कांच की ऑप्टिकल फाइबर तारों में रोशनी के पल्स के रूप में हाई-स्पीड इंटरनेट डेटा सफर करता है। फोटो: Wikimedia Commons."
+  },
+  "seo": {
+    "metaTitle": "Optical Fiber & 5G कैसे काम करते हैं — Live GIF, Video & Mbps vs MB/s | VicharMint",
+    "metaDescription": "ऑप्टिकल फाइबर (Total Internal Reflection) और 5G का विज्ञान समझें: लाइव GIF एनिमेशन, YouTube वीडियो, 4G vs 5G vs Fiber तुलना और 4 GB मूवी डाउनलोड टाइम न्यूमेरिकल।"
+  },
+  "blocks": [
+    {
+      "type": "lead_paragraph",
+      "data": {
+        "content": "जब आप भारत में बैठकर किसी अमेरिकी सर्वर से 1 सेकंड के अंदर वेबसाइट या YouTube वीडियो खोलते हैं, तो आपका डेटा सैटेलाइट से नहीं — बल्कि समुद्र की गहराई में बिछे Optical Fiber केबल्स में रोशनी की रफ्तार से दौड़कर आता है।"
+      }
+    },
+    {
+      "type": "drop_cap_paragraph",
+      "data": {
+        "content": [
+          { "text": "एक " },
+          { "text": "Optical Fiber Cable", "marks": ["bold"] },
+          { "text": " के अंदर बेहद शुद्ध सिलिका कांच का Core और उसके बाहर कम रिफ्रैक्टिव इंडेक्स वाली Cladding होती है। जब लेज़र या LED से रोशनी के पल्स (0 और 1 का बाइनरी डेटा) इसमें भेजे जाते हैं, तो Total Internal Reflection के कारण वे बिना बाहर निकले हजारों किलोमीटर तक उछलते हुए सफर करते हैं।" }
+        ]
+      }
+    },
+    {
+      "type": "statistics_cards",
+      "data": {
+        "items": [
+          { "value": "125 µm", "label": "सिंगल-मोड ऑप्टिकल फाइबर का कुल व्यास" },
+          { "value": "1 Byte = 8 Bits", "label": "Mbps को MB/s में बदलने का गोल्डन नियम" },
+          { "value": "98%+", "label": "अंतरराष्ट्रीय इंटरनेट ट्रैफिक जो सबमरीन फाइबर से चलता है" }
+        ]
+      }
+    },
+    {
+      "type": "heading",
+      "data": {
+        "level": 2,
+        "content": "Live GIF: Total Internal Reflection से रोशनी फाइबर के अंदर कैसे बंद रहती है?"
+      }
+    },
+    {
+      "type": "single_image",
+      "data": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Internal-reflection.gif",
+        "alt": "टोटल इंटरनल रिफ्लेक्शन (Total Internal Reflection) तरंग का लाइव GIF एनिमेशन",
+        "caption": "लाइव GIF एनिमेशन: जब प्रकाश क्रांतिक कोण (Critical Angle) से अधिक कोण पर टकराता है, तो वह बाहर निकलने के बजाय पूरी तरह अंदर ही परावर्तित हो जाता है। स्रोत: Wikimedia Commons."
+      }
+    },
+    {
+      "type": "heading",
+      "data": {
+        "level": 2,
+        "content": "Watch: ऑप्टिकल फाइबर केबल कैसे काम करते हैं? (वीडियो डेमो)"
+      }
+    },
+    {
+      "type": "youtube_embed",
+      "data": {
+        "title": "Fiber Optic Cables: How They Work",
+        "embedUrl": "https://www.youtube-nocookie.com/embed/0MwMkBET_5I"
+      }
+    },
+    {
+      "type": "callout_did_you_know",
+      "data": {
+        "title": "100 Mbps प्लान में डाउनलोड स्पीड 12.5 MB/s क्यों दिखती है?",
+        "body": "टेलीकॉम कंपनियां स्पीड को छोटे 'b' यानी Megabits per second (Mbps) में बताती हैं, जबकि आपका मोबाइल या लैपटॉप फाइल का साइज बड़े 'B' यानी Megabytes (MB) में दिखाता है। चूंकि 1 Byte = 8 Bits होता है, इसलिए असली डाउनलोड स्पीड निकालने के लिए Mbps को हमेशा 8 से भाग देना पड़ता है (100 ÷ 8 = 12.5 MB/s)।"
+      }
+    },
+    {
+      "type": "heading",
+      "data": {
+        "level": 2,
+        "content": "गैलरी: ऑप्टिकल फाइबर की संरचना और माइक्रोस्कोपिक झलक"
+      }
+    },
+    {
+      "type": "image_gallery",
+      "data": {
+        "images": [
+          {
+            "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Optic_fiber.jpg?width=1000",
+            "alt": "प्रकाश ले जाती ऑप्टिकल फाइबर तारें",
+            "caption": "फाइबर के सिरों से बाहर निकलती रोशनी — यही लाइट पल्स डेटा ले जाती है।"
+          },
+          {
+            "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Optical_fiber_cable.jpg?width=1000",
+            "alt": "ऑप्टिकल फाइबर केबल की मल्टी-लेयर संरचना",
+            "caption": "मजबूत जैकेट और स्ट्रेंथ मेंबर्स के भीतर सुरक्षित बारीक कांच की कोर।"
+          },
+          {
+            "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Optical_fiber.jpg?width=1000",
+            "alt": "माइक्रोस्कोप के नीचे 125 माइक्रोन का सिंगल-मोड फाइबर",
+            "caption": "80x माइक्रोस्कोप से दिखने वाला 125 µm का सिंगल-मोड ऑप्टिकल फाइबर।"
+          }
+        ]
+      }
+    },
+    {
+      "type": "heading",
+      "data": {
+        "level": 2,
+        "content": "क्रांतिक कोण और डाउनलोड टाइम के प्रमुख फॉर्मूले"
+      }
+    },
+    {
+      "type": "physics_formula",
+      "data": {
+        "title": "Critical Angle (Snell's Law) & Download Speed Formula",
+        "expression": "\\sin(\\theta_c) = \\frac{n_2}{n_1} \\qquad \\text{Speed (MB/s)} = \\frac{\\text{Speed (Mbps)}}{8}",
+        "description": "जहां n1 फाइबर कोर का रिफ्रैक्टिव इंडेक्स (अधिक), n2 क्लैडिंग का रिफ्रैक्टिव इंडेक्स (कम) और θ_c क्रांतिक कोण (Critical Angle) है।"
+      }
+    },
+    {
+      "type": "comparison_table",
+      "data": {
+        "caption": "4G LTE vs 5G Mobile vs FTTH Optical Fiber Broadband",
+        "headers": ["मानदंड", "4G LTE", "5G Mobile", "FTTH Optical Fiber"],
+        "rows": [
+          ["औसत रियल-वर्ल्ड स्पीड", "15 – 45 Mbps", "150 – 500+ Mbps", "100 – 1,000 Mbps (स्थिर)"],
+          ["लेटेंसी (Ping)", "35 – 60 ms", "10 – 25 ms", "2 – 10 ms (गेमिंग के लिए बेस्ट)"],
+          ["मौसम/दीवार का असर", "हां (सिग्नल घटता है)", "अधिक (खासकर हाई बैंड में)", "लगभग शून्य (केबल आधारित)"],
+          ["सर्वोत्तम उपयोग", "रोज़ाना ब्राउज़िंग", "चलते-फिरते हाई-स्पीड डेटा", "घर/ऑफिस, 4K स्ट्रीमिंग व ऑनलाइन क्लासेस"]
+        ]
+      }
+    },
+    {
+      "type": "heading",
+      "data": {
+        "level": 2,
+        "content": "Solved Numerical: 4 GB की 4K मूवी डाउनलोड होने में कितना समय लगेगा?"
+      }
+    },
+    {
+      "type": "solved_numerical",
+      "data": {
+        "title": "100 Mbps Fiber बनाम 300 Mbps 5G पर 4 GB फाइल का डाउनलोड टाइम",
+        "given": "फाइल साइज = 4 GB (4,000 MB), प्लान A = 100 Mbps, प्लान B = 300 Mbps (मानक 1 GB = 1,000 MB और 1 Byte = 8 Bits)।",
+        "formula": "Speed (MB/s) = Mbps / 8   और   Time (seconds) = File Size (MB) / Speed (MB/s)",
+        "steps": [
+          "100 Mbps प्लान की MB/s स्पीड निकालें: 100 ÷ 8 = 12.5 MB/s।",
+          "100 Mbps पर 4,000 MB का समय: 4,000 ÷ 12.5 = 320 सेकंड = 5 मिनट 20 सेकंड।",
+          "300 Mbps 5G की MB/s स्पीड निकालें: 300 ÷ 8 = 37.5 MB/s।",
+          "300 Mbps पर 4,000 MB का समय: 4,000 ÷ 37.5 = 106.7 सेकंड ≈ 1 मिनट 47 सेकंड।"
+        ],
+        "answer": "100 Mbps पर 5 मिनट 20 सेकंड और 300 Mbps पर लगभग 1 मिनट 47 सेकंड"
+      }
+    },
+    {
+      "type": "heading",
+      "data": {
+        "level": 2,
+        "content": "Test Your Understanding"
+      }
+    },
+    {
+      "type": "mcq",
+      "data": {
+        "question": "ऑप्टिकल फाइबर केबल में प्रकाश के सिग्नल को बिना बाहर निकले लंबी दूरी तक भेजने के लिए किस भौतिक सिद्धांत का उपयोग होता है?",
+        "options": [
+          "इलेक्ट्रोमैग्नेटिक इंडक्शन (Electromagnetic Induction)",
+          "टोटल इंटरनल रिफ्लेक्शन (Total Internal Reflection)",
+          "फोटोइलेक्ट्रिक इफेक्ट (Photoelectric Effect)"
+        ],
+        "answerIndex": 1,
+        "explanation": "ऑप्टिकल फाइबर में कोर का रिफ्रैक्टिव इंडेक्स क्लैडिंग से अधिक रखा जाता है ताकि प्रकाश क्रांतिक कोण से अधिक कोण पर टकराकर Total Internal Reflection द्वारा अंदर ही आगे बढ़ता रहे।"
+      }
+    },
+    {
+      "type": "faq_accordion",
+      "data": {
+        "items": [
+          {
+            "question": "क्या 5G टावरों को भी पीछे से Optical Fiber केबल की जरूरत पड़ती है?",
+            "answer": "हां! 5G सिर्फ टावर से आपके फोन तक वायरलेस होता है। टावर से मुख्य डेटा सेंटर तक हाई-स्पीड डेटा पहुंचाने (Backhaul) के लिए जमीन के नीचे बिछे Optical Fiber केबल्स ही असली रीढ़ होते हैं।",
+            "open": true
+          },
+          {
+            "question": "तांबे (Copper) के तार के मुकाबले Optical Fiber बेहतर क्यों है?",
+            "answer": "ऑप्टिकल फाइबर में डेटा बिजली के बजाय रोशनी से चलता है, इसलिए इसमें इलेक्ट्रोमैग्नेटिक इंटरफेरेंस (शोर) नहीं होता, सिग्नल लॉस बेहद कम होता है और यह एक साथ हजारों गुना अधिक बैंडविड्थ ले जा सकता है।"
+          }
+        ]
+      }
+    }
+  ]
+}
