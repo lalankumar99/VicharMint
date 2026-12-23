@@ -1,0 +1,192 @@
+{
+  "id": 15,
+  "schemaVersion": "1.0.0",
+  "slug": "power-of-compounding-sip-5000-to-1-crore-formula-guide",
+  "status": "published",
+  "contentType": "course-lesson",
+  "title": "SIP और Compounding का जादू: ₹5,000 महीने से ₹1 करोड़ कैसे बनते हैं? Video, Formula और Solved Calculation",
+  "subtitle": "ब्याज पर ब्याज (Power of Compounding) का पूरा गणित समझें — Rule of 72, Bank FD बनाम PPF बनाम Equity SIP की तुलना और ₹5,000 मासिक निवेश का असली कैलकुलेशन।",
+  "excerpt": "ज्यादातर लोग बड़ी सैलरी का इंतजार करते रह जाते हैं, जबकि असली दौलत समय और कंपाउंडिंग से बनती है। वीडियो, SIP फॉर्मूला, FD बनाम SIP टेबल और Solved Numerical के साथ समझिए ₹5,000/माह का जादू।",
+  "language": "hi",
+  "featured": true,
+  "pinned": false,
+  "categoryId": "finance",
+  "tags": ["sip", "compounding", "mutual-funds", "personal-finance", "investing", "video-guide"],
+  "authorId": "editorial",
+  "publishedAt": "2026-12-23T06:40:00+05:30",
+  "updatedAt": "2026-12-23T06:40:00+05:30",
+  "readingTimeMinutes": 6,
+  "featuredImage": {
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Desktop_with_laptop_and_calculator_(Unsplash).jpg?width=1200",
+    "alt": "लैपटॉप और कैलकुलेटर के साथ पर्सनल फाइनेंस और SIP प्लानिंग",
+    "caption": "सही समय पर शुरू किया गया छोटा-सा नियमित निवेश (SIP) कंपाउंडिंग के दम पर बड़ा फंड बना सकता है। फोटो: Wikimedia Commons."
+  },
+  "seo": {
+    "metaTitle": "SIP & Power of Compounding: ₹5,000 से ₹1 करोड़ का गणित — Video & Formula | VicharMint",
+    "metaDescription": "जानिए SIP और Compounding कैसे काम करता है: Rule of 72, FD बनाम PPF बनाम SIP तुलना, SIP Future Value फॉर्मूला और ₹5,000 मासिक निवेश का Solved Numerical।"
+  },
+  "blocks": [
+    {
+      "type": "lead_paragraph",
+      "data": {
+        "content": "अमीर बनने के लिए लाखों रुपये एक साथ लगाने की जरूरत नहीं होती — असली फर्क इस बात से पड़ता है कि आप कितनी जल्दी निवेश शुरू करते हैं और अपने पैसे को कंपाउंड होने के लिए कितने साल देते हैं।"
+      }
+    },
+    {
+      "type": "drop_cap_paragraph",
+      "data": {
+        "content": [
+          { "text": "जब आपके निवेश पर मिलने वाला " },
+          { "text": "रिटर्न खुद दोबारा रिटर्न कमाने लगे", "marks": ["bold"] },
+          { "text": ", तो उसे Power of Compounding कहते हैं। शुरुआत के 5 से 7 साल यह रफ्तार धीमी लगती है, लेकिन 15वें से 25वें साल के बीच आपका पैसा रॉकेट की तरह बढ़ने लगता है।" }
+        ]
+      }
+    },
+    {
+      "type": "statistics_cards",
+      "data": {
+        "items": [
+          { "value": "₹15.6 लाख", "label": "₹5,000/माह पर 26 साल में कुल निवेश" },
+          { "value": "₹1.07 करोड़", "label": "12% औसत सालाना रिटर्न पर संभावित फंड" },
+          { "value": "6 साल", "label": "Rule of 72 के अनुसार 12% पर पैसा दोगुना" }
+        ]
+      }
+    },
+    {
+      "type": "heading",
+      "data": {
+        "level": 2,
+        "content": "Watch: म्यूचुअल फंड और SIP में Compounding कैसे काम करती है?"
+      }
+    },
+    {
+      "type": "youtube_embed",
+      "data": {
+        "title": "Power of Compounding Kya Hai? How Power of Compounding Works in Mutual Funds",
+        "embedUrl": "https://www.youtube-nocookie.com/embed/oyHL6hUWkQ4"
+      }
+    },
+    {
+      "type": "callout_did_you_know",
+      "data": {
+        "title": "Rule of 72: 2 सेकंड में पता करें आपका पैसा कितने साल में दोगुना होगा!",
+        "body": "72 को अपनी सालाना ब्याज दर (Return %) से भाग दे दें। उदाहरण के लिए: 6% FD पर 72 ÷ 6 = 12 साल में पैसा दोगुना होगा; 8% पर 72 ÷ 8 = 9 साल में; और 12% इक्विटी SIP पर 72 ÷ 12 = सिर्फ 6 साल में आपका पैसा दोगुना होने की क्षमता रखता है।"
+      }
+    },
+    {
+      "type": "heading",
+      "data": {
+        "level": 2,
+        "content": "स्मार्ट फाइनेंशियल प्लानिंग की झलक"
+      }
+    },
+    {
+      "type": "image_gallery",
+      "data": {
+        "images": [
+          {
+            "src": "https://commons.wikimedia.org/wiki/Special:FilePath/India_new_500_INR,_MG_series,_2016,_obverse.jpg?width=1000",
+            "alt": "भारतीय 500 रुपये का नोट",
+            "caption": "हर महीने छोटी बचत को सही जगह निवेश करना वेल्थ क्रिएशन की पहली सीढ़ी है।"
+          },
+          {
+            "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Desktop_with_laptop_and_calculator_(Unsplash).jpg?width=1000",
+            "alt": "लैपटॉप और कैलकुलेटर पर निवेश की गणना",
+            "caption": "निवेश से पहले लक्ष्य, समयसीमा और रिस्क का हिसाब लगाना जरूरी है।"
+          },
+          {
+            "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Man_at_a_laptop_in_an_office_(Unsplash).jpg?width=1000",
+            "alt": "ऑनलाइन पोर्टफोलियो ट्रैक करता निवेशक",
+            "caption": "साल में एक बार अपने पोर्टफोलियो की समीक्षा और Step-Up SIP करना फायदेमंद रहता है।"
+          }
+        ]
+      }
+    },
+    {
+      "type": "heading",
+      "data": {
+        "level": 2,
+        "content": "SIP Future Value और Rule of 72 का सटीक फॉर्मूला"
+      }
+    },
+    {
+      "type": "math_formula",
+      "data": {
+        "title": "Monthly SIP Future Value (FV) Equation",
+        "expression": "FV = P \\times \\frac{(1 + i)^n - 1}{i} \\times (1 + i) \\qquad T_{\\text{double}} \\approx \\frac{72}{r}",
+        "description": "जहां P मासिक SIP राशि (₹), i मासिक रिटर्न दर (वार्षिक दर ÷ 12), n कुल महीनों की संख्या और r वार्षिक ब्याज/रिटर्न प्रतिशत है।"
+      }
+    },
+    {
+      "type": "comparison_table",
+      "data": {
+        "caption": "Bank FD vs PPF vs Equity Mutual Fund SIP (भारत में तुलना)",
+        "headers": ["मानदंड", "Bank FD", "PPF (सरकारी योजना)", "Equity Mutual Fund SIP"],
+        "rows": [
+          ["अनुमानित रिटर्न", "6% – 7.5% (निश्चित)", "7.1% (सरकार द्वारा तय)", "10% – 14% (बाजार आधारित, लंबी अवधि)"],
+          ["जोखिम (Risk)", "बेहद कम", "शून्य (सरकारी गारंटी)", "मध्यम से उच्च (शॉर्ट टर्म में उतार-चढ़ाव)"],
+          ["लॉक-इन अवधि", "फ्लेक्सिबल (टैक्स-सेवर 5 साल)", "15 साल", "कोई नहीं (ELSS में 3 साल)"],
+          ["महंगाई को मात", "मुश्किल", "सीमित", "लंबी अवधि में सबसे प्रभावी"]
+        ]
+      }
+    },
+    {
+      "type": "heading",
+      "data": {
+        "level": 2,
+        "content": "Solved Numerical: ₹5,000/माह SIP का 20, 25 और 26 साल का गणित"
+      }
+    },
+    {
+      "type": "solved_numerical",
+      "data": {
+        "title": "12% वार्षिक अनुमानित रिटर्न पर ₹5,000 मासिक SIP का Future Value",
+        "given": "मासिक SIP (P) = ₹5,000, वार्षिक रिटर्न = 12% इसलिए मासिक दर (i) = 0.12 / 12 = 0.01 (1% प्रति माह)।",
+        "formula": "FV = P × [((1 + i)^n - 1) / i] × (1 + i)",
+        "steps": [
+          "20 साल (n = 240 महीने): कुल निवेश = ₹12,00,000 | (1.01)^240 ≈ 10.8926 → FV ≈ ₹49.96 लाख।",
+          "25 साल (n = 300 महीने): कुल निवेश = ₹15,00,000 | (1.01)^300 ≈ 19.7885 → FV ≈ ₹94.88 लाख।",
+          "26 साल (n = 312 महीने): कुल निवेश = ₹15,60,000 | (1.01)^312 ≈ 22.2982 → FV ≈ ₹1,07,55,570 (₹1.07 करोड़)।",
+          "निष्कर्ष: 20वें से 26वें साल के सिर्फ 6 अतिरिक्त वर्षों में आपका फंड ₹50 लाख से बढ़कर ₹1.07 करोड़ (दोगुने से भी ज्यादा) हो गया!"
+        ],
+        "answer": "26 साल में ₹15.6 लाख के निवेश से लगभग ₹1.07 करोड़ का संभावित फंड (₹91.95 लाख केवल कंपाउंडिंग गेन)"
+      }
+    },
+    {
+      "type": "heading",
+      "data": {
+        "level": 2,
+        "content": "Test Your Understanding"
+      }
+    },
+    {
+      "type": "mcq",
+      "data": {
+        "question": "Rule of 72 के अनुसार, अगर किसी निवेश पर आपको 9% सालाना कंपाउंड रिटर्न मिल रहा है, तो आपका पैसा लगभग कितने साल में दोगुना हो जाएगा?",
+        "options": [
+          "6 साल",
+          "8 साल",
+          "12 साल"
+        ],
+        "answerIndex": 1,
+        "explanation": "Rule of 72 के अनुसार दोगुना होने का समय = 72 ÷ 9 = 8 साल होता है।"
+      }
+    },
+    {
+      "type": "faq_accordion",
+      "data": {
+        "items": [
+          {
+            "question": "क्या ₹500 या ₹1,000 महीने से भी SIP शुरू की जा सकती है?",
+            "answer": "हां, भारत के ज्यादातर म्यूचुअल फंड्स में आप ₹500 प्रति माह (और कुछ फंड्स में ₹100) से भी SIP शुरू कर सकते हैं। जैसे-जैसे आय बढ़े, हर साल SIP की राशि 10% बढ़ाने (Step-Up SIP) से लक्ष्य और जल्दी पूरा होता है।",
+            "open": true
+          },
+          {
+            "question": "क्या म्यूचुअल फंड SIP में 12% रिटर्न की गारंटी होती है?",
+            "answer": "नहीं। इक्विटी म्यूचुअल फंड बाजार के उतार-चढ़ाव (Market Risk) के अधीन होते हैं। यहां 12% केवल लंबी अवधि (15–25 वर्ष) के ऐतिहासिक औसत पर आधारित एक शैक्षिक उदाहरण है — निवेश से पहले अपने वित्तीय सलाहकार से परामर्श जरूर लें।"
+          }
+        ]
+      }
+    }
+  ]
+}
