@@ -1,0 +1,3 @@
+        run: |
+          sleep 30
+          node scripts/send-push.mjs
