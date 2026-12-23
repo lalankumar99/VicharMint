@@ -1,7 +1,39 @@
 {
-  "generatedAt": "2026-12-23T01:08:36.344Z",
-  "total": 17,
+  "generatedAt": "2026-12-23T01:51:45.907Z",
+  "total": 18,
   "articles": [
+    {
+      "id": 18,
+      "slug": "sexual-health-reproductive-science-myths-vs-facts-hindi-guide",
+      "status": "published",
+      "contentType": "guide",
+      "title": "यौन स्वास्थ्य (Sexual Health) और रिप्रोडक्टिव साइंस: हार्मोन, सुरक्षा और 6 बड़े वैज्ञानिक सच",
+      "subtitle": "सही जानकारी झिझक नहीं, सुरक्षा है — जानिए शरीर के हार्मोन कैसे काम करते हैं, STI से बचाव के तरीके और सबसे आम भ्रांतियों का मेडिकल सच।",
+      "excerpt": "विश्व स्वास्थ्य संगठन (WHO) के अनुसार यौन स्वास्थ्य केवल बीमारी का न होना नहीं, बल्कि शारीरिक, मानसिक और सामाजिक संतुलन है। जानें हार्मोनल साइंस, सुरक्षा के नियम और Myths vs Facts।",
+      "categoryId": "science",
+      "categoryName": "Science & Engineering",
+      "subcategoryId": "",
+      "tags": [
+        "Sexual Health",
+        "Reproductive Science",
+        "Hormones",
+        "Health Education",
+        "Biology",
+        "Myths vs Facts"
+      ],
+      "authorId": "editorial",
+      "authorName": "VicharMint Editorial Desk",
+      "featured": true,
+      "pinned": false,
+      "publishedAt": "2026-12-23T07:20:00+05:30",
+      "updatedAt": "2026-12-23T07:20:00+05:30",
+      "readingTimeMinutes": 7,
+      "featuredImage": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Health_Health_-_Stethoscope_-_50191694581.jpg?width=1200",
+        "alt": "स्टेथोस्कोप और हेल्थ केयर का प्रतीक",
+        "caption": "यौन और प्रजनन स्वास्थ्य (Sexual & Reproductive Health) संपूर्ण शारीरिक और मानसिक सेहत का अहम हिस्सा है।"
+      }
+    },
     {
       "id": 17,
       "slug": "student-coding-laptop-buying-guide-2027-india-specs-review",
