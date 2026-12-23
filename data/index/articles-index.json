@@ -1,7 +1,39 @@
 {
-  "generatedAt": "2026-12-23T01:02:24.204Z",
-  "total": 14,
+  "generatedAt": "2026-12-23T01:03:41.523Z",
+  "total": 15,
   "articles": [
+    {
+      "id": 15,
+      "slug": "power-of-compounding-sip-5000-to-1-crore-formula-guide",
+      "status": "published",
+      "contentType": "course-lesson",
+      "title": "SIP और Compounding का जादू: ₹5,000 महीने से ₹1 करोड़ कैसे बनते हैं? Video, Formula और Solved Calculation",
+      "subtitle": "ब्याज पर ब्याज (Power of Compounding) का पूरा गणित समझें — Rule of 72, Bank FD बनाम PPF बनाम Equity SIP की तुलना और ₹5,000 मासिक निवेश का असली कैलकुलेशन।",
+      "excerpt": "ज्यादातर लोग बड़ी सैलरी का इंतजार करते रह जाते हैं, जबकि असली दौलत समय और कंपाउंडिंग से बनती है। वीडियो, SIP फॉर्मूला, FD बनाम SIP टेबल और Solved Numerical के साथ समझिए ₹5,000/माह का जादू।",
+      "categoryId": "finance",
+      "categoryName": "Finance & Economy",
+      "subcategoryId": "",
+      "tags": [
+        "sip",
+        "compounding",
+        "mutual-funds",
+        "personal-finance",
+        "investing",
+        "video-guide"
+      ],
+      "authorId": "editorial",
+      "authorName": "VicharMint Editorial Desk",
+      "featured": true,
+      "pinned": false,
+      "publishedAt": "2026-12-23T06:40:00+05:30",
+      "updatedAt": "2026-12-23T06:40:00+05:30",
+      "readingTimeMinutes": 6,
+      "featuredImage": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Desktop_with_laptop_and_calculator_(Unsplash).jpg?width=1200",
+        "alt": "लैपटॉप और कैलकुलेटर के साथ पर्सनल फाइनेंस और SIP प्लानिंग",
+        "caption": "सही समय पर शुरू किया गया छोटा-सा नियमित निवेश (SIP) कंपाउंडिंग के दम पर बड़ा फंड बना सकता है। फोटो: Wikimedia Commons."
+      }
+    },
     {
       "id": 14,
       "slug": "how-lithium-ion-batteries-work-smartphone-ev-battery-life-guide",
