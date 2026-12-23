@@ -1,7 +1,33 @@
 {
-  "generatedAt": "2026-12-23T01:51:45.907Z",
-  "total": 18,
+  "generatedAt": "2026-12-23T01:53:59.469Z",
+  "total": 19,
   "items": [
+    {
+      "id": 19,
+      "slug": "womens-vaginal-health-ph-balance-hygiene-medical-guide-hindi",
+      "title": "महिला स्वास्थ्य (Vaginal Health & Hygiene): pH संतुलन, सामान्य लक्षण और संक्रमण से बचाव की मेडिकल गाइड",
+      "excerpt": "योनि स्वास्थ्य (Vaginal Health) महिलाओं के संपूर्ण प्रजनन स्वास्थ्य का सबसे संवेदनशील हिस्सा है। जानिए 3.8–4.5 pH का विज्ञान, संक्रमण के शुरुआती संकेत और सुरक्षित हाइजीन के नियम।",
+      "contentType": "guide",
+      "categoryId": "science",
+      "categoryName": "Science & Engineering",
+      "tags": [
+        "Womens Health",
+        "Vaginal Health",
+        "Gynecology",
+        "pH Balance",
+        "Health Education",
+        "Hygiene"
+      ],
+      "authorId": "editorial",
+      "authorName": "VicharMint Editorial Desk",
+      "publishedAt": "2026-12-23T07:25:00+05:30",
+      "readingTimeMinutes": 6,
+      "featuredImage": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/STETHOSCOPE.jpg?width=1200",
+        "alt": "मेडिकल स्टेथोस्कोप — महिला स्वास्थ्य जागरूकता",
+        "caption": "सही मेडिकल जानकारी और नियमित देखभाल महिला प्रजनन स्वास्थ्य को संक्रमण से सुरक्षित रखती है।"
+      }
+    },
     {
       "id": 18,
       "slug": "sexual-health-reproductive-science-myths-vs-facts-hindi-guide",
