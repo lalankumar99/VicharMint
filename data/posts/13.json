@@ -1,0 +1,207 @@
+{
+  "id": 13,
+  "schemaVersion": "1.0.0",
+  "slug": "how-rooftop-solar-panels-and-inverters-work-india-guide",
+  "status": "published",
+  "contentType": "course-lesson",
+  "title": "छत पर लगे Solar Panels बिजली कैसे बनाते हैं? Video, Live GIF, Formula और Monthly Bill Calculation",
+  "subtitle": "धूप से सीधे 230V AC बिजली बनने की पूरी इंजीनियरिंग समझें — Photovoltaic Effect, On-Grid बनाम Off-Grid सिस्टम और 3 kW सोलर से बिजली बिल बचत का Solved Numerical।",
+  "excerpt": "जानिए एक सिलिकॉन सोलर सेल धूप को बिजली में कैसे बदलता है — लाइव GIF एनिमेशन, 3D एक्सप्लेनर वीडियो, सोलर पैनल गैलरी, पावर फॉर्मूला और 3 kW होम सोलर प्लांट के असली बिल कैलकुलेशन के साथ।",
+  "language": "hi",
+  "featured": true,
+  "pinned": false,
+  "categoryId": "science",
+  "tags": ["solar-energy", "rooftop-solar", "electrical-engineering", "inverter", "video-guide", "gif"],
+  "authorId": "editorial",
+  "publishedAt": "2026-12-23T06:30:00+05:30",
+  "updatedAt": "2026-12-23T06:30:00+05:30",
+  "readingTimeMinutes": 6,
+  "featuredImage": {
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Solar_Panels_on_Rooftop.jpg?width=1200",
+    "alt": "घर की छत पर लगे आधुनिक सोलर पैनल",
+    "caption": "छत पर स्थापित सोलर फोटोवोल्टिक पैनल जो धूप को सीधे बिजली में बदलते हैं। फोटो: Wikimedia Commons."
+  },
+  "seo": {
+    "metaTitle": "Solar Panels कैसे काम करते हैं — Video, GIF, Formula & 3kW Bill Numerical | VicharMint",
+    "metaDescription": "सोलर पैनल और On-Grid इन्वर्टर की पूरी वर्किंग समझें: लाइव GIF एनिमेशन, YouTube वीडियो, On-Grid बनाम Off-Grid तुलना और 3 kW सोलर बिल बचत का Solved Numerical।"
+  },
+  "blocks": [
+    {
+      "type": "lead_paragraph",
+      "data": {
+        "content": "बिना किसी शोर, धुएं या घूमने वाले पुर्जे के आपकी छत पर लगे नीले-काले सोलर पैनल सूरज की रोशनी को सीधे उस बिजली में बदल देते हैं जिससे आपके घर का पंखा, फ्रिज और AC चलता है।"
+      }
+    },
+    {
+      "type": "drop_cap_paragraph",
+      "data": {
+        "content": [
+          { "text": "एक " },
+          { "text": "Photovoltaic (PV) Solar Cell", "marks": ["bold"] },
+          { "text": " शुद्ध सिलिकॉन की दो परतों (N-type और P-type) से बना होता है। जैसे ही सूर्य के फोटॉन इस पर टकराते हैं, इलेक्ट्रॉनों को ऊर्जा मिलती है और वे सर्किट में बहकर Direct Current (DC) पैदा करते हैं, जिसे Solar Inverter हमारे घरों के 230V, 50 Hz AC में बदल देता है।" }
+        ]
+      }
+    },
+    {
+      "type": "statistics_cards",
+      "data": {
+        "items": [
+          { "value": "20–23%", "label": "आधुनिक Mono-PERC / TOPCon पैनल दक्षता" },
+          { "value": "25 साल", "label": "सोलर पैनल की औसत परफॉर्मेंस लाइफ" },
+          { "value": "4–5 यूनिट", "label": "1 kW सोलर से प्रतिदिन औसत उत्पादन (भारत)" }
+        ]
+      }
+    },
+    {
+      "type": "heading",
+      "data": {
+        "level": 2,
+        "content": "Live GIF: सिलिकॉन सोलर सेल के अंदर बिजली कैसे बनती है?"
+      }
+    },
+    {
+      "type": "single_image",
+      "data": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Silicon_solar_cell.gif",
+        "alt": "सिलिकॉन सोलर सेल में फोटॉन से इलेक्ट्रॉन-होल पेयर बनने का लाइव GIF एनिमेशन",
+        "caption": "लाइव GIF एनिमेशन: सूर्य की रोशनी पड़ने पर सिलिकॉन सेल में इलेक्ट्रॉन-होल पेयर बनते हैं और बाहरी सर्किट में करंट प्रवाहित होता है। स्रोत: Wikimedia Commons."
+      }
+    },
+    {
+      "type": "heading",
+      "data": {
+        "level": 2,
+        "content": "Watch: सोलर पैनल की पूरी 3D इंजीनियरिंग वीडियो में देखें"
+      }
+    },
+    {
+      "type": "youtube_embed",
+      "data": {
+        "title": "Generate Electricity — How Solar Panels Work! (3D Animation)",
+        "embedUrl": "https://www.youtube-nocookie.com/embed/Yxt72aDjFgY"
+      }
+    },
+    {
+      "type": "callout_did_you_know",
+      "data": {
+        "title": "क्या आप जानते हैं? बहुत ज्यादा गर्मी में सोलर पैनल की क्षमता थोड़ी घटती है!",
+        "body": "सोलर पैनल को 'तेज गर्मी' नहीं बल्कि 'तेज रोशनी (Irradiance)' चाहिए होती है। 25°C के स्टैंडर्ड टेस्ट तापमान से हर 1°C ऊपर जाने पर सिलिकॉन सेल का आउटपुट लगभग 0.3% से 0.4% कम हो जाता है। इसलिए पैनल के नीचे हवा के बहाव (Ventilation) के लिए जगह छोड़ना बेहद जरूरी है।"
+      }
+    },
+    {
+      "type": "heading",
+      "data": {
+        "level": 2,
+        "content": "घरों और पावर प्लांट्स में सोलर इंस्टॉलेशन की झलक"
+      }
+    },
+    {
+      "type": "image_gallery",
+      "data": {
+        "images": [
+          {
+            "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Solar_Panels_on_Rooftop.jpg?width=1000",
+            "alt": "छत पर लगा आधुनिक सोलर पैनल एरे",
+            "caption": "घरेलू छत पर दक्षिण दिशा की ओर झुके सोलर पैनल।"
+          },
+          {
+            "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Rooftop_solar_photovoltaic_installation.jpg?width=1000",
+            "alt": "टाइल वाली छत पर फोटोवोल्टिक मॉड्यूल इंस्टॉलेशन",
+            "caption": "एल्यूमीनियम रेलिंग पर माउंटेड हाई-एफिशिएंसी PV मॉड्यूल।"
+          },
+          {
+            "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Rooftop_solar_power_plant.jpg?width=1000",
+            "alt": "कमर्शियल रूफटॉप सोलर पावर प्लांट",
+            "caption": "बड़े पैमाने पर ग्रिड से जुड़ा रूफटॉप सोलर पावर प्लांट।"
+          }
+        ]
+      }
+    },
+    {
+      "type": "heading",
+      "data": {
+        "level": 2,
+        "content": "सोलर सिस्टम के प्रमुख इलेक्ट्रिकल फॉर्मूले"
+      }
+    },
+    {
+      "type": "electrical_formula",
+      "data": {
+        "title": "Solar Panel Efficiency & Daily Energy Output Formula",
+        "expression": "\\eta = \\frac{P_{\\text{max}}}{G \\times A} \\times 100\\% \\qquad E_{\\text{day}} = P_{\\text{kW}} \\times H_{\\text{sun}} \\times PR",
+        "description": "जहां P_max अधिकतम पावर आउटपुट (W), G सूर्य का विकिरण (मानक 1000 W/m²), A पैनल का क्षेत्रफल (m²), H_sun पीक सन आवर्स और PR परफॉर्मेंस रेशियो (लगभग 0.75–0.80) है।"
+      }
+    },
+    {
+      "type": "comparison_table",
+      "data": {
+        "caption": "On-Grid vs Off-Grid vs Hybrid Solar System",
+        "headers": ["मानदंड", "On-Grid (Net Metering)", "Off-Grid (Battery)", "Hybrid Solar"],
+        "rows": [
+          ["बैटरी की जरूरत", "नहीं (ग्रिड ही बैकअप)", "हां (जरूरी)", "हां (बैटरी + ग्रिड दोनों)"],
+          ["बिजली जाने पर बैकअप", "नहीं (Anti-Islanding सुरक्षा)", "हां (बैटरी से)", "हां (बिना रुकावट बैकअप)"],
+          ["शुरुआती लागत", "सबसे कम", "मध्यम", "सबसे अधिक"],
+          ["किसके लिए बेस्ट", "शहर जहां बिजली कम कटती है", "गांव या पावर-कट वाले क्षेत्र", "जहां बिल बचत और बैकअप दोनों चाहिए"]
+        ]
+      }
+    },
+    {
+      "type": "heading",
+      "data": {
+        "level": 2,
+        "content": "Solved Numerical: 3 kW सोलर से महीने में कितना बिल बचेगा?"
+      }
+    },
+    {
+      "type": "solved_numerical",
+      "data": {
+        "title": "3 kW Rooftop On-Grid Solar Plant की मासिक बिजली और बचत गणना",
+        "given": "प्लांट क्षमता P = 3 kW, भारत में औसत पीक धूप H = 5.5 घंटे/दिन, परफॉर्मेंस रेशियो PR = 0.78, और बिजली दर = ₹8 प्रति यूनिट (kWh)।",
+        "formula": "Daily Units = P × H × PR   और   Monthly Savings = Daily Units × 30 × Rate",
+        "steps": [
+          "प्रतिदिन बिजली उत्पादन निकालें: E_day = 3 × 5.5 × 0.78 = 12.87 kWh (यूनिट/दिन)।",
+          "30 दिनों का मासिक उत्पादन निकालें: E_month = 12.87 × 30 = 386.1 यूनिट/माह।",
+          "मासिक बिजली बिल बचत निकालें: Savings = 386.1 × ₹8 = ₹3,088.80 प्रति माह।",
+          "सालाना अनुमानित बचत: ₹3,088.80 × 12 ≈ ₹37,065 प्रति वर्ष।"
+        ],
+        "answer": "लगभग 386 यूनिट प्रति माह उत्पादन और ₹3,089/माह (₹37,065/वर्ष) की सीधी बचत"
+      }
+    },
+    {
+      "type": "heading",
+      "data": {
+        "level": 2,
+        "content": "Test Your Understanding"
+      }
+    },
+    {
+      "type": "mcq",
+      "data": {
+        "question": "सोलर पैनल से सीधे किस प्रकार का करंट निकलता है, जिसे घर के उपकरण चलाने के लिए इन्वर्टर द्वारा बदला जाता है?",
+        "options": [
+          "230V, 50 Hz Alternating Current (AC)",
+          "Direct Current (DC)",
+          "Three-Phase High Voltage AC"
+        ],
+        "answerIndex": 1,
+        "explanation": "सोलर फोटोवोल्टिक पैनल हमेशा Direct Current (DC) पैदा करते हैं। Solar Inverter इस DC को 230V, 50 Hz AC में बदलता है।"
+      }
+    },
+    {
+      "type": "faq_accordion",
+      "data": {
+        "items": [
+          {
+            "question": "क्या On-Grid सोलर सिस्टम में बिजली कटने पर घर की लाइट जलती रहती है?",
+            "answer": "नहीं। सुरक्षा नियम (Anti-Islanding Protection) के कारण ग्रिड की बिजली कटते ही On-Grid इन्वर्टर अपने आप बंद हो जाता है, ताकि खंभे पर काम कर रहे लाइनमैन को करंट न लगे। पावर कट में बैकअप के लिए Off-Grid या Hybrid सिस्टम चाहिए।",
+            "open": true
+          },
+          {
+            "question": "भारत में छत पर सोलर पैनल किस दिशा में लगाने चाहिए?",
+            "answer": "भारत उत्तरी गोलार्ध (Northern Hemisphere) में स्थित है, इसलिए अधिकतम धूप पाने के लिए सोलर पैनल को दक्षिण दिशा (True South) की ओर मुंह करके लगभग अपने शहर के अक्षांश (Latitude, करीब 20°–26°) के कोण पर लगाना सबसे बेहतर होता है।"
+          }
+        ]
+      }
+    }
+  ]
+}
