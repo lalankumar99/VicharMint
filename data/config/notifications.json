@@ -1,0 +1,15 @@
+{
+  "enabled": true,
+  "oneSignalAppId": "",
+  "maxLatestPosts": 5,
+  "announcements": [
+    {
+      "id": "welcome-2026",
+      "badge": "NEW",
+      "title": "VicharMint Push Alerts चालू हो गए हैं!",
+      "body": "रोज़ की बड़ी खबरें, टेक गाइड और एग्जाम अपडेट सीधे अपने मोबाइल पर पाने के लिए ऊपर 'Enable Push Alerts' दबाएं।",
+      "url": "/",
+      "date": "2026-12-23T06:45:00+05:30"
+    }
+  ]
+}
