@@ -1,7 +1,39 @@
 {
-  "generatedAt": "2026-12-23T01:01:17.620Z",
-  "total": 13,
+  "generatedAt": "2026-12-23T01:02:24.204Z",
+  "total": 14,
   "articles": [
+    {
+      "id": 14,
+      "slug": "how-lithium-ion-batteries-work-smartphone-ev-battery-life-guide",
+      "status": "published",
+      "contentType": "course-lesson",
+      "title": "Lithium-Ion Battery कैसे काम करती है? Smartphone और EV की बैटरी लाइफ 2x बढ़ाने का असली विज्ञान",
+      "subtitle": "20% से 80% चार्जिंग का नियम क्यों काम करता है, NMC बनाम LFP बनाम Sodium-Ion में क्या फर्क है, और 5,000 mAh फोन व EV चार्जिंग का Solved Numerical।",
+      "excerpt": "जानिए आपके स्मार्टफोन और इलेक्ट्रिक कार के अंदर मौजूद Lithium-Ion सेल कैसे चार्ज और डिस्चार्ज होते हैं — YouTube एक्सप्लेनर वीडियो, असली 18650/21700 सेल फोटो गैलरी, mAh से Wh फॉर्मूला और चार्जिंग कॉस्ट न्यूमेरिकल के साथ।",
+      "categoryId": "technology",
+      "categoryName": "Technology",
+      "subcategoryId": "",
+      "tags": [
+        "lithium-ion",
+        "battery-tech",
+        "smartphone",
+        "electric-vehicle",
+        "lfp",
+        "video-guide"
+      ],
+      "authorId": "editorial",
+      "authorName": "VicharMint Editorial Desk",
+      "featured": true,
+      "pinned": false,
+      "publishedAt": "2026-12-23T06:35:00+05:30",
+      "updatedAt": "2026-12-23T06:35:00+05:30",
+      "readingTimeMinutes": 6,
+      "featuredImage": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/18650_and_21700_lithium_ion_battery_cell.jpg?width=1200",
+        "alt": "आधुनिक 18650 और 21700 लिथियम-आयन बैटरी सेल्स",
+        "caption": "लैपटॉप, पावर बैंक और इलेक्ट्रिक कारों के बैटरी पैक में इस्तेमाल होने वाले 18650 और 21700 लिथियम-आयन सेल्स। फोटो: Wikimedia Commons."
+      }
+    },
     {
       "id": 13,
       "slug": "how-rooftop-solar-panels-and-inverters-work-india-guide",
