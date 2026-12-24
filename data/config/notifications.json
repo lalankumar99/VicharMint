@@ -1,18 +1,18 @@
 {
   "enabled": true,
   "provider": "onesignal",
-  "appId": "8454dcb5-16f4-451b-af5d-66dbb8b8e5ae",
+  "appId": "0965a72b-3df6-4dc5-8119-f77c4d72f7c8",
   "siteUrl": "https://vicharmint.vercel.app",
   "serviceWorkerPath": "/OneSignalSDKWorker.js",
   "autoPrompt": false,
-  "promptTitle": "VicharMint अपडेट्स पाएं",
-  "promptMessage": "हर नया आर्टिकल और बड़ी जानकारी सबसे पहले अपने फोन पर पाएं।",
+  "promptTitle": "✨ VicharMint अपडेट्स पाएं",
+  "promptMessage": "हर नया आर्टिकल और ताज़ा जानकारी सबसे पहले सीधे अपने फोन पर पाएं।",
   "allowButtonText": "Allow",
   "cancelButtonText": "Later",
   "welcomeNotification": {
     "enabled": true,
-    "title": "VicharMint",
-    "message": "जुड़ने के लिए धन्यवाद! अब हर नया आर्टिकल सबसे पहले आप तक पहुँचेगा।",
+    "title": "✨ VicharMint में आपका स्वागत है!",
+    "message": "🚀 जुड़ने के लिए धन्यवाद! अब हर नया आर्टिकल, डीप एक्सप्लेनर और ताज़ा जानकारी सबसे पहले सीधे आपके फोन पर पहुँचेगी।",
     "url": "https://vicharmint.vercel.app"
   },
   "badges": {
