@@ -1,7 +1,32 @@
 {
-  "generatedAt": "2026-12-24T06:04:57.884Z",
-  "total": 25,
+  "generatedAt": "2026-12-24T06:13:46.206Z",
+  "total": 26,
   "items": [
+    {
+      "id": 26,
+      "slug": "chai-coffee-caffeine-science-safe-limit-hindi",
+      "title": "चाय और कॉफी (Caffeine) का पूरा विज्ञान: दिमाग की थकान कैसे गायब होती है, रोज़ कितनी मात्रा सुरक्षित है और 5 आम गलतियाँ",
+      "excerpt": "एक कप चाय या कॉफी पीते ही नींद और सुस्ती अचानक कहाँ गायब हो जाती है? जानिए कैफीन दिमाग में कैसे काम करता है, चाय बनाम कॉफी में कौन बेहतर है और शाम की कॉफी रात की नींद कैसे बिगाड़ती है।",
+      "contentType": "explainer",
+      "categoryId": "science",
+      "categoryName": "Science & Engineering",
+      "tags": [
+        "caffeine-science",
+        "chai-vs-coffee",
+        "human-biology",
+        "health-facts",
+        "sleep-science"
+      ],
+      "authorId": "editorial",
+      "authorName": "VicharMint Editorial Desk",
+      "publishedAt": "2026-12-24T11:45:00+05:30",
+      "readingTimeMinutes": 7,
+      "featuredImage": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Masala_Chai.JPG?width=1200",
+        "alt": "गर्म भारतीय मसाला चाय का कप",
+        "caption": "भारत में करोड़ों लोगों के दिन की शुरुआत चाय या कॉफी से होती है, लेकिन इसका असर सीधे दिमाग के न्यूरोकेमिस्ट्री से जुड़ा होता है।"
+      }
+    },
     {
       "id": 25,
       "slug": "condom-science-materials-safety-common-mistakes-guide-hindi",
