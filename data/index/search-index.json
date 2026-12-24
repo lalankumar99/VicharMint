@@ -1,7 +1,33 @@
 {
-  "generatedAt": "2026-12-24T05:20:34.075Z",
-  "total": 22,
+  "generatedAt": "2026-12-24T05:21:30.746Z",
+  "total": 23,
   "items": [
+    {
+      "id": 23,
+      "slug": "adult-relationship-intimacy-psychology-bonding-guide-hindi",
+      "title": "एडल्ट रिलेशनशिप और इंटिमेसी का विज्ञान: शुरुआती आकर्षण के बाद रिश्ते ठंडे क्यों पड़ते हैं और बॉन्डिंग कैसे मज़बूत रखें?",
+      "excerpt": "शुरुआती रोमांच के 1–2 साल बाद कई रिश्तों में दूरी और बोरियत क्यों आ जाती है? जानिए डोपामिन से ऑक्सीटोसिन का बदलाव, Gottman का 5:1 रेशियो और स्वस्थ इंटिमेसी के 5 व्यावहारिक सूत्र।",
+      "contentType": "article",
+      "categoryId": "perspectives",
+      "categoryName": "Perspectives",
+      "tags": [
+        "Relationship Psychology",
+        "Adult Life",
+        "Intimacy",
+        "Emotional Intelligence",
+        "Communication",
+        "Couples"
+      ],
+      "authorId": "editorial",
+      "authorName": "VicharMint Editorial Desk",
+      "publishedAt": "2026-12-24T10:51:00+05:30",
+      "readingTimeMinutes": 7,
+      "featuredImage": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Couple_holding_hands_(28619046534).jpg?width=1200",
+        "alt": "एक-दूसरे का हाथ थामे कपल की तस्वीर",
+        "caption": "लंबे और परिपक्व रिश्ते केवल शुरुआती आकर्षण से नहीं, बल्कि आपसी संवाद, भरोसे और भावनात्मक इंटिमेसी से टिकते हैं।"
+      }
+    },
     {
       "id": 22,
       "slug": "emergency-fund-50-30-20-budget-rule-india-salary-guide-hindi",
