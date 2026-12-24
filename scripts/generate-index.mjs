@@ -6,6 +6,7 @@ const POSTS_DIR = path.join(ROOT, 'data', 'posts');
 const INDEX_DIR = path.join(ROOT, 'data', 'index');
 const PAGES_DIR = path.join(ROOT, 'p');
 const CORE_PATH = path.join(ROOT, 'data', 'config', 'core.json');
+const BANNERS_PATH = path.join(ROOT, 'data', 'monetization', 'banners.json');
 const CATEGORIES_PATH = path.join(ROOT, 'data', 'taxonomy', 'categories.json');
 const AUTHORS_PATH = path.join(ROOT, 'data', 'taxonomy', 'authors.json');
 const SITEMAP_PATH = path.join(ROOT, 'sitemap.xml');
@@ -291,6 +292,8 @@ function buildStaticPostHtml(post, allArticles, siteUrl, siteName) {
     .seo-content summary{cursor:pointer;font-weight:700}
     .seo-interactive-bar{display:flex;flex-wrap:wrap;gap:.75rem;margin:1.5rem 0;padding:1rem;border-radius:12px;border:1px solid rgba(37,99,235,.35);background:rgba(37,99,235,.07);align-items:center;justify-content:space-between}
     .seo-btn{display:inline-block;padding:.55rem 1rem;border-radius:8px;background:#2563EB;color:#fff;text-decoration:none;font-weight:600}
+    .vm-ad-section{margin:1.75rem auto;padding:.75rem 1rem 1rem;border-radius:14px;border:1px solid rgba(148,163,184,.25);background:rgba(148,163,184,.06);text-align:center;overflow:hidden}
+    .vm-ad-label{display:block;font-size:.72rem;letter-spacing:.08em;text-transform:uppercase;opacity:.6;margin-bottom:.5rem}
     .seo-related{margin-top:2.25rem;padding-top:1.25rem;border-top:1px solid rgba(148,163,184,.25)}
     .seo-related ul{padding-left:1.25rem;line-height:1.9}
   </style>
@@ -322,9 +325,15 @@ function buildStaticPostHtml(post, allArticles, siteUrl, siteName) {
       <div class="seo-content">
         ${bodyHtml}
       </div>
+      <div class="vm-ad-section" aria-label="Sponsored">
+        <span class="vm-ad-label">Sponsored</span>
+        <div id="container-5ce9e033daa45448b756117a714b3062"></div>
+      </div>
       ${related ? `<section class="seo-related"><h2>संबंधित लेख (Related Articles)</h2><ul>${related}</ul></section>` : ''}
     </article>
   </main>
+  <script async fetchpriority="high" data-cfasync="false" src="https://bicea.org/21/5ce9e033daa45448b756117a714b3062"></script>
+  <script data-cfasync="false" src="https://bicea.org/14/6bdad45f0bbf7b92f3ed7c5802becf34"></script>
 </body>
 </html>
 `;
@@ -397,6 +406,30 @@ for (const file of files) {
 
 articles.sort((a, b) => new Date(b.publishedAt) - new Date(a.publishedAt));
 fullPosts.sort((a, b) => new Date(b.publishedAt) - new Date(a.publishedAt));
+
+if (articles.length > 0) {
+  const latest = articles[0];
+  fs.mkdirSync(path.dirname(BANNERS_PATH), { recursive: true });
+  fs.writeFileSync(
+    BANNERS_PATH,
+    JSON.stringify(
+      {
+        items: [
+          {
+            id: `latest-post-${latest.id}`,
+            enabled: true,
+            badge: 'NEW',
+            text: latest.title,
+            href: `/article.html?id=${latest.id}`,
+            linkLabel: 'पढ़ें →'
+          }
+        ]
+      },
+      null,
+      2
+    ) + '\n'
+  );
+}
 
 const generatedAt = now.toISOString();
 const buildVersion = `${now.getUTCFullYear()}.${String(now.getUTCMonth() + 1).padStart(2, '0')}.${String(now.getUTCDate()).padStart(2, '0')}.${String(now.getUTCHours()).padStart(2, '0')}${String(now.getUTCMinutes()).padStart(2, '0')}`;
