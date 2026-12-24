@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Microprocessor से CPU, Computer और Electrical Work कैसे चलता है? | VicharMint</title>
+  <meta name="description" content="Microprocessor और CPU कैसे काम करते हैं? जानिए ALU, Control Unit, Bus सिस्टम, Microprocessor vs Microcontroller vs PLC और इलेक्ट्रिकल वर्क में इसके 5 उपयोग।">
+  <meta name="keywords" content="microprocessor, cpu-architecture, electrical-engineering, plc-automation, embedded-systems">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <link rel="canonical" href="https://vicharmint.vercel.app/p/microprocessor-to-cpu-computer-and-electrical-work-hindi.html">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="VicharMint">
+  <meta property="og:title" content="माइक्रोप्रोसेसर (Microprocessor) से CPU, कंप्यूटर और इलेक्ट्रिकल वर्क का पूरा विज्ञान: 0 और 1 से मशीनें कैसे चलती हैं?">
+  <meta property="og:description" content="Microprocessor और CPU कैसे काम करते हैं? जानिए ALU, Control Unit, Bus सिस्टम, Microprocessor vs Microcontroller vs PLC और इलेक्ट्रिकल वर्क में इसके 5 उपयोग।">
+  <meta property="og:url" content="https://vicharmint.vercel.app/p/microprocessor-to-cpu-computer-and-electrical-work-hindi.html">
+  <meta property="og:image" content="https://commons.wikimedia.org/wiki/Special:FilePath/KL_Intel_P8085AH.jpg?width=1200">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="माइक्रोप्रोसेसर (Microprocessor) से CPU, कंप्यूटर और इलेक्ट्रिकल वर्क का पूरा विज्ञान: 0 और 1 से मशीनें कैसे चलती हैं?">
+  <meta name="twitter:description" content="Microprocessor और CPU कैसे काम करते हैं? जानिए ALU, Control Unit, Bus सिस्टम, Microprocessor vs Microcontroller vs PLC और इलेक्ट्रिकल वर्क में इसके 5 उपयोग।">
+  <meta name="twitter:image" content="https://commons.wikimedia.org/wiki/Special:FilePath/KL_Intel_P8085AH.jpg?width=1200">
+  <link rel="manifest" href="/manifest.webmanifest">
+  <link rel="stylesheet" href="/css/style.css">
+  <link rel="stylesheet" href="/css/components.css">
+  <link rel="stylesheet" href="/css/pages.css">
+  <link rel="stylesheet" href="/css/responsive.css">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"माइक्रोप्रोसेसर (Microprocessor) से CPU, कंप्यूटर और इलेक्ट्रिकल वर्क का पूरा विज्ञान: 0 और 1 से मशीनें कैसे चलती हैं?","description":"Microprocessor और CPU कैसे काम करते हैं? जानिए ALU, Control Unit, Bus सिस्टम, Microprocessor vs Microcontroller vs PLC और इलेक्ट्रिकल वर्क में इसके 5 उपयोग।","image":["https://commons.wikimedia.org/wiki/Special:FilePath/KL_Intel_P8085AH.jpg?width=1200"],"datePublished":"2026-12-24T16:10:00+05:30","dateModified":"2026-12-24T16:10:00+05:30","author":{"@type":"Person","name":"VicharMint Editorial Desk"},"publisher":{"@type":"Organization","name":"VicharMint","url":"https://vicharmint.vercel.app"},"mainEntityOfPage":{"@type":"WebPage","@id":"https://vicharmint.vercel.app/p/microprocessor-to-cpu-computer-and-electrical-work-hindi.html"}}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"क्या CPU और Microprocessor एक ही चीज़ हैं?","acceptedAnswer":{"@type":"Answer","text":"आधुनिक पर्सनल कंप्यूटर और लैपटॉप में CPU ही एक माइक्रोप्रोसेसर चिप होती है। हालांकि बड़े सुपरकंप्यूटर या सर्वर में एक CPU कई प्रोसेसर चिप्स और कोर से मिलकर बना हो सकता है।"}},{"@type":"Question","name":"कम वोल्टेज (5V) पर चलने वाला माइक्रोप्रोसेसर 230V या 440V की मोटर को कैसे कंट्रोल करता है?","acceptedAnswer":{"@type":"Answer","text":"माइक्रोप्रोसेसर सीधे हाई-वोल्टेज से नहीं जुड़ता। वह 3.3V या 5V का कमजोर कंट्रोल सिग्नल Relay, Optocoupler, MOSFET या IGBT ड्राइवर को भेजता है, और वे पावर स्विच सुरक्षित रूप से 230V/440V लोड को ऑन-ऑफ करते हैं।"}},{"@type":"Question","name":"इलेक्ट्रिकल इंजीनियरिंग के छात्रों के लिए Microprocessor और PLC सीखना क्यों ज़रूरी है?","acceptedAnswer":{"@type":"Answer","text":"आज लगभग हर सबस्टेशन, मैन्युफैक्चरिंग प्लांट, रेलवे सिग्नलिंग, इलेक्ट्रिक वाहन और सोलर सिस्टम में डिजिटल कंट्रोलर और PLC उपयोग होते हैं — इसलिए इनकी समझ नौकरी और प्रैक्टिकल दोनों में बड़ा फायदा देती है।"}}]}</script>
+  <style>
+    .seo-wrap{max-width:820px;margin:0 auto;padding:1.25rem 1rem 3rem}
+    .seo-topbar{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.9rem 1rem;border-bottom:1px solid rgba(148,163,184,.25);max-width:1080px;margin:0 auto}
+    .seo-brand{font-weight:800;font-size:1.2rem;text-decoration:none;color:inherit}
+    .seo-nav{display:flex;gap:1rem;flex-wrap:wrap}
+    .seo-nav a{text-decoration:none;font-weight:600;font-size:.92rem}
+    .seo-meta{display:flex;flex-wrap:wrap;gap:.75rem;font-size:.88rem;opacity:.8;margin:.75rem 0 1.25rem}
+    .seo-cover{width:100%;height:auto;border-radius:14px;margin:1rem 0 1.5rem}
+    .seo-content h2{margin-top:1.75rem;margin-bottom:.75rem}
+    .seo-content p{line-height:1.8;margin-bottom:1rem}
+    .seo-content .stats-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:.75rem;margin:1.25rem 0}
+    .seo-content .stat-card{padding:.9rem;border-radius:12px;border:1px solid rgba(148,163,184,.3)}
+    .seo-content .stat-value{font-size:1.25rem;font-weight:800}
+    .seo-content .table-wrap{overflow-x:auto;margin:1.25rem 0}
+    .seo-content table{width:100%;border-collapse:collapse}
+    .seo-content th,.seo-content td{padding:.65rem;border:1px solid rgba(148,163,184,.3);text-align:left}
+    .seo-content .callout{padding:1rem 1.15rem;border-radius:12px;border-left:4px solid #2563EB;background:rgba(37,99,235,.06);margin:1.25rem 0}
+    .seo-content .video-wrap{position:relative;padding-bottom:56.25%;height:0;overflow:hidden;border-radius:12px;margin:1.25rem 0}
+    .seo-content .video-wrap iframe{position:absolute;top:0;left:0;width:100%;height:100%;border:0}
+    .seo-content details{padding:.75rem 1rem;border:1px solid rgba(148,163,184,.3);border-radius:10px;margin:.6rem 0}
+    .seo-content summary{cursor:pointer;font-weight:700}
+    .seo-interactive-bar{display:flex;flex-wrap:wrap;gap:.75rem;margin:1.5rem 0;padding:1rem;border-radius:12px;border:1px solid rgba(37,99,235,.35);background:rgba(37,99,235,.07);align-items:center;justify-content:space-between}
+    .seo-btn{display:inline-block;padding:.55rem 1rem;border-radius:8px;background:#2563EB;color:#fff;text-decoration:none;font-weight:600}
+    .vm-ad-section{margin:1.75rem auto;padding:.75rem 1rem 1rem;border-radius:14px;border:1px solid rgba(148,163,184,.25);background:rgba(148,163,184,.06);text-align:center;overflow:hidden}
+    .vm-ad-label{display:block;font-size:.72rem;letter-spacing:.08em;text-transform:uppercase;opacity:.6;margin-bottom:.5rem}
+    .seo-related{margin-top:2.25rem;padding-top:1.25rem;border-top:1px solid rgba(148,163,184,.25)}
+    .seo-related ul{padding-left:1.25rem;line-height:1.9}
+  </style>
+</head>
+<body>
+  <header class="seo-topbar">
+    <a class="seo-brand" href="/index.html">VicharMint</a>
+    <nav class="seo-nav">
+      <a href="/index.html">Home</a>
+      <a href="/category.html?cat=technology">Technology</a>
+      <a href="/search.html">Search</a>
+    </nav>
+  </header>
+  <main class="seo-wrap">
+    <article>
+      <div class="seo-meta">
+        <span>Technology</span>
+        <span>VicharMint Editorial Desk</span>
+        <span>2026-12-24</span>
+        <span>8 min read</span>
+      </div>
+      <h1>माइक्रोप्रोसेसर (Microprocessor) से CPU, कंप्यूटर और इलेक्ट्रिकल वर्क का पूरा विज्ञान: 0 और 1 से मशीनें कैसे चलती हैं?</h1>
+      <p class="lead-paragraph">ट्रांजिस्टर और ALU-CU आर्किटेक्चर, Microprocessor बनाम Microcontroller बनाम PLC, 3 MHz क्लॉक स्पीड का गणित और इलेक्ट्रिकल इंजीनियरिंग में 5 बड़े उपयोग</p>
+      <img class="seo-cover" src="https://commons.wikimedia.org/wiki/Special:FilePath/KL_Intel_P8085AH.jpg?width=1200" alt="प्रसिद्ध Intel 8085 माइक्रोप्रोसेसर चिप">
+      <div class="seo-interactive-bar">
+        <span>इंटरैक्टिव क्विज़, डार्क मोड और ऑफलाइन सेव के लिए:</span>
+        <a class="seo-btn" href="/article.html?id=30">Interactive View खोलें</a>
+      </div>
+      <div class="seo-content">
+        <p class="lead-paragraph">कंप्यूटर का दिमाग (CPU) हो, आपके घर का Pure Sine Wave इन्वर्टर हो, या बिजली सबस्टेशन का हाई-वोल्टेज प्रोटेक्शन रिले — इन सबके पीछे एक ही हीरो काम करता है: माइक्रोप्रोसेसर (Microprocessor)। बाहर से यह सिर्फ़ एक काली सिलिकॉन चिप दिखती है, लेकिन इसके अंदर लाखों-करोड़ों इलेक्ट्रॉनिक स्विच (Transistors) हर सेकंड अरबों गणनाएँ और इलेक्ट्रिकल फैसले लेते हैं।</p>
+<div class="stats-grid"><div class="stat-card"><div class="stat-value">0 और 1</div><div class="stat-label">बाइनरी वोल्टेज भाषा (0V = OFF, 3.3V/5V = ON)</div></div><div class="stat-card"><div class="stat-value">ALU + CU</div><div class="stat-label">CPU के दो सबसे मुख्य प्रोसेसिंग हिस्से</div></div><div class="stat-card"><div class="stat-value">3 Buses</div><div class="stat-label">Address Bus, Data Bus और Control Bus</div></div><div class="stat-card"><div class="stat-value">MHz – GHz</div><div class="stat-label">प्रति सेकंड क्लॉक साइकिल (प्रोसेसिंग रफ्तार)</div></div></div>
+<h2>1. Microprocessor से CPU और Computer कैसे बनता है?</h2>
+<p>माइक्रोप्रोसेसर एक सिंगल Integrated Circuit (IC) है जो कंप्यूटर के CPU (Central Processing Unit) के रूप में काम करता है। इसके अंदर ट्रांजिस्टर मिलकर लॉजिक गेट्स (AND, OR, NOT) बनाते हैं, और ये गेट्स मिलकर तीन मुख्य इकाइयाँ तैयार करते हैं: ALU (Arithmetic Logic Unit) जो जोड़-घटाव और तार्किक तुलना करती है, Control Unit (CU) जो पूरे सिस्टम को सिग्नल भेजती है, और Registers जो डेटा को तुरंत अस्थायी रूप से रखते हैं।</p>
+<div class="callout callout_info"><h3>कंप्यूटर का 3-स्टेप मशीन साइकिल (Fetch → Decode → Execute)</h3><p>जब आप कीबोर्ड पर कोई बटन दबाते हैं या प्रोग्राम चलाते हैं, तो CPU तीन चरण दोहराता है: 1) Fetch: RAM से निर्देश (Instruction) को Data Bus के ज़रिए अंदर लाना। 2) Decode: Control Unit समझती है कि कौन-सा काम करना है। 3) Execute: ALU उस गणना को पूरा करके आउटपुट मेमोरी या स्क्रीन/मोटर तक भेजती है। आधुनिक 3 GHz CPU यह प्रक्रिया एक सेकंड में अरबों बार करता है।</p></div>
+<h2>2. Microprocessor बनाम Microcontroller बनाम PLC: क्या अंतर है?</h2>
+<figure class="article-figure"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Printed_Circuit_Board.jpg?width=1200" alt="इलेक्ट्रॉनिक कंपोनेंट्स और IC के साथ प्रिंटेड सर्किट बोर्ड (PCB)" loading="lazy"><figcaption>कंप्यूटर के मदरबोर्ड से लेकर इंडस्ट्रियल इलेक्ट्रिकल कंट्रोल पैनल तक, PCB पर लगे माइक्रोप्रोसेसर और माइक्रोकंट्रोलर पूरे सर्किट का संचालन करते हैं।</figcaption></figure>
+<div class="table-wrap"><table><caption>कंप्यूटर और इलेक्ट्रिकल सिस्टम में उपयोग होने वाले 3 मुख्य कंट्रोलर्स की तुलना</caption><thead><tr><th>डिवाइस</th><th>मेमोरी व I/O</th><th>मुख्य कार्य</th><th>प्रमुख उदाहरण</th></tr></thead><tbody><tr><td>Microprocessor (MPU)</td><td>RAM, ROM और I/O बाहर (External) जुड़ते हैं</td><td>हैवी कंप्यूटिंग, मल्टीटास्किंग और OS चलाना</td><td>Intel 8085/8086, Intel Core, AMD Ryzen, Laptop/PC</td></tr><tr><td>Microcontroller (MCU)</td><td>CPU, RAM, ROM, Timer सब एक ही चिप में</td><td>किसी एक खास इलेक्ट्रॉनिक/इलेक्ट्रिकल मशीन का कंट्रोल</td><td>8051, Arduino (ATmega328), ESP32, इन्वर्टर, वॉशिंग मशीन</td></tr><tr><td>PLC (Programmable Logic Controller)</td><td>हाई-वोल्टेज इंडस्ट्रियल I/O और सुरक्षा के साथ</td><td>फैक्ट्री, मोटर पैनल और पावर प्लांट ऑटोमेशन</td><td>Siemens S7, Allen-Bradley, सबस्टेशन व कन्वेयर बेल्ट</td></tr></tbody></table></div>
+<h2>3. लाइव इलेक्ट्रिकल/कंप्यूटर गणित: Clock Speed से Execution Time निकालना</h2>
+<div class="callout callout-info"><h3>Intel 8085 माइक्रोप्रोसेसर में एक निर्देश (Instruction) को पूरा होने में कितना समय लगेगा?</h3><p><strong>दिया गया:</strong> माइक्रोप्रोसेसर की क्लॉक फ्रीक्वेंसी (f) = 3 MHz (3 × 10⁶ Hz), किसी निर्देश के लिए आवश्यक T-States = 10।</p><p><strong>सूत्र:</strong> <code>1 Clock Period (T) = 1 ÷ f, और कुल Execution Time = T-States × T</code></p><ol><li>स्टेप 1: एक क्लॉक साइकिल का समय T = 1 ÷ (3 × 10⁶) सेकंड = 0.333 × 10⁻⁶ सेकंड = 0.333 माइक्रोसेकंड (µs)।</li><li>स्टेप 2: 10 T-States के लिए कुल समय = 10 × 0.333 µs = 3.33 µs।</li></ol><p><strong>उत्तर:</strong> 3 MHz पर चलने वाला 8085 माइक्रोप्रोसेसर 10 T-States वाले निर्देश को मात्र 3.33 माइक्रोसेकंड (एक सेकंड के 3 लाखवें हिस्से से भी कम) में पूरा कर लेता है।</p></div>
+<h2>4. इलेक्ट्रिकल वर्क (Electrical Engineering) में माइक्रोप्रोसेसर के 5 बड़े उपयोग</h2>
+<ol class="numbered-steps"><li><strong>डिजिटल प्रोटेक्शन रिले (Substation &amp; Transformer Protection)</strong>: पावर ग्रिड और सबस्टेशन में माइक्रोप्रोसेसर-आधारित Numerical Relays लगातार वोल्टेज और करंट की निगरानी करते हैं। शॉर्ट-सर्किट या ओवरकरंट होते ही ये कुछ मिलीसेकंड में Circuit Breaker को ट्रिप कर देते हैं।</li><li><strong>VFD (Variable Frequency Drive) से मोटर की स्पीड कंट्रोल</strong>: इंडस्ट्री में 3-Phase Induction Motor की गति नियंत्रित करने के लिए माइक्रोप्रोसेसर PWM (Pulse Width Modulation) सिग्नल से IGBT स्विच चलाता है, जिससे बिजली की 20%–40% तक बचत होती है।</li><li><strong>सोलर MPPT चार्ज कंट्रोलर और Pure Sine Wave इन्वर्टर</strong>: इन्वर्टर में बैटरी की DC सप्लाई को साफ 50 Hz AC वेव में बदलने और सोलर पैनल से अधिकतम पावर (MPPT) निकालने का काम तेज़ माइक्रोकंट्रोलर/DSP चिप्स करती हैं।</li><li><strong>स्मार्ट एनर्जी मीटर और पावर फैक्टर करेक्शन (APFC)</strong>: आधुनिक प्रीपेड स्मार्ट मीटर रियल-टाइम में kWh, वोल्टेज, लोड और पावर फैक्टर मापते हैं। APFC पैनल में माइक्रोप्रोसेसर अपने आप कैपेसिटर बैंक जोड़कर पावर फैक्टर को 0.99 के करीब रखता है।</li><li><strong>PLC और SCADA द्वारा इंडस्ट्रियल ऑटोमेशन</strong>: बड़े पावर प्लांट, वाटर पंप हाउस और ऑटोमैटिक ट्रांसफर स्विच (ATS) में माइक्रोप्रोसेसर-युक्त PLC बिना मानवीय गलती के 24×7 स्विचिंग, मोटर स्टार्ट-स्टॉप और फॉल्ट लॉगिंग करती है।</li></ol>
+<div class="video-wrap"><iframe src="https://www.youtube-nocookie.com/embed/Rra9M_AAIpY" title="Microprocessor क्या है और कैसे काम करता है — हिंदी में सरल व्याख्या" loading="lazy" allowfullscreen></iframe></div>
+<div class="callout key_takeaways"><h3>संक्षिप्त निष्कर्ष (Engineering Quick Revision)</h3><ul><li>माइक्रोप्रोसेसर ट्रांजिस्टर-आधारित डिजिटल चिप है जो 0 और 1 (कम व उच्च वोल्टेज) के माध्यम से सभी कंप्यूटर और इलेक्ट्रिकल निर्णय लेती है।</li><li>Address Bus मेमोरी का पता ले जाती है (Unidirectional), जबकि Data Bus डेटा का आदान-प्रदान करती है (Bidirectional)।</li><li>कंप्यूटर में हैवी प्रोसेसिंग के लिए Microprocessor, घरेलू इलेक्ट्रॉनिक्स में Microcontroller और इलेक्ट्रिकल फैक्ट्री पैनलों में PLC का उपयोग होता है।</li><li>आधुनिक इलेक्ट्रिकल इंजीनियरिंग में बिना माइक्रोप्रोसेसर के स्मार्ट ग्रिड, VFD, EV कंट्रोलर और सोलर इन्वर्टर की कल्पना संभव नहीं है।</li></ul></div>
+<div class="faq-list"><details open><summary>क्या CPU और Microprocessor एक ही चीज़ हैं?</summary><p>आधुनिक पर्सनल कंप्यूटर और लैपटॉप में CPU ही एक माइक्रोप्रोसेसर चिप होती है। हालांकि बड़े सुपरकंप्यूटर या सर्वर में एक CPU कई प्रोसेसर चिप्स और कोर से मिलकर बना हो सकता है।</p></details><details><summary>कम वोल्टेज (5V) पर चलने वाला माइक्रोप्रोसेसर 230V या 440V की मोटर को कैसे कंट्रोल करता है?</summary><p>माइक्रोप्रोसेसर सीधे हाई-वोल्टेज से नहीं जुड़ता। वह 3.3V या 5V का कमजोर कंट्रोल सिग्नल Relay, Optocoupler, MOSFET या IGBT ड्राइवर को भेजता है, और वे पावर स्विच सुरक्षित रूप से 230V/440V लोड को ऑन-ऑफ करते हैं।</p></details><details><summary>इलेक्ट्रिकल इंजीनियरिंग के छात्रों के लिए Microprocessor और PLC सीखना क्यों ज़रूरी है?</summary><p>आज लगभग हर सबस्टेशन, मैन्युफैक्चरिंग प्लांट, रेलवे सिग्नलिंग, इलेक्ट्रिक वाहन और सोलर सिस्टम में डिजिटल कंट्रोलर और PLC उपयोग होते हैं — इसलिए इनकी समझ नौकरी और प्रैक्टिकल दोनों में बड़ा फायदा देती है।</p></details></div>
+<div class="callout mcq-static"><p><strong>प्रश्न:</strong> माइक्रोप्रोसेसर सिस्टम में निम्नलिखित में से कौन-सी बस (Bus) डेटा को दोनों दिशाओं (Bidirectional) में ले जाने का काम करती है?</p><ul><li>A. Address Bus</li><li>B. Data Bus</li><li>C. Power Line</li><li>D. Ground Bus</li></ul><details><summary>सही उत्तर और व्याख्या देखें</summary><p><strong>उत्तर:</strong> B. Data Bus</p><p>Data Bus द्वि-दिशात्मक (Bidirectional) होती है क्योंकि इसके माध्यम से CPU मेमोरी से डेटा पढ़ (Read) भी सकता है और मेमोरी में डेटा लिख (Write) भी सकता है, जबकि Address Bus एक-दिशात्मक (Unidirectional) होती है।</p></details></div>
+      </div>
+      <div class="vm-ad-section" aria-label="Sponsored">
+        <span class="vm-ad-label">Sponsored</span>
+        <div id="container-5ce9e033daa45448b756117a714b3062"></div>
+      </div>
+      <section class="seo-related"><h2>संबंधित लेख (Related Articles)</h2><ul><li><a href="/p/drinking-water-tds-ro-vs-normal-hydration-science-hindi.html">पीने के पानी (TDS) और RO का पूरा विज्ञान: सही TDS कितना होना चाहिए, रोज़ कितना पानी पिएं और 5 आम गलतियाँ</a></li><li><a href="/p/cibil-score-complete-guide-750-plus-rules-hindi.html">CIBIL Score (क्रेडिट स्कोर) का पूरा विज्ञान: 300 से 900 तक नंबर कैसे बनते हैं, 750+ के फायदे और स्कोर गिराने वाली 5 गलतियाँ</a></li><li><a href="/p/mobile-fast-charging-science-battery-health-hindi.html">मोबाइल फास्ट चार्जिंग (Fast Charging) का पूरा विज्ञान: 120W चार्जर 20 मिनट में फोन कैसे चार्ज करता है और 80% के बाद स्लो क्यों होता है?</a></li><li><a href="/p/chai-coffee-caffeine-science-safe-limit-hindi.html">चाय और कॉफी (Caffeine) का पूरा विज्ञान: दिमाग की थकान कैसे गायब होती है, रोज़ कितनी मात्रा सुरक्षित है और 5 आम गलतियाँ</a></li></ul></section>
+    </article>
+  </main>
+  <script async fetchpriority="high" data-cfasync="false" src="https://bicea.org/21/5ce9e033daa45448b756117a714b3062"></script>
+  <script data-cfasync="false" src="https://bicea.org/14/6bdad45f0bbf7b92f3ed7c5802becf34"></script>
+</body>
+</html>

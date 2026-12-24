@@ -1,7 +1,38 @@
 {
-  "generatedAt": "2026-12-24T10:31:08.434Z",
-  "total": 29,
+  "generatedAt": "2026-12-24T10:39:30.831Z",
+  "total": 30,
   "articles": [
+    {
+      "id": 30,
+      "slug": "microprocessor-to-cpu-computer-and-electrical-work-hindi",
+      "status": "published",
+      "contentType": "explainer",
+      "title": "माइक्रोप्रोसेसर (Microprocessor) से CPU, कंप्यूटर और इलेक्ट्रिकल वर्क का पूरा विज्ञान: 0 और 1 से मशीनें कैसे चलती हैं?",
+      "subtitle": "ट्रांजिस्टर और ALU-CU आर्किटेक्चर, Microprocessor बनाम Microcontroller बनाम PLC, 3 MHz क्लॉक स्पीड का गणित और इलेक्ट्रिकल इंजीनियरिंग में 5 बड़े उपयोग",
+      "excerpt": "एक छोटी-सी सिलिकॉन चिप (Microprocessor) कंप्यूटर के CPU से लेकर बिजली सबस्टेशन के डिजिटल रिले, सोलर इन्वर्टर और मोटर ड्राइव (VFD) तक को कैसे कंट्रोल करती है? जानिए आसान हिंदी में पूरा इलेक्ट्रिकल और कंप्यूटर विज्ञान।",
+      "categoryId": "technology",
+      "categoryName": "Technology",
+      "subcategoryId": "",
+      "tags": [
+        "microprocessor",
+        "cpu-architecture",
+        "electrical-engineering",
+        "plc-automation",
+        "embedded-systems"
+      ],
+      "authorId": "editorial",
+      "authorName": "VicharMint Editorial Desk",
+      "featured": true,
+      "pinned": false,
+      "publishedAt": "2026-12-24T16:10:00+05:30",
+      "updatedAt": "2026-12-24T16:10:00+05:30",
+      "readingTimeMinutes": 8,
+      "featuredImage": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/KL_Intel_P8085AH.jpg?width=1200",
+        "alt": "प्रसिद्ध Intel 8085 माइक्रोप्रोसेसर चिप",
+        "caption": "Intel 8085 जैसे क्लासिक माइक्रोप्रोसेसर से लेकर आज के मल्टी-कोर CPU तक, सबका मूल सिद्धांत डिजिटल वोल्टेज (0 और 1) पर आधारित है।"
+      }
+    },
     {
       "id": 29,
       "slug": "drinking-water-tds-ro-vs-normal-hydration-science-hindi",
