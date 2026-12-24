@@ -1,7 +1,38 @@
 {
-  "generatedAt": "2026-12-24T10:21:39.953Z",
-  "total": 27,
+  "generatedAt": "2026-12-24T10:29:28.107Z",
+  "total": 28,
   "articles": [
+    {
+      "id": 28,
+      "slug": "cibil-score-complete-guide-750-plus-rules-hindi",
+      "status": "published",
+      "contentType": "explainer",
+      "title": "CIBIL Score (क्रेडिट स्कोर) का पूरा विज्ञान: 300 से 900 तक नंबर कैसे बनते हैं, 750+ के फायदे और स्कोर गिराने वाली 5 गलतियाँ",
+      "subtitle": "बैंक लोन देने से पहले आपकी कौन-सी 4 बातें देखते हैं, 30% Credit Utilization का लाइव कैलकुलेशन और कम स्कोर को फिर से ठीक करने का तरीका",
+      "excerpt": "क्या एक EMI लेट होने या बार-बार लोन चेक करने से आपका CIBIL Score गिर जाता है? जानिए 300–900 के इस 3-अंकों वाले नंबर का पूरा गणित, 750+ स्कोर से ब्याज में लाखों की बचत कैसे होती है और 5 आम गलतियाँ जिनसे बचना ज़रूरी है।",
+      "categoryId": "finance",
+      "categoryName": "Finance & Economy",
+      "subcategoryId": "",
+      "tags": [
+        "cibil-score",
+        "credit-score",
+        "personal-finance",
+        "banking-india",
+        "loan-guide"
+      ],
+      "authorId": "editorial",
+      "authorName": "VicharMint Editorial Desk",
+      "featured": true,
+      "pinned": false,
+      "publishedAt": "2026-12-24T16:00:00+05:30",
+      "updatedAt": "2026-12-24T16:00:00+05:30",
+      "readingTimeMinutes": 7,
+      "featuredImage": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Calculator-385506_1280.jpg?width=1200",
+        "alt": "फाइनेंशियल प्लानिंग और लोन कैलकुलेशन के लिए कैलकुलेटर",
+        "caption": "भारत में होम लोन, एजुकेशन लोन या क्रेडिट कार्ड के लिए आवेदन करते समय बैंक सबसे पहले आपका 3-अंकों का CIBIL Score चेक करते हैं।"
+      }
+    },
     {
       "id": 27,
       "slug": "mobile-fast-charging-science-battery-health-hindi",
