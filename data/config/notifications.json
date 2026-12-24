@@ -1,15 +1,21 @@
 {
   "enabled": true,
-  "oneSignalAppId": "",
-  "maxLatestPosts": 5,
-  "announcements": [
-    {
-      "id": "welcome-2026",
-      "badge": "NEW",
-      "title": "VicharMint Push Alerts चालू हो गए हैं!",
-      "body": "रोज़ की बड़ी खबरें, टेक गाइड और एग्जाम अपडेट सीधे अपने मोबाइल पर पाने के लिए ऊपर 'Enable Push Alerts' दबाएं।",
-      "url": "/",
-      "date": "2026-12-23T06:45:00+05:30"
-    }
-  ]
+  "provider": "onesignal",
+  "appId": "8454dcb5-16f4-451b-af5d-66dbb8b8e5ae",
+  "siteUrl": "https://vicharmint.vercel.app",
+  "serviceWorkerPath": "/OneSignalSDKWorker.js",
+  "autoPrompt": false,
+  "promptTitle": "VicharMint अपडेट्स पाएं",
+  "promptMessage": "हर नया आर्टिकल और बड़ी जानकारी सबसे पहले अपने फोन पर पाएं।",
+  "allowButtonText": "Allow",
+  "cancelButtonText": "Later",
+  "welcomeNotification": {
+    "enabled": true,
+    "title": "VicharMint",
+    "message": "जुड़ने के लिए धन्यवाद! अब हर नया आर्टिकल सबसे पहले आप तक पहुँचेगा।",
+    "url": "https://vicharmint.vercel.app"
+  },
+  "badges": {
+    "bellEnabled": true
+  }
 }
