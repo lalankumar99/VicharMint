@@ -1,7 +1,32 @@
 {
-  "generatedAt": "2026-12-24T10:29:28.107Z",
-  "total": 28,
+  "generatedAt": "2026-12-24T10:31:08.434Z",
+  "total": 29,
   "items": [
+    {
+      "id": 29,
+      "slug": "drinking-water-tds-ro-vs-normal-hydration-science-hindi",
+      "title": "पीने के पानी (TDS) और RO का पूरा विज्ञान: सही TDS कितना होना चाहिए, रोज़ कितना पानी पिएं और 5 आम गलतियाँ",
+      "excerpt": "क्या हर घर में RO लगवाना ज़रूरी है या बहुत कम TDS वाला पानी शरीर के ज़रूरी मिनरल्स छीन लेता है? जानिए पानी के TDS का पूरा विज्ञान, सही प्यूरीफायर चुनने का तरीका और रोज़ पानी पीने की सही मात्रा।",
+      "contentType": "explainer",
+      "categoryId": "science",
+      "categoryName": "Science & Engineering",
+      "tags": [
+        "water-tds",
+        "ro-water-science",
+        "hydration-guide",
+        "health-science",
+        "bis-standards"
+      ],
+      "authorId": "editorial",
+      "authorName": "VicharMint Editorial Desk",
+      "publishedAt": "2026-12-24T16:05:00+05:30",
+      "readingTimeMinutes": 7,
+      "featuredImage": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Glass_of_water_(8467149239).jpg?width=1200",
+        "alt": "साफ पीने के पानी से भरा काँच का गिलास",
+        "caption": "साफ दिखने वाला पानी हमेशा मिनरल-संतुलित हो यह ज़रूरी नहीं — पानी की असली गुणवत्ता उसके TDS, pH और बैक्टीरिया-मुक्ति से तय होती है।"
+      }
+    },
     {
       "id": 28,
       "slug": "cibil-score-complete-guide-750-plus-rules-hindi",
