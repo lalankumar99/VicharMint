@@ -1,4 +1,4 @@
-const CACHE_VERSION = 'v2026.12.24.0519';
+const CACHE_VERSION = 'v2026.12.24.0520';
 const SHELL_CACHE = `vicharmint-shell-${CACHE_VERSION}`;
 const DATA_CACHE = `vicharmint-data-${CACHE_VERSION}`;
 const MEDIA_CACHE = `vicharmint-media-${CACHE_VERSION}`;

@@ -1,7 +1,33 @@
 {
-  "generatedAt": "2026-12-24T05:19:08.654Z",
-  "total": 21,
+  "generatedAt": "2026-12-24T05:20:34.075Z",
+  "total": 22,
   "items": [
+    {
+      "id": 22,
+      "slug": "emergency-fund-50-30-20-budget-rule-india-salary-guide-hindi",
+      "title": "Emergency Fund और 50-30-20 बजट नियम: ₹25,000 सैलरी में भी कैसे बनाएं अपना सुरक्षा कवच?",
+      "excerpt": "अचानक मेडिकल खर्च या नौकरी छूटने पर कर्ज से बचने का एकमात्र तरीका है Emergency Fund। जानिए 50-30-20 बजट फॉर्मूला, Liquid Fund बनाम FD की तुलना और ₹25,000 सैलरी का पूरा गणित।",
+      "contentType": "guide",
+      "categoryId": "finance",
+      "categoryName": "Finance & Economy",
+      "tags": [
+        "Emergency Fund",
+        "50-30-20 Rule",
+        "Personal Finance",
+        "Budgeting",
+        "Liquid Fund",
+        "Savings"
+      ],
+      "authorId": "editorial",
+      "authorName": "VicharMint Editorial Desk",
+      "publishedAt": "2026-12-24T10:50:00+05:30",
+      "readingTimeMinutes": 7,
+      "featuredImage": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Piggy-bank-968302.jpg?width=1200",
+        "alt": "बचत और इमरजेंसी फंड का प्रतीक पिगी बैंक",
+        "caption": "निवेश की पहली सीढ़ी शेयर बाज़ार नहीं, बल्कि एक मज़बूत और सुरक्षित इमरजेंसी फंड होता है।"
+      }
+    },
     {
       "id": 21,
       "slug": "digital-overload-dopamine-detox-reels-attention-span-hindi",
