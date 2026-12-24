@@ -1,7 +1,38 @@
 {
-  "generatedAt": "2026-12-24T09:06:57.632Z",
-  "total": 26,
+  "generatedAt": "2026-12-24T10:21:39.953Z",
+  "total": 27,
   "articles": [
+    {
+      "id": 27,
+      "slug": "mobile-fast-charging-science-battery-health-hindi",
+      "status": "published",
+      "contentType": "explainer",
+      "title": "मोबाइल फास्ट चार्जिंग (Fast Charging) का पूरा विज्ञान: 120W चार्जर 20 मिनट में फोन कैसे चार्ज करता है और 80% के बाद स्लो क्यों होता है?",
+      "subtitle": "Watts = Volts × Amps का असली गणित, Dual-Cell बैटरी तकनीक, CC-CV चार्जिंग कर्व और फोन की बैटरी लाइफ बढ़ाने के 5 वैज्ञानिक नियम",
+      "excerpt": "क्या 67W या 120W फास्ट चार्जर से फोन की बैटरी जल्दी खराब होती है? जानिए फास्ट चार्जिंग के पीछे का इलेक्ट्रिकल विज्ञान, 80% के बाद स्पीड कम होने का कारण और बैटरी को 3–4 साल तक स्वस्थ रखने के तरीके।",
+      "categoryId": "technology",
+      "categoryName": "Technology",
+      "subcategoryId": "",
+      "tags": [
+        "fast-charging",
+        "smartphone-battery",
+        "usb-pd",
+        "electrical-science",
+        "tech-explainer"
+      ],
+      "authorId": "editorial",
+      "authorName": "VicharMint Editorial Desk",
+      "featured": true,
+      "pinned": false,
+      "publishedAt": "2026-12-24T15:52:00+05:30",
+      "updatedAt": "2026-12-24T15:52:00+05:30",
+      "readingTimeMinutes": 7,
+      "featuredImage": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/USB-C_cable_connected_to_a_powerbank.jpg?width=1200",
+        "alt": "पावर बैंक और मोबाइल चार्जिंग के लिए जुड़ा USB-C केबल",
+        "caption": "आधुनिक USB-C और स्मार्ट चार्जिंग चिप्स की बदौलत आज स्मार्टफोन कुछ ही मिनटों में सुरक्षित तरीके से चार्ज हो जाते हैं।"
+      }
+    },
     {
       "id": 26,
       "slug": "chai-coffee-caffeine-science-safe-limit-hindi",

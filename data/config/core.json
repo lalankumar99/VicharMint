@@ -3,7 +3,7 @@
   "tagline": "Fresh Ideas, Minted Clearly",
   "description": "VicharMint is a premium JSON-driven digital magazine delivering sharp journalism, technology explainers, personal finance, and interactive educational guides.",
   "siteUrl": "https://vicharmint.vercel.app",
-  "buildVersion": "2026.12.24.0906",
+  "buildVersion": "2026.12.24.1021",
   "schemaVersion": "1.0.0",
   "defaultLanguage": "hi",
   "contactEmail": "editorial@vicharmint.com"
