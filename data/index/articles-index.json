@@ -1,7 +1,39 @@
 {
-  "generatedAt": "2026-12-24T05:17:52.569Z",
-  "total": 20,
+  "generatedAt": "2026-12-24T05:19:08.654Z",
+  "total": 21,
   "articles": [
+    {
+      "id": 21,
+      "slug": "digital-overload-dopamine-detox-reels-attention-span-hindi",
+      "status": "published",
+      "contentType": "article",
+      "title": "Digital Overload और Dopamine Detox: क्या 60-सेकंड की रील्स हमारा फोकस खत्म कर रही हैं?",
+      "subtitle": "क्यों 10 मिनट किताब पढ़ने में बोरियत होती है लेकिन 2 घंटे स्क्रॉलिंग का पता भी नहीं चलता — जानिए डोपामिन का विज्ञान और 7-दिन का रीसेट प्लान।",
+      "excerpt": "शॉर्ट वीडियो और अनंत स्क्रॉलिंग दिमाग के रिवॉर्ड सिस्टम को कैसे हाईजैक करते हैं? जानें Cheap बनाम Earned Dopamine का अंतर, सालाना समय का गणित और फोकस वापस पाने का 7-दिन का रोडमैप।",
+      "categoryId": "perspectives",
+      "categoryName": "Perspectives",
+      "subcategoryId": "",
+      "tags": [
+        "Dopamine Detox",
+        "Digital Wellbeing",
+        "Attention Span",
+        "Productivity",
+        "Psychology",
+        "Focus"
+      ],
+      "authorId": "editorial",
+      "authorName": "VicharMint Editorial Desk",
+      "featured": true,
+      "pinned": false,
+      "publishedAt": "2026-12-24T10:48:00+05:30",
+      "updatedAt": "2026-12-24T10:48:00+05:30",
+      "readingTimeMinutes": 7,
+      "featuredImage": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Person_looking_at_smartphone_in_the_dark_(2).jpg?width=1200",
+        "alt": "अंधेरे कमरे में स्मार्टफोन की स्क्रीन देखते व्यक्ति की तस्वीर",
+        "caption": "देर रात तक अनंत स्क्रॉलिंग दिमाग के फोकस और नींद दोनों को चुपचाप प्रभावित करती है। (Credit: Japanexperterna.se, CC BY-SA 2.0)"
+      }
+    },
     {
       "id": 20,
       "slug": "sleep-science-memory-90-minute-cycle-students-guide-hindi",
