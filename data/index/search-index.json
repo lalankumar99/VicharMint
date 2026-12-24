@@ -1,7 +1,33 @@
 {
-  "generatedAt": "2026-12-24T05:21:30.746Z",
-  "total": 23,
+  "generatedAt": "2026-12-24T05:24:17.458Z",
+  "total": 24,
   "items": [
+    {
+      "id": 24,
+      "slug": "real-life-human-biology-fertilization-xy-chromosome-twins-hindi",
+      "title": "एक नई ज़िंदगी कैसे बनती है? निषेचन (Fertilization), X-Y क्रोमोसोम, जुड़वाँ बच्चे और प्रेग्नेंसी किट का आसान विज्ञान",
+      "excerpt": "हर इंसान की ज़िंदगी से जुड़ा यह विज्ञान स्कूलों तक सीमित रह जाता है। आसान हिंदी में समझिए ओव्यूलेशन, निषेचन, X बनाम Y क्रोमोसोम का सच, जुड़वाँ बच्चों का विज्ञान और hCG प्रेग्नेंसी टेस्ट।",
+      "contentType": "guide",
+      "categoryId": "science",
+      "categoryName": "Science & Engineering",
+      "tags": [
+        "Human Biology",
+        "Fertilization",
+        "Genetics",
+        "Pregnancy Science",
+        "Science in Hindi",
+        "Myths vs Facts"
+      ],
+      "authorId": "editorial",
+      "authorName": "VicharMint Editorial Desk",
+      "publishedAt": "2026-12-24T10:53:00+05:30",
+      "readingTimeMinutes": 7,
+      "featuredImage": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/2901_Sperm_Fertilization.jpg?width=1200",
+        "alt": "निषेचन (Fertilization) की वैज्ञानिक तस्वीर — शुक्राणु और अंडाणु का मिलन",
+        "caption": "करोड़ों कोशिकाओं की दौड़ में केवल एक ही शुक्राणु (Sperm) अंडे (Ovum) से मिलकर नई ज़िंदगी की शुरुआत करता है। (Credit: OpenStax, CC BY 3.0)"
+      }
+    },
     {
       "id": 23,
       "slug": "adult-relationship-intimacy-psychology-bonding-guide-hindi",
