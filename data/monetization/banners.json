@@ -1,12 +1,12 @@
 {
   "items": [
     {
-      "id": "launch-banner",
-      "enabled": false,
+      "id": "latest-post-banner",
+      "enabled": true,
       "badge": "NEW",
-      "text": "Welcome to VicharMint — Fresh Ideas, Minted Clearly.",
-      "href": "/article.html?id=1",
-      "linkLabel": "Read our launch edition"
+      "text": "कंडोम (Condom) का पूरा विज्ञान और सेफ्टी गाइड: मटेरियल, 98% बनाम 87% सुरक्षा और 5 आम गलतियाँ",
+      "href": "/article.html?id=25",
+      "linkLabel": "अभी पढ़ें →"
     }
   ]
 }
