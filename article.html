@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en" data-theme="light">
+<html lang="hi" data-theme="light">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
@@ -7,30 +7,26 @@
   <meta name="description" content="Read in-depth stories, explainers, and interactive guides on VicharMint." />
   <meta name="robots" content="index, follow" />
   <meta name="theme-color" content="#0B192C" />
-  <link rel="canonical" href="https://vicharmint.com/article.html" />
+  <link rel="canonical" href="https://vicharmint.vercel.app/article.html" />
 
-  <!-- Open Graph & Social (Updated dynamically per article) -->
   <meta property="og:type" content="article" />
   <meta property="og:site_name" content="VicharMint" />
   <meta property="og:title" content="VicharMint Article" />
   <meta property="og:description" content="Fresh ideas, sharp editorial journalism, and interactive knowledge on VicharMint." />
-  <meta property="og:image" content="https://vicharmint.com/assets/images/brand/og-default.png" />
+  <meta property="og:image" content="https://vicharmint.vercel.app/assets/images/brand/og-default.png" />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="VicharMint Article" />
   <meta name="twitter:description" content="Fresh ideas, sharp editorial journalism, and interactive knowledge on VicharMint." />
-  <meta name="twitter:image" content="https://vicharmint.com/assets/images/brand/og-default.png" />
+  <meta name="twitter:image" content="https://vicharmint.vercel.app/assets/images/brand/og-default.png" />
 
-  <!-- Icons & PWA -->
   <link rel="icon" href="/assets/icons/favicon.ico" />
   <link rel="apple-touch-icon" href="/assets/icons/apple-touch-icon.png" />
   <link rel="manifest" href="/manifest.webmanifest" />
 
-  <!-- Editorial Typography -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Newsreader:ital,opsz,wght@0,6..72,500;0,6..72,600;0,6..72,700;1,6..72,500&display=swap" rel="stylesheet" />
 
-  <!-- Core 4 Stylesheets -->
   <link rel="stylesheet" href="/css/style.css" />
   <link rel="stylesheet" href="/css/components.css" />
   <link rel="stylesheet" href="/css/pages.css" />
@@ -39,12 +35,10 @@
 <body data-page="article">
   <a class="skip-link" href="#main-content">Skip to article content</a>
 
-  <!-- Reading Progress Bar -->
   <div class="reading-progress-track" aria-hidden="true">
     <div id="reading-progress-bar" class="reading-progress-bar"></div>
   </div>
 
-  <!-- Editorial Masthead Header -->
   <header class="site-header" id="site-header" role="banner">
     <div class="container header-inner">
       <div class="header-left">
@@ -107,7 +101,6 @@
     </div>
   </header>
 
-  <!-- Slide-Over Mobile Drawer -->
   <aside class="mobile-drawer" id="mobile-drawer" aria-label="Mobile Navigation" hidden>
     <div class="drawer-backdrop" data-close-drawer></div>
     <div class="drawer-panel">
@@ -121,13 +114,10 @@
     </div>
   </aside>
 
-  <!-- Main Article Reader -->
   <main id="main-content" class="article-main" role="main">
     <div class="container">
-      <!-- Breadcrumbs -->
       <nav id="article-breadcrumbs" class="breadcrumbs" aria-label="Breadcrumb"></nav>
 
-      <!-- Article Header & Meta -->
       <header id="article-header" class="article-header">
         <div class="skeleton-article-header" aria-hidden="true">
           <div class="skeleton-line short"></div>
@@ -136,41 +126,31 @@
         </div>
       </header>
 
-      <!-- Optional Series / Update / Sponsored Notices -->
       <div id="article-notices" class="article-notices" hidden></div>
 
-      <!-- Featured Cover Image -->
       <figure id="article-featured-media" class="article-featured-media" hidden></figure>
 
-      <!-- Editorial Reading Grid (Content + Sticky Sidebar) -->
       <div class="article-layout-grid" id="article-layout-grid">
         <article class="article-body-column" id="article-container">
-          <!-- Mobile Collapsible TOC -->
           <details id="mobile-toc-wrap" class="mobile-toc-wrap" hidden>
             <summary class="mobile-toc-summary">Table of Contents</summary>
             <nav id="mobile-toc-nav" class="toc-nav" aria-label="Article Table of Contents"></nav>
           </details>
 
-          <!-- Universal Content Blocks Container -->
           <div id="article-blocks" class="article-blocks" aria-live="polite"></div>
 
-          <!-- Footnotes, Bibliography & Downloadable Resources -->
           <section id="article-footnotes" class="article-appendix" aria-label="Footnotes" hidden></section>
           <section id="article-bibliography" class="article-appendix" aria-label="References and Bibliography" hidden></section>
           <section id="article-resources" class="article-appendix" aria-label="Downloadable Resources" hidden></section>
 
-          <!-- Tags & Share Footer -->
           <div id="article-tags" class="article-tags-bar" hidden></div>
           <div id="article-share-bar" class="article-share-bar" hidden></div>
 
-          <!-- Author Bio Card -->
           <section id="article-author-bio" class="author-bio-card" aria-label="About the Author" hidden></section>
 
-          <!-- Previous / Next & Series Navigation -->
           <nav id="article-prev-next" class="prev-next-nav" aria-label="Adjacent Articles" hidden></nav>
         </article>
 
-        <!-- Sticky Desktop Sidebar -->
         <aside id="article-sidebar" class="article-sidebar" aria-label="Article Navigation and Sidebar">
           <div id="article-toc-card" class="sidebar-card toc-card" hidden>
             <h2 class="sidebar-card-title">On This Page</h2>
@@ -180,12 +160,10 @@
         </aside>
       </div>
 
-      <!-- Related Articles -->
       <section id="article-related" class="related-articles-section" aria-label="Related Articles" hidden></section>
     </div>
   </main>
 
-  <!-- Editorial Footer -->
   <footer class="site-footer" id="site-footer" role="contentinfo">
     <div class="container footer-grid" id="footer-grid"></div>
     <div class="container footer-bottom" id="footer-bottom">
@@ -193,7 +171,6 @@
     </div>
   </footer>
 
-  <!-- Accessible Image Lightbox Modal -->
   <div id="media-lightbox" class="lightbox-modal" role="dialog" aria-modal="true" aria-label="Image Preview" hidden>
     <div class="lightbox-backdrop" data-close-lightbox></div>
     <div class="lightbox-content">
@@ -203,7 +180,6 @@
     </div>
   </div>
 
-  <!-- App-Like Mobile Bottom Navigation -->
   <nav class="mobile-bottom-nav" id="mobile-bottom-nav" aria-label="Quick Mobile Navigation">
     <a href="/index.html" class="bottom-nav-item">
       <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
@@ -235,7 +211,6 @@
     </button>
   </nav>
 
-  <!-- Toast & PWA Update Region -->
   <div id="toast-region" class="toast-region" role="status" aria-live="polite"></div>
 
   <noscript>
@@ -244,7 +219,6 @@
     </div>
   </noscript>
 
-  <!-- Core 2 JavaScript Engines -->
   <script src="/js/data-loader.js" defer></script>
   <script src="/js/app.js" defer></script>
 </body>
