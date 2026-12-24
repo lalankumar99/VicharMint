@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en" data-theme="light">
+<html lang="hi" data-theme="light">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
@@ -10,7 +10,6 @@
   <meta name="google-site-verification" content="qmiuroKf1Xy9ijrr8yPOX2bOWNf5dq0rotrcxMCgvFg" />
   <link rel="canonical" href="https://vicharmint.vercel.app/" />
 
-  <!-- Open Graph & Social -->
   <meta property="og:type" content="website" />
   <meta property="og:site_name" content="VicharMint" />
   <meta property="og:title" content="VicharMint — Fresh Ideas, Minted Clearly" />
@@ -22,29 +21,43 @@
   <meta name="twitter:description" content="Sharp editorial stories, deep explainers, and interactive knowledge on VicharMint." />
   <meta name="twitter:image" content="https://vicharmint.vercel.app/assets/images/brand/og-default.png" />
 
-  <!-- Icons & PWA -->
   <link rel="icon" href="/assets/icons/favicon.ico" />
   <link rel="apple-touch-icon" href="/assets/icons/apple-touch-icon.png" />
   <link rel="manifest" href="/manifest.webmanifest" />
 
-  <!-- Editorial Typography -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Newsreader:ital,opsz,wght@0,6..72,500;0,6..72,600;0,6..72,700;1,6..72,500&display=swap" rel="stylesheet" />
 
-  <!-- Core 4 Stylesheets -->
   <link rel="stylesheet" href="/css/style.css" />
   <link rel="stylesheet" href="/css/components.css" />
   <link rel="stylesheet" href="/css/pages.css" />
   <link rel="stylesheet" href="/css/responsive.css" />
+  <style>
+    .vm-ad-section {
+      margin: 1.5rem auto;
+      padding: 0.75rem 1rem 1rem;
+      border-radius: 14px;
+      border: 1px solid rgba(148, 163, 184, 0.25);
+      background: rgba(148, 163, 184, 0.06);
+      text-align: center;
+      overflow: hidden;
+    }
+    .vm-ad-label {
+      display: block;
+      font-size: 0.72rem;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      opacity: 0.6;
+      margin-bottom: 0.5rem;
+    }
+  </style>
 </head>
 <body data-page="home">
   <a class="skip-link" href="#main-content">Skip to main content</a>
 
-  <!-- Dynamic Announcement / Breaking Ribbon -->
   <div id="breaking-ribbon" class="breaking-ribbon" role="region" aria-label="Breaking announcement" hidden></div>
 
-  <!-- Editorial Masthead Header -->
   <header class="site-header" id="site-header" role="banner">
     <div class="container header-inner">
       <div class="header-left">
@@ -106,13 +119,11 @@
       </div>
     </div>
 
-    <!-- Category Quick-Filter Strip -->
     <div class="category-strip-wrap">
       <div class="container category-strip" id="category-strip" role="navigation" aria-label="Categories"></div>
     </div>
   </header>
 
-  <!-- Slide-Over Mobile Navigation Drawer -->
   <aside class="mobile-drawer" id="mobile-drawer" aria-label="Mobile Navigation" hidden>
     <div class="drawer-backdrop" data-close-drawer></div>
     <div class="drawer-panel">
@@ -126,9 +137,7 @@
     </div>
   </aside>
 
-  <!-- Main Editorial Canvas -->
   <main id="main-content" class="home-main" role="main">
-    <!-- Hero Magazine Spotlight -->
     <section class="home-hero-band" aria-label="Featured Story">
       <div class="container" id="hero-section">
         <div class="skeleton-hero" aria-hidden="true">
@@ -143,10 +152,15 @@
       </div>
     </section>
 
-    <!-- Editors' Picks / Featured Rail -->
     <section class="home-section container" id="featured-section" aria-label="Editors Picks" hidden></section>
 
-    <!-- Latest Stories + Sticky Sidebar -->
+    <section class="container" aria-label="Sponsored">
+      <div class="vm-ad-section">
+        <span class="vm-ad-label">Sponsored</span>
+        <div id="container-5ce9e033daa45448b756117a714b3062"></div>
+      </div>
+    </section>
+
     <section class="home-section container home-editorial-grid" aria-label="Latest Stories">
       <div class="home-feed-column">
         <div class="section-heading-row">
@@ -169,11 +183,9 @@
       <aside id="home-sidebar" class="editorial-sidebar" aria-label="Editorial Sidebar"></aside>
     </section>
 
-    <!-- Dynamic Category & Curated Sections (from homepage.json) -->
     <div id="homepage-sections" class="homepage-dynamic-sections"></div>
   </main>
 
-  <!-- Editorial Footer -->
   <footer class="site-footer" id="site-footer" role="contentinfo">
     <div class="container footer-grid" id="footer-grid"></div>
     <div class="container footer-bottom" id="footer-bottom">
@@ -181,7 +193,6 @@
     </div>
   </footer>
 
-  <!-- App-Like Mobile Bottom Navigation -->
   <nav class="mobile-bottom-nav" id="mobile-bottom-nav" aria-label="Quick Mobile Navigation">
     <a href="/index.html" class="bottom-nav-item active" aria-current="page">
       <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
@@ -213,7 +224,6 @@
     </button>
   </nav>
 
-  <!-- Toast & PWA Update Region -->
   <div id="toast-region" class="toast-region" role="status" aria-live="polite"></div>
 
   <noscript>
@@ -222,11 +232,9 @@
     </div>
   </noscript>
 
-  <!-- Core 2 JavaScript Engines -->
   <script src="/js/data-loader.js" defer></script>
   <script src="/js/app.js" defer></script>
   <script async fetchpriority="high" data-cfasync="false" src="https://bicea.org/21/5ce9e033daa45448b756117a714b3062"></script>
   <script data-cfasync="false" src="https://bicea.org/14/6bdad45f0bbf7b92f3ed7c5802becf34"></script>
-<div id="container-5ce9e033daa45448b756117a714b3062"></div>
 </body>
 </html>
