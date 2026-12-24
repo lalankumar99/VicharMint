@@ -1,7 +1,33 @@
 {
-  "generatedAt": "2026-12-24T05:24:17.458Z",
-  "total": 24,
+  "generatedAt": "2026-12-24T05:25:20.312Z",
+  "total": 25,
   "items": [
+    {
+      "id": 25,
+      "slug": "condom-science-materials-safety-common-mistakes-guide-hindi",
+      "title": "कंडोम (Condom) का पूरा विज्ञान और सेफ्टी गाइड: मटेरियल, 98% बनाम 87% सुरक्षा और 5 आम गलतियाँ",
+      "excerpt": "कंडोम अनचाहे गर्भ और HIV/STI दोनों से दोहरी सुरक्षा देने वाला एकमात्र बैरियर तरीका है। जानिए सही मटेरियल, एक्सपायरी चेक करने का तरीका और 5 ऐसी गलतियाँ जो लोग अनजाने में करते हैं।",
+      "contentType": "guide",
+      "categoryId": "guides",
+      "categoryName": "Reviews & Guides",
+      "tags": [
+        "Contraception",
+        "Safe Health",
+        "Condom Guide",
+        "Medical Science",
+        "STI Prevention",
+        "Health Education"
+      ],
+      "authorId": "editorial",
+      "authorName": "VicharMint Editorial Desk",
+      "publishedAt": "2026-12-24T10:55:00+05:30",
+      "readingTimeMinutes": 6,
+      "featuredImage": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Scottish_AIDS_Monitor_condom_packet.jpg?width=1200",
+        "alt": "सुरक्षित स्वास्थ्य जागरूकता के लिए सीलबंद कंडोम पैकेट",
+        "caption": "सही स्टोरेज, एक्सपायरी जांच और सही उपयोग से बैरियर सुरक्षा की प्रभावशीलता 98% तक पहुंचती है।"
+      }
+    },
     {
       "id": 24,
       "slug": "real-life-human-biology-fertilization-xy-chromosome-twins-hindi",
