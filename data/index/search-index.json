@@ -1,7 +1,33 @@
 {
-  "generatedAt": "2026-12-23T08:57:52.629Z",
-  "total": 19,
+  "generatedAt": "2026-12-24T05:17:52.569Z",
+  "total": 20,
   "items": [
+    {
+      "id": 20,
+      "slug": "sleep-science-memory-90-minute-cycle-students-guide-hindi",
+      "title": "नींद और दिमाग का विज्ञान (Sleep Science): 7 घंटे की नींद कैसे बढ़ाती है याददाश्त, फोकस और परीक्षा में नंबर?",
+      "excerpt": "दिमाग सोते समय बंद नहीं होता, बल्कि दिन भर पढ़े गए नोट्स को लॉन्ग-टर्म मेमोरी में सेव करता है। जानिए Sleep Hypnogram, 90-मिनट स्लीप साइकिल कैलकुलेशन और बेहतर नींद का वैज्ञानिक फॉर्मूला।",
+      "contentType": "guide",
+      "categoryId": "education",
+      "categoryName": "Education & Careers",
+      "tags": [
+        "Sleep Science",
+        "Memory",
+        "Study Tips",
+        "Neuroscience",
+        "Circadian Rhythm",
+        "Students"
+      ],
+      "authorId": "editorial",
+      "authorName": "VicharMint Editorial Desk",
+      "publishedAt": "2026-12-24T10:45:00+05:30",
+      "readingTimeMinutes": 7,
+      "featuredImage": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Alarm_Clock.jpg?width=1200",
+        "alt": "अलार्म घड़ी — नींद और समय संतुलन का प्रतीक",
+        "caption": "सही समय पर सोना और पूरा स्लीप साइकिल कंप्लीट करना दिमाग की याददाश्त को कई गुना मजबूत बनाता है।"
+      }
+    },
     {
       "id": 19,
       "slug": "womens-vaginal-health-ph-balance-hygiene-medical-guide-hindi",
