@@ -1,7 +1,39 @@
 {
-  "generatedAt": "2026-12-25T06:02:47.419Z",
-  "total": 34,
+  "generatedAt": "2026-12-25T06:04:15.819Z",
+  "total": 35,
   "articles": [
+    {
+      "id": 35,
+      "slug": "garbh-dharan-pregnancy-kaise-hota-hai-hindi",
+      "status": "published",
+      "contentType": "explainer",
+      "title": "गर्भ कैसे ठहरता है: वीर्य, शुक्राणु और बच्चेदानी की पूरी जानकारी",
+      "subtitle": "देहाती और आम बोलचाल की हिंदी में गर्भधारण की प्रक्रिया, लक्षण और जरूरी बातें समझिए",
+      "excerpt": "सेक्स के बाद गर्भ कैसे ठहरता है, शुक्राणु और अंडाणु कैसे मिलते हैं, बच्चेदानी में क्या होता है और शुरुआती लक्षण क्या होते हैं — सब आसान हिंदी में।",
+      "categoryId": "health",
+      "categoryName": "health",
+      "subcategoryId": "",
+      "tags": [
+        "sexual-health",
+        "pregnancy",
+        "reproduction",
+        "women-health",
+        "health-education",
+        "hindi-health"
+      ],
+      "authorId": "editorial",
+      "authorName": "VicharMint Editorial Desk",
+      "featured": true,
+      "pinned": false,
+      "publishedAt": "2026-12-25T11:35:00+05:30",
+      "updatedAt": "2026-12-25T11:35:00+05:30",
+      "readingTimeMinutes": 8,
+      "featuredImage": {
+        "src": "https://ic-vt-nss.xhcdn.com/a/MDhlNTQwNDgzZDhjM2JiNGJjYmJmZmQxZGVhMWU2MDE/s(w:2560,h:1440),webp/028/339/469/v2/2560x1440.208.webp",
+        "alt": "गर्भधारण की प्रक्रिया का शैक्षिक चित्र",
+        "caption": "शुक्राणु और अंडाणु के मिलन से गर्भ की शुरुआत।"
+      }
+    },
     {
       "id": 34,
       "slug": "choda-chodi-sex-youn-sambandh-hindi",
