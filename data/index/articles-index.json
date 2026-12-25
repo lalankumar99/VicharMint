@@ -1,7 +1,39 @@
 {
-  "generatedAt": "2026-12-25T06:04:15.819Z",
-  "total": 35,
+  "generatedAt": "2026-12-25T06:48:11.534Z",
+  "total": 36,
   "articles": [
+    {
+      "id": 36,
+      "slug": "garbh-nirodhak-tarike-contraception-hindi",
+      "status": "published",
+      "contentType": "explainer",
+      "title": "गर्भनिरोधक तरीके: कंडोम, गोली, कॉपर-टी और अन्य उपाय",
+      "subtitle": "देहाती और आम बोलचाल की हिंदी में गर्भ से बचने के सुरक्षित और सही तरीके समझिए",
+      "excerpt": "कंडोम, गर्भनिरोधक गोली, कॉपर-टी, इंजेक्शन और अन्य तरीकों से गर्भ कैसे रोका जा सकता है, फायदे-नुकसान और सही इस्तेमाल की जानकारी।",
+      "categoryId": "health",
+      "categoryName": "health",
+      "subcategoryId": "",
+      "tags": [
+        "sexual-health",
+        "contraception",
+        "family-planning",
+        "women-health",
+        "health-education",
+        "hindi-health"
+      ],
+      "authorId": "editorial",
+      "authorName": "VicharMint Editorial Desk",
+      "featured": true,
+      "pinned": false,
+      "publishedAt": "2026-12-25T12:15:00+05:30",
+      "updatedAt": "2026-12-25T12:15:00+05:30",
+      "readingTimeMinutes": 8,
+      "featuredImage": {
+        "src": "https://ic-vt-nss.xhcdn.com/a/MjM4MDlhOGVjMjBlM2MyZTcyODBmNzJiOTkyMjY0NTU/s(w:1280,h:720),webp/025/376/123/1280x720.17300722.jpg",
+        "alt": "गर्भनिरोधक तरीकों का शैक्षिक चित्र",
+        "caption": "सुरक्षित यौन संबंध के लिए गर्भनिरोधक उपाय।"
+      }
+    },
     {
       "id": 35,
       "slug": "garbh-dharan-pregnancy-kaise-hota-hai-hindi",
