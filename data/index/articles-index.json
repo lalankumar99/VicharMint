@@ -1,7 +1,39 @@
 {
-  "generatedAt": "2026-12-25T03:58:39.666Z",
-  "total": 32,
+  "generatedAt": "2026-12-25T05:17:34.678Z",
+  "total": 33,
   "articles": [
+    {
+      "id": 33,
+      "slug": "mard-ke-niji-ang-lund-ande-sexual-health-hindi",
+      "status": "published",
+      "contentType": "explainer",
+      "title": "लंड, अंडे, अंडकोश और वीर्य: मर्द के निजी अंगों की पूरी जानकारी",
+      "subtitle": "देहाती और आम बोलचाल की हिंदी में मर्द के प्रजनन अंग, स्वास्थ्य और सफाई को समझिए",
+      "excerpt": "लंड, अंडे, अंडकोश, वीर्य और प्रोस्टेट जैसे आम बोलचाल के शब्दों का अर्थ, उनके वैज्ञानिक नाम और मर्दों के स्वास्थ्य से जुड़े जरूरी तथ्य जानिए।",
+      "categoryId": "health",
+      "categoryName": "health",
+      "subcategoryId": "",
+      "tags": [
+        "sexual-health",
+        "male-anatomy",
+        "reproductive-system",
+        "men-health",
+        "health-education",
+        "hindi-health"
+      ],
+      "authorId": "editorial",
+      "authorName": "VicharMint Editorial Desk",
+      "featured": true,
+      "pinned": false,
+      "publishedAt": "2026-12-25T10:45:00+05:30",
+      "updatedAt": "2026-12-25T10:45:00+05:30",
+      "readingTimeMinutes": 8,
+      "featuredImage": {
+        "src": "https://ic-ph-nss.xhcdn.com/a/Njk0NjdkNzNmYzZiZGZhOWQ3OWQ2YjdlNjNmZDRjMDk/webp/000/517/631/544_1000.jpg",
+        "alt": "मर्द के निजी अंगों का शैक्षिक क्लोज-अप",
+        "caption": "लंड और अंडे का वैज्ञानिक दृश्य।"
+      }
+    },
     {
       "id": 32,
       "slug": "masik-dharm-periods-sexual-health-hindi",
