@@ -1,7 +1,39 @@
 {
-  "generatedAt": "2026-12-25T01:31:43.930Z",
-  "total": 31,
+  "generatedAt": "2026-12-25T03:58:39.666Z",
+  "total": 32,
   "articles": [
+    {
+      "id": 32,
+      "slug": "masik-dharm-periods-sexual-health-hindi",
+      "status": "published",
+      "contentType": "explainer",
+      "title": "महीना, माहवारी, पीरियड्स और खून: महिलाओं के मासिक धर्म की पूरी जानकारी",
+      "subtitle": "देहाती और आम बोलचाल की हिंदी में मासिक धर्म, स्वच्छता, दर्द और स्वास्थ्य को आसान भाषा में समझिए",
+      "excerpt": "महीना, माहवारी, पीरियड्स और खून आना जैसे आम शब्दों का वैज्ञानिक अर्थ, चक्र कैसे चलता है, सफाई कैसे करें और कब डॉक्टर के पास जाएँ — सब आसान हिंदी में।",
+      "categoryId": "health",
+      "categoryName": "health",
+      "subcategoryId": "",
+      "tags": [
+        "sexual-health",
+        "periods",
+        "menstruation",
+        "women-health",
+        "health-education",
+        "hindi-health"
+      ],
+      "authorId": "editorial",
+      "authorName": "VicharMint Editorial Desk",
+      "featured": true,
+      "pinned": false,
+      "publishedAt": "2026-12-25T09:30:00+05:30",
+      "updatedAt": "2026-12-25T09:30:00+05:30",
+      "readingTimeMinutes": 8,
+      "featuredImage": {
+        "src": "https://ic-vt-nss.xhcdn.com/a/OTYzZjVjNDQ2Y2RjMjAyZTA3M2E0ZGY3OTgwYzhhNzg/s(w:1280,h:720),webp/031/393/740/v2/2560x1440.204.webp",
+        "alt": "मासिक धर्म के दौरान निजी अंग का क्लोज-अप दृश्य",
+        "caption": "मासिक धर्म की प्राकृतिक प्रक्रिया का शैक्षिक दृश्य।"
+      }
+    },
     {
       "id": 31,
       "slug": "sharir-ke-niji-ang-sexual-health-hindi",
