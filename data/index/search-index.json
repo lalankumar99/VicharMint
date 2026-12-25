@@ -1,7 +1,33 @@
 {
-  "generatedAt": "2026-12-25T05:17:34.678Z",
-  "total": 33,
+  "generatedAt": "2026-12-25T06:02:47.419Z",
+  "total": 34,
   "items": [
+    {
+      "id": 34,
+      "slug": "choda-chodi-sex-youn-sambandh-hindi",
+      "title": "चोदा-चोड़ी, सेक्स और यौन संबंध: आसान हिंदी में पूरी जानकारी",
+      "excerpt": "चोदा-चोड़ी, सेक्स, यौन संबंध जैसे आम शब्दों का अर्थ, शरीर में क्या होता है, सहमति की जरूरत और स्वास्थ्य से जुड़े जरूरी तथ्य जानिए।",
+      "contentType": "explainer",
+      "categoryId": "health",
+      "categoryName": "health",
+      "tags": [
+        "sexual-health",
+        "sex-education",
+        "consent",
+        "reproductive-health",
+        "health-education",
+        "hindi-health"
+      ],
+      "authorId": "editorial",
+      "authorName": "VicharMint Editorial Desk",
+      "publishedAt": "2026-12-25T11:30:00+05:30",
+      "readingTimeMinutes": 8,
+      "featuredImage": {
+        "src": "https://ic-vt-nss.xhcdn.com/a/MjU0MTdkZTM4MTQ0MWZiYzFmMGU2ZmI1OTFiNTEyOTc/s(w:1280,h:720),webp/031/388/733/v2/2560x1440.202.webp",
+        "alt": "यौन संबंध का शैक्षिक क्लोज-अप दृश्य",
+        "caption": "यौन संबंध की शारीरिक प्रक्रिया का शैक्षिक दृश्य।"
+      }
+    },
     {
       "id": 33,
       "slug": "mard-ke-niji-ang-lund-ande-sexual-health-hindi",
